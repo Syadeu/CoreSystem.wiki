@@ -1,4 +1,5 @@
 [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)  
+- [BackgroundJobWorker](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJobWorker)
 - [Delegates](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-Delegates)  
 - [Events](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-Events)  
 - [Methods](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-Methods)  
