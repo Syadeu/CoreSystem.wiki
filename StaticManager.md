@@ -40,5 +40,28 @@ public sealed class ExampleManager : StaticManager<ExampleManager>
      {
           UnityEngine.Debug.Log("Hello! I\'m Started!");
      }
+
+     public void TestMethod()
+     {
+          UnityEngine.Debug.Log("Test Method Executed!");
+     }
 }
 ```
+ExampleManager.Instance.TestMethod() 를 호출시 자동으로 ExampleManager의 싱글톤 객체를 생성합니다.  
+생성후 즉시 이 메소드를 호출하며, 예상되는 로그는 다음과 같습니다.
+
+1. `Hello World!`  
+2. `Hello! I\'m Started!`  
+3. `Test Method Executed!`  
+
+이 싱글톤 객체가 만들어지는 순서는 다음과 같습니다.
+
+1. 현재 이 객체의 싱글톤 객체가 씬 안에 존재하는지 체크합니다.  
+존재한다면 6번으로 건너뛰고, 아니라면 새로운 GameObject 생성합니다.  
+2. OnInitialize()를 호출합니다.  
+3. DontDestroy 의 값에 따라, 전역 오브젝트가 될지, 현재씬에서만 사용되고 전환시 버려지는 오브젝트가 될지 설정합니다.  
+4. Instance에 생성된 싱글톤을 할당합니다.  
+5. OnStart()를 호출합니다.  
+6. 새로 생성된 싱글톤 인스턴스 객체를 반환합니다.  
+
+
