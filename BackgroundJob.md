@@ -13,7 +13,7 @@ public class BackgroundJob : IJob
 * 여러 잡들을 묶어 병렬 수행을 시킬 수 있습니다.
 
 ## Remarks
-BackgroundJob은 IJob을 상속받아, 전혀 다른 스레드에서 수행되는 ForegroundJob과도 연결되어 사용할 수 있습니다.
+BackgroundJob은 [IJob](https://github.com/Syadeu/CoreSystem/wiki/IJob)을 상속받아, 전혀 다른 스레드에서 수행되는 [ForegroundJob](https://github.com/Syadeu/CoreSystem/wiki/ForegroundJob)과도 연결되어 사용할 수 있습니다.
 BackgroundJob은 delegate를 저장해야됨으로 객체로 구현이 되어있는데, 이로 인한 느린 메모리 접근 속도를 항상 염두하며 사용하여야 됩니다.
 반복적으로 호출되는 함수는 생성후 재사용(BackgroundJob.Start()는 할당한 메소드가 실패하지않았다면 자동으로 초기화하여 할당한 메소드를 다시 수행하도록 등록합니다)을 하여 최대한 Managed-Memory 영역에 할당비율을 줄이도록 해야할 것 입니다.
 
