@@ -6,5 +6,4 @@
 \- GetInstanceManagers  
 \- GetDataManagers  
 \- GetManager  
-
 ***
