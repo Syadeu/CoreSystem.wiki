@@ -5,7 +5,7 @@ public class GridManager : StaticManager<GridManager>
 
 2D Plane 위에 그리드를 쉽게 데이터화하여 원하는 데이터를 넣거나 수정, 바이너리로 저장 및 불러올 수 있는 매니저 객체입니다.
 
-**Inheritance**: [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager) -> GridManager  
+**Inheritance**: [StaticManager\<T>](https://github.com/Syadeu/CoreSystem/wiki/StaticManager) -> GridManager  
 
 ## Overview
 * 주어진 공간을 입력한 사이즈에 맞춰서 그리드를 데이터로 생성할 수 있습니다.
