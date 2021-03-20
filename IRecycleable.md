@@ -1,4 +1,4 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Database_
 ```csharp
 internal interface IRecycleable
 ```
