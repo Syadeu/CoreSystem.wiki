@@ -6,7 +6,12 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 객체 자동 생성 Static 매니저 기본 클래스입니다.
 
 **Inheritance**: [StaticManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity) -> StaticManager  
-**Implements**: IStaticMonoManager 
+**Derived**: [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem), 
+[GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager), 
+[PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager), 
+[RenderManager](https://github.com/Syadeu/CoreSystem/wiki/RenderManager)
+  
+**Implements**: [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)  
 
 ## Overview
 * 사용자가 씬에 일일이 오브젝트를 생성하여 컴포넌트를 붙여넣지 않아도 시스템에서 필요에 의해 생성 가능하도록 함
