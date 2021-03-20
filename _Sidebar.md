@@ -1,1 +1,1 @@
-> [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
+[CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
