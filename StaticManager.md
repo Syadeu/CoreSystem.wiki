@@ -47,7 +47,7 @@ public sealed class ExampleManager : StaticManager<ExampleManager>
      }
 }
 ```
-ExampleManager.Instance.TestMethod() 를 호출시 자동으로 ExampleManager의 싱글톤 객체를 생성합니다.  
+ExampleManager.Instance.TestMethod() 를 호출시 자동으로 ExampleManager의 싱글톤 객체를 생성하여 반환합니다.  
 예상되는 로그는 다음과 같습니다.
 
 1. `Hello World!`  
