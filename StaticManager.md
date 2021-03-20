@@ -9,8 +9,7 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 **Derived**: [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem), 
 [GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager), 
 [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager), 
-[RenderManager](https://github.com/Syadeu/CoreSystem/wiki/RenderManager)
-  
+[RenderManager](https://github.com/Syadeu/CoreSystem/wiki/RenderManager)  
 **Implements**: [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)  
 
 ## Overview
