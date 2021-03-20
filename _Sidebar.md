@@ -13,6 +13,7 @@
   - [CoreSystemExceptionFlag](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemExceptionFlag)
 
 - Attributes
+  - [CustomStaticSettingAttribute](https://github.com/Syadeu/CoreSystem/wiki/CustomStaticSettingAttribute)
   - [SQLiteTableAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTableAttribute)
   - [SQLiteDatabaseAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabaseAttribute)
 
