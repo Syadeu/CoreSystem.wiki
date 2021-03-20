@@ -3,7 +3,7 @@ _Namespace: Syadeu_
 public abstract class StaticManagerEntity : ManagerEntity
 ```
 
-**Inheritance**: ManagerEntity -> StaticManagerEntity 
+**Inheritance**: [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity) -> StaticManagerEntity 
 
 ## Overview
 
