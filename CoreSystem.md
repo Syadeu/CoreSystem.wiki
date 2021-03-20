@@ -5,7 +5,7 @@ public sealed class CoreSystem : StaticManager<CoreSystem>
 
 [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager), 
 [StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager), 
-[MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager) 를 생성자로 삼은 모든 객체들의 매니저입니다.
+[MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager) 를 참조한 모든 객체들의 매니저입니다.
 
 **Inheritance**: [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager) -> CoreSystem  
 
