@@ -3,7 +3,7 @@
 /// <summary>
 /// 백그라운드 스레드에서 한번만 실행될 함수를 넣을 수 있습니다.
 /// </summary>
-public static event BackgroundWork OnBackgroundStart;
+public static event [BackgroundWork](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-Delegates) BackgroundWork OnBackgroundStart;
 /// <summary>
 /// 백그라운드 스레드에서 반복적으로 실행될 함수를 넣을 수 있습니다.
 /// </summary>
