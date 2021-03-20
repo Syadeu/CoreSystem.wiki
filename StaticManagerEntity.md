@@ -5,4 +5,8 @@ public abstract class StaticManagerEntity : ManagerEntity
 
 **Inheritance**: ManagerEntity -> StaticManagerEntity 
 
-### Description
+## Overview
+
+## Remarks
+
+## Description
