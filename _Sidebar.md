@@ -3,8 +3,8 @@
   - [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)
   - [IStaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticDataManager)
   - [IJob](https://github.com/Syadeu/CoreSystem/wiki/IJob)
-  - IValidation
-  - IRecycleable
+  - [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
+  - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)
   
 - Enums
   - Direction
@@ -16,13 +16,13 @@
   - [StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager)
   - [MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager)
   - [StaticManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity)
-  - StaticSettingEntity
+  - [StaticSettingEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticSettingEntity)
   - [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity)
-  - SettingEntity
+  - [SettingEntity](https://github.com/Syadeu/CoreSystem/wiki/SettingEntity)
   
 - Classes
-  - BackgroundJob
-  - ForegroundJob
+  - [BackgroundJob](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJob)
+  - [ForegroundJob](https://github.com/Syadeu/CoreSystem/wiki/ForegroundJob)
   
 - Exceptions
   - CoreSystemException
@@ -45,8 +45,8 @@
     - AddBackgroundJob  
     - AddForegroundJob  
     - IsThisMainthread  
-    - StartBackgroundUpdate  
-    - StartUnityUpdate  
-    - RemoveUnityUpdate  
-    - RemoveBackgroundUpdate  
+    - [StartBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-StartBackgroundUpdate)  
+    - [StartUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-StartUnityUpdate)  
+    - [RemoveUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-RemoveUnityUpdate)  
+    - [RemoveBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-RemoveBackgroundUpdate)  
 ***
