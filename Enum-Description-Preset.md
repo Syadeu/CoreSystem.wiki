@@ -8,3 +8,6 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 **Inheritance**: [ScriptableObject](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity) -> TestClass  
 
 ## Fields
+<https://www.tablesgenerator.com/markdown_tables>
+| name | 1 << 0 | description |
+|------|--------|-------------|
