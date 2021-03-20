@@ -10,9 +10,7 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 
 ## Overview
 * 1
-* 2
 
 ## Remarks
 
 ## Description
-description
