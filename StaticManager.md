@@ -5,7 +5,7 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 
 객체 자동 생성 Static 매니저 기본 클래스입니다.
 
-**Inheritance**: [StaticManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity) -> StaticManager  
+**Inheritance**: [StaticManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity) -> StaticManager\<T>  
 **Derived**: [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem), 
 [GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager), 
 [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager), 
