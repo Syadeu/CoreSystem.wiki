@@ -1,10 +1,12 @@
+_Namespace: Syadeu_
 ```csharp
 internal class BackgroundJobWorker
-{
-    public int Index;
-
-    public BackgroundWorker Worker;
-    public ConcurrentQueue<BackgroundJob> Jobs;
-    public bool standAlone;
-}
 ```
+
+**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> BackgroundJobWorker    
+
+## Overview
+
+## Remarks
+
+## Description
