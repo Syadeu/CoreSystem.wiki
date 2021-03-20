@@ -14,6 +14,7 @@
   - [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)
   - StaticDataManager
   - MonoManager
+  - StaticManagerEntity
   - StaticSettingEntity
   - ManagerEntity
   - SettingEntity
