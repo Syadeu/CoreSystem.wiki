@@ -6,4 +6,14 @@
 \- GetInstanceManagers  
 \- GetDataManagers  
 \- GetManager  
+\- CreateNewBackgroundJobWorker
+\- ChangeSettingBackgroundWorker
+\- GetBackgroundWorker
+\- AddBackgroundJob
+\- AddForegroundJob
+\- IsThisMainthread
+\- StartBackgroundUpdate
+\- StartUnityUpdate
+\- RemoveUnityUpdate
+\- RemoveBackgroundUpdate
 ***
