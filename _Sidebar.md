@@ -1,9 +1,28 @@
 - Interfaces
   - [IStaticManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticManager)
   - [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)
+  - IJob
+  - IValidation
+  - IRecycleable
   
+- Enums
+  - Direction
+  - SystemFlag
+  - CoreSystemExceptionFlag
+
 - Abstruct Classes
   - [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)
+  - StaticDataManager
+  - MonoManager
+  - StaticSettingEntity
+  - ManagerEntity
+  - SettingEntity
+  
+- Exceptions
+  - CoreSystemException
+  - SQLiteAssertException
+  - SQLiteUnreadableException
+  - SQLiteExcuteExcpetion
   
 - [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
   - [BackgroundJobWorker](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJobWorker)
