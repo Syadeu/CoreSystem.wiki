@@ -2,7 +2,7 @@
   - [IStaticManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticManager)
   - [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)
   - [IStaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticDataManager)
-  - IJob
+  - [IJob](https://github.com/Syadeu/CoreSystem/wiki/IJob)
   - IValidation
   - IRecycleable
   
