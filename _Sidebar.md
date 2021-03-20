@@ -14,7 +14,7 @@
 - Abstruct Classes
   - [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)
   - [StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager)
-  - MonoManager
+  - [MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager)
   - [StaticManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity)
   - StaticSettingEntity
   - [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity)
