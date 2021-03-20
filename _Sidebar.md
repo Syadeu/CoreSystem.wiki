@@ -1,3 +1,8 @@
+[IStaticManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticManager)  
+[IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)  
+  
+[StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)
+  
 [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)  
 - [BackgroundJobWorker](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJobWorker)
 - [Delegates](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-Delegates)  
