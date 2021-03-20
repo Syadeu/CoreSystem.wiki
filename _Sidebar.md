@@ -16,7 +16,7 @@
   - MonoManager
   - [StaticManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity)
   - StaticSettingEntity
-  - ManagerEntity
+  - [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity)
   - SettingEntity
   
 - Exceptions
