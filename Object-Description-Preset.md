@@ -5,7 +5,7 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 
 간단한 설명
 
-**Inheritance**: Object -> TestClass
+**Inheritance**: Object -> TestClass  
 **Implements**: IStaticMonoManager
 
 ## Overview
