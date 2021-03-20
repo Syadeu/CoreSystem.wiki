@@ -25,10 +25,10 @@
   - [ForegroundJob](https://github.com/Syadeu/CoreSystem/wiki/ForegroundJob)
   
 - Exceptions
-  - CoreSystemException
-  - SQLiteAssertException
-  - SQLiteUnreadableException
-  - SQLiteExcuteExcpetion
+  - [CoreSystemException](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemException)
+  - [SQLiteAssertException](https://github.com/Syadeu/CoreSystem/wiki/SQLiteAssertException)
+  - [SQLiteUnreadableException](https://github.com/Syadeu/CoreSystem/wiki/SQLiteUnreadableException)
+  - [SQLiteExcuteExcpetion](https://github.com/Syadeu/CoreSystem/wiki/SQLiteExcuteExcpetion)
   
 - [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
   - [BackgroundJobWorker](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJobWorker)
