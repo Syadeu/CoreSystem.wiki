@@ -3,6 +3,7 @@ _Namespace: Syadeu_
 public interface IStaticManager
 ```
 
-StaticManager, StaticDataManager, MonoManager 들이 공통으로 참조하는 Interface 입니다.
+[StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager), 
+StaticDataManager, MonoManager 들이 공통으로 참조하는 Interface 입니다.
 
 **Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> IStaticManager
