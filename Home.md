@@ -1,4 +1,4 @@
-CoreSystem 위키에 오신 걸 환영합니다.
+## [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 위키에 오신 걸 환영합니다.
 
 CoreSystem은 Unity Open-source Background-Thread 프로젝트입니다.
 기본적으로 Unity는 백그라운드 스레드를 권장하지 않지만, 게임에 있어 백그라운드 스레드가 달성할 수 있는 목표는 매우 많습니다. 예를 들어, 구조체들을 이용한 
