@@ -1,4 +1,3 @@
-# StaticManager
 ```csharp
 public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager>
 ```
