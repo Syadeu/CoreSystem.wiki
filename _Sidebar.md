@@ -7,9 +7,9 @@
   - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)
   
 - Enums
-  - Direction
-  - SystemFlag
-  - CoreSystemExceptionFlag
+  - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
+  - [SystemFlag](https://github.com/Syadeu/CoreSystem/wiki/SystemFlag)
+  - [CoreSystemExceptionFlag](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemExceptionFlag)
 
 - Abstruct Classes
   - [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)
