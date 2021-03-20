@@ -1,17 +1,8 @@
+_Namespace: Syadeu_
 ```csharp
 public interface IStaticManager
-{
-    /// <summary>
-    /// 인스턴트가 생성될때 한번 실행할 함수입니다.
-    /// </summary>
-    void OnInitialize();
-    /// <summary>
-    /// 초기화 작업이 완료되고 마지막에 실행되는 함수입니다.
-    /// </summary>
-    void OnStart();
-    /// <summary>
-    /// 초기화 함수입니다.
-    /// </summary>
-    void Initialize(SystemFlag flag = SystemFlag.SubSystem);
-}
 ```
+
+StaticManager, StaticDataManager, MonoManager 들이 공통으로 참조하는 Interface 입니다.
+
+**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> IStaticManager
