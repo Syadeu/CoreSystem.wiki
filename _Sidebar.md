@@ -20,6 +20,10 @@
   - [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity)
   - SettingEntity
   
+- Classes
+  - BackgroundJob
+  - ForegroundJob
+  
 - Exceptions
   - CoreSystemException
   - SQLiteAssertException
