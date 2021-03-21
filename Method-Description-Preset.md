@@ -11,3 +11,9 @@ public static CoreRoutine StartBackgroundUpdate(object obj, IEnumerator update)
 ## Exceptions
 
 ## Examples
+```csharp
+public class CoreSystemTests
+{
+    public void TestMath()
+}
+```
