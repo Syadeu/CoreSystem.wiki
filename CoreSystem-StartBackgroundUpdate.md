@@ -13,7 +13,7 @@ public static CoreRoutine StartBackgroundUpdate(object obj, IEnumerator update)
 ## Exceptions
 
 ## Examples
-아래 예제는 CoreSystem 객체에서 관리 중인 Background Thead 에 Unity Coroutine과 거의 동일한 방식으로 iteration을 요청하는 함수입니다.
+아래는 CoreSystem 객체에서 관리 중인 Background Thead 에 Unity Coroutine과 거의 동일한 방식으로 iteration을 요청하는 방법을 설명합니다.
 ```csharp
 public class CoreSystemTests
 {
