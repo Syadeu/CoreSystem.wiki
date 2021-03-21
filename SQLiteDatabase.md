@@ -10,7 +10,8 @@ public struct SQLiteDatabase : IValidation
 **Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
 
 ## Overview
-* 1
+* 편리하게 db 데이터를 제작할 수 있습니다.
+* 원하는 형태로 데이터 테이블을 가공받아 사용할 수 있습니다.
 
 ## Remarks
 
