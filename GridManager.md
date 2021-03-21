@@ -10,6 +10,7 @@ public class GridManager : StaticManager<GridManager>
 ## Overview
 * 주어진 공간을 입력한 사이즈에 맞춰서 그리드를 데이터로 생성할 수 있습니다.
 * 생성한 그리드를 바이너리로 저장하거나 불러올 수 있습니다.
+* Unity NavMesh 와 연동하여, Obstacle이 존재하는 구간을 감지할 수 있습니다.
 
 ## Remarks
 
