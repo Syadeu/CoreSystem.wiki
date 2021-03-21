@@ -7,7 +7,7 @@ public sealed class CoreSystem : StaticManager<CoreSystem>
 [StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager), 
 [MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager) 를 참조한 모든 객체들의 매니저입니다.
 
-**Inheritance**: [StaticManager\<T>](https://github.com/Syadeu/CoreSystem/wiki/StaticManager) -> CoreSystem  
+**Inheritance**: [StaticManager\<T>](https://github.com/Syadeu/CoreSystem/wiki/StaticManager) -> [CoreSystem](https://github.com/Syadeu/CoreSystem/blob/main/Runtime/CoreSystem.cs)  
 
 ## Overview
 * Unity Coroutine 와 흡사한 방법으로 iteration을 백그라운드 스레드에서 실행할 수 있습니다.
