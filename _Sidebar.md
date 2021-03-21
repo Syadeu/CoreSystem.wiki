@@ -34,6 +34,10 @@
   - [RenderController](https://github.com/Syadeu/CoreSystem/wiki/RenderController)
   - [BackgroundJob](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJob)
   - [ForegroundJob](https://github.com/Syadeu/CoreSystem/wiki/ForegroundJob)
+  - WaitForBackgroundJob
+  - WaitForBackgroundJobWorker
+  - WaitForForegroundJob
+  - WaitForTimer
   
 - Structs
   - [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)
