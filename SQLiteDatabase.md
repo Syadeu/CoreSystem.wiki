@@ -6,7 +6,7 @@ public struct SQLiteDatabase : IValidation
 [SQLiteTable](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTable), 
 [SQLiteColumn](https://github.com/Syadeu/CoreSystem/wiki/SQLiteColumn)의 데이터베이스의 최상위 구조체
 
-**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> SQLiteDatabase  
+**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/blob/main/Runtime/Database/SQLite/SQLiteDatabase.cs)  
 **Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
 
 ## Overview
