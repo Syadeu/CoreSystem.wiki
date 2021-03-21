@@ -45,8 +45,8 @@ public class CoreSystemTests
   
         // Expected Logs
         //
-        // Routine Start
-        // Wait 2 seconds
+        // Routine Start (or) Wait 2 seconds
+        // Wait 2 seconds (or) Routine Start
         // True isrunning
         // remove routine
         // False isrunning
