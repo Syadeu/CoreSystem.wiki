@@ -11,6 +11,7 @@
   - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
   - [SystemFlag](https://github.com/Syadeu/CoreSystem/wiki/SystemFlag)
   - [CoreSystemExceptionFlag](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemExceptionFlag)
+  - ObValueDetection
 
 - Attributes
   - [CustomStaticSettingAttribute](https://github.com/Syadeu/CoreSystem/wiki/CustomStaticSettingAttribute)
@@ -26,6 +27,7 @@
   - [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity)
   - [SettingEntity](https://github.com/Syadeu/CoreSystem/wiki/SettingEntity)
   - [RecycleableMonoBehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour)
+  - ObservableBag
   
 - Classes
   - [FMODSystem](https://github.com/Syadeu/CoreSystem/wiki/FMODSystem)
@@ -39,6 +41,12 @@
   - WaitForBackgroundJobWorker
   - WaitForForegroundJob
   - WaitForTimer
+  - ObArray
+  - ObClass
+  - ObDictionary
+  - ObList
+  - ObQueue
+  - ObValue
   
 - Structs
   - [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)
