@@ -18,8 +18,62 @@ BackgroundJob은 delegate를 저장해야됨으로 객체로 구현이 되어있
 반복적으로 호출되는 함수는 생성후 재사용(BackgroundJob.Start()는 할당한 메소드가 실패하지않았다면 자동으로 초기화하여 할당한 메소드를 다시 수행하도록 등록합니다)을 하여 최대한 Managed-Memory 영역에 할당비율을 줄이도록 해야할 것 입니다.
 
 ## Description
+
+## Examples
 일반적인 방법으로, 손쉽게 워커 스레드에게 잡을 할당하는 방법인
 [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem).
 [AddBackgroundJob](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-AddBackgroundJob)
 (System.[Action](https://docs.microsoft.com/ko-kr/dotnet/api/system.action?view=net-5.0) action) 
-을 통해 이 객체를 반환받을 수 있지만, 생성자를 통한 백그라운드잡 생성은 보다 복잡한 작업을 가능하게 해줍니다.
+을 통해 이 객체를 반환받을 수 있고, 해당 객체를 이용하여 iteration에 참조할 수 있습니다.  
+
+아래는 가장 기본적인 사용법을 설명합니다.
+```csharp
+public class CoreSystemTests : StaticManager<CoreSystemTests>
+{
+    public void TestMethod()
+    {
+        UnityEngine.Debug.Log("Test Method Executed!");
+    }
+    public void AddBackgroundJob()
+    {
+        UnityEngine.Debug.Log("Adding BackgroundJob");
+        BackgroundJob job = CoreSystem.AddBackgroundJob(TestMethod);
+    }
+    
+    // Expected Logs
+    //
+    // Adding BackgroundJob
+    // Test Method Executed!
+}
+```
+`CoreSystemTests.Instance.AddBackgroundJob()`을 호출하게 되면, 
+`TestMethod` 메소드를 `delegate`로 포장하여 [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 의 백그라운드 스레드에게 넘겨줍니다.  
+사용자는 이 포장한 형태를 BackgroundJob 인스턴스로 리턴받게됩니다. 이후, 백그라운드 스레드에서의 처리 속도에 따라 `TestMethod` 메소드가 백그라운드에서 실행됩니다. 
+
+
+생성자를 통한 백그라운드잡 생성은 보다 복잡한 작업을 가능하게 해줍니다.  
+아래는 생성자를 통한 `delegate` 설정을 끝낸후, 병렬로 한번에 실행하는 방법에 대해 설명합니다.  
+```csharp
+public class CoreSystemTests
+{
+    public IEnumerator SyncBackgroundJobStart()
+    {
+        BackgroundJob job = new BackgroundJob(() => UnityEngine.Debug.Log("1. Test Method Executed!"));
+        BackgroundJob job1 = new BackgroundJob(() => UnityEngine.Debug.Log("2. Test Method Executed!"));
+        BackgroundJob job2 = new BackgroundJob(() => UnityEngine.Debug.Log("3. Test Method Executed!"));
+        job.ConnectJob(job1).ConnectJob(job2);
+
+        job.Start();
+        int count = 0;
+        while (!job.IsDone)
+        {
+            Assert.IsFalse(count > 1000);
+
+            count++;
+            yield return null;
+        }
+
+        UnityEngine.Debug.Log("Job is done");
+    }
+}
+```
