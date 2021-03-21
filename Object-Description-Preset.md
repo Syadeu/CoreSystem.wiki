@@ -14,4 +14,6 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 
 ## Remarks
 
+## Description
+
 ## Examples
