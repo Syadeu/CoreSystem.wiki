@@ -32,3 +32,21 @@ SQLiteTable.CompairLine\<TKey>(TKey, in [ISQLiteReadOnlyTable](https://github.co
 ![1](https://user-images.githubusercontent.com/59386372/111844732-ebb29f00-8946-11eb-9d7a-dcd8b07dbfa7.PNG)
 
 ## Examples
+새로운 db 구조를 생성하려면, 먼저 db를 구성할 테이블을 정의하여야합니다.  
+아래는 헷갈리는 `string` 형식의 쿼리문으로 테이블을 구성하는 방법이 아닌, 보다 익숙한 형태로 테이블을 정의하는 방법에 대해 설명합니다.
+
+```csharp
+[SQLiteTable]
+public struct SQLiteTestTableData
+{
+    [SQLiteDatabase(IsPrimaryKey = true)] public int Idx { get; set; }
+    [SQLiteDatabase] public string TestString { get; set; }
+    [SQLiteDatabase] public float TestSingle { get; set; }
+    [SQLiteDatabase] public double TestDouble { get; set; }
+
+    [SQLiteDatabase] public byte[] TestBinary { get; set; }
+
+    [SQLiteDatabase] public UnityEngine.Vector3 TestVector3 { get; set; }
+    [SQLiteDatabase] public Unity.Mathematics.float3 TestFloat3 { get; set; }
+}
+```
