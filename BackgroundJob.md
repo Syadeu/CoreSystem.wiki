@@ -48,7 +48,7 @@ public class CoreSystemTests : StaticManager<CoreSystemTests>
 ```
 `CoreSystemTests.Instance.AddBackgroundJob()`을 호출하게 되면, 
 `TestMethod` 메소드를 `delegate`로 포장하여 [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 의 백그라운드 스레드에게 넘겨줍니다.  
-사용자는 이 포장한 형태를 BackgroundJob 인스턴스로 리턴받게됩니다. 이후, 백그라운드 스레드에서의 처리 속도에 따라 `TestMethod` 메소드가 백그라운드에서 실행됩니다. 
+사용자는 이 포장한 형태를 BackgroundJob 인스턴스로 리턴받게됩니다. 이후, 백그라운드 스레드에서의 처리 속도에 따라 `TestMethod` 메소드가 워커 스레드에서 실행됩니다. 
 
 
 생성자를 통한 백그라운드잡 생성은 보다 복잡한 작업을 가능하게 해줍니다.  
