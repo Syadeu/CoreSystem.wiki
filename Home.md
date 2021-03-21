@@ -16,3 +16,4 @@
 * [MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager) 는 사용자가 싱글톤 객체를 만들 수 있게 도와주는 Mono abstruct class입니다.
 * [StaticSettingEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticSettingEntity) 는 백그라운드 스레드에서 즉시 싱글톤 [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) 객체를 만들 수 있는 Mono abstruct class입니다.
 * [BackgroundJob](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJob), [ForegroundJob](https://github.com/Syadeu/CoreSystem/wiki/ForegroundJob) 는 각각 백그라운드, 유니티 스레드에서 delegate를 실행할 수 있는 객체입니다.
+* [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase) 는 비동기 및 편리한 작업을 위한 데이터베이스 시스템입니다.
