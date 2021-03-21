@@ -5,7 +5,7 @@
 
 백그라운드 스레드에서 Mono 객체들을 접근하기위한 각종 Thread-Safe Entity abstruct class 들을 지원하며, 이를 통해 백그라운드에서 Mono 객체를 안전하게 접근하여 사용 할 수 있습니다.
 
-쉬운 FMOD 사용을 위한 컬렉션도 제공됩니다.
+쉬운 FMOD 사용을 위한 컬렉션도 제공됩니다.  
 이 프로젝트는 FMOD Unity Integration package가 유니티 프로젝트에 설치되어있어야됩니다.
 
 ## Quick overview
