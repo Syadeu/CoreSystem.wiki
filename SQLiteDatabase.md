@@ -28,6 +28,7 @@ SQLiteTableAttribute를 상속받은 구조체를 사용하여 TryGetTableValue\
 SQLiteTable.CompairLine\<TKey>(TKey, in [ISQLiteReadOnlyTable](https://github.com/Syadeu/CoreSystem/wiki/ISQLiteReadOnlyTable))과 같이 미가공 데이터를 사용하거나 반환하는 비용이 작은 메소드로 대체될 수 있습니다. 
 
 ## Description
+아래는 엔진내에서 db 파일을 Profiling 할 수 있는 툴 입니다.
 ![1](https://user-images.githubusercontent.com/59386372/111844732-ebb29f00-8946-11eb-9d7a-dcd8b07dbfa7.PNG)
 
 ## Examples
