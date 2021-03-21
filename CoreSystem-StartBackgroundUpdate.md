@@ -17,6 +17,16 @@ public static CoreRoutine StartBackgroundUpdate(object obj, IEnumerator update)
 ```csharp
 public class CoreSystemTests
 {
+    public IEnumerator TestWhileCoreRoutine()
+    {
+        Debug.Log("Routine Start");
+        yield return null;
+
+        while (true)
+        {
+            yield return null;
+        }
+    }
     public IEnumerator BackgroundUpdateTest()
     {
         CoreRoutine routine = CoreSystem.StartBackgroundUpdate(this, TestWhileCoreRoutine());
@@ -34,6 +44,8 @@ public class CoreSystemTests
         UnityEngine.Debug.Log($"{routine.IsRunning} isrunning");
   
         // Expected Logs
+        //
+        // Routine Start
         // Wait 2 seconds
         // True isrunning
         // remove routine
