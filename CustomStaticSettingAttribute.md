@@ -16,3 +16,5 @@ Assets/Resources/{CustomPath}
 ## Remarks
 
 ## Description
+
+## Examples
