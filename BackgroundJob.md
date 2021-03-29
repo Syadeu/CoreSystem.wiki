@@ -84,20 +84,41 @@ public class CoreSystemTests
 ```csharp
 public class CoreSystemTests
 {
+    public void TestMath()
+    {
+        double test = 99999999999;
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+        test = System.Math.Sqrt(test);
+
+        test /= 3;
+        test /= 3;
+        test /= 3;
+        test /= 3;
+        test /= 3;
+        test /= 3;
+        test /= 3;
+    }
     public IEnumerator ParallelJobTest()
     {
-        List<int> testIntList = new List<int>(1000000000);
+        int[] testIntList = new int[1000000];
 
         System.Diagnostics.Stopwatch stopwatch = new System.Diagnostics.Stopwatch();
         stopwatch.Start();
         BackgroundJob job0 = CoreSystem.AddBackgroundJob(() =>
         {
-            for (int i = 0; i < testIntList.Count; i++)
+            for (int i = 0; i < testIntList.Length; i++)
             {
-                if (i == 999999999)
-                {
-                    testIntList[i] *= testIntList.Count;
-                }
+                TestMath();
             }
         });
         yield return new WaitForBackgroundJob(job0);
@@ -108,10 +129,7 @@ public class CoreSystemTests
         stopwatch.Start();
         BackgroundJob job1 = BackgroundJob.ParallelFor(testIntList, (i, value) =>
         {
-            if (i == 999999999)
-            {
-                testIntList[i] *= testIntList.Count;
-            }
+            TestMath();
 
         }, chunkSize: 100000);
 
@@ -119,5 +137,9 @@ public class CoreSystemTests
         stopwatch.Stop();
         $"parallel job takes = {stopwatch.ElapsedMilliseconds}".ToLog();
     }
+
+    // Expected Logs
+    // single job takes = 93
+    // parallel job takes = 45
 }
 ```
