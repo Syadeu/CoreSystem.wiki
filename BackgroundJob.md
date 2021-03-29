@@ -143,3 +143,7 @@ public class CoreSystemTests
     // parallel job takes = 45
 }
 ```
+
+병렬 연산은 코어(BackgroundWorker 의 갯수)에 크게 영향을 받습니다.  
+CoreSystem은 기본으로 32개의 코어를 가지고 시작하며, 사용자가 임의로 추가할 수 있습니다.  
+시스템이 현재 가지고 있는 코어의 갯수와, 탐색할 배열의 길이를 염두하며 chunkSize 를 알맞게 지정하여야 최상의 결과를 도출할 수 있을 것 입니다.
