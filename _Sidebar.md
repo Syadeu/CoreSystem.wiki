@@ -6,17 +6,21 @@
   - [ISQLiteReadOnlyTable](https://github.com/Syadeu/CoreSystem/wiki/ISQLiteReadOnlyTable)
   - [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
   - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)
+  - ITag
   
 - Enums
   - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
   - [SystemFlag](https://github.com/Syadeu/CoreSystem/wiki/SystemFlag)
   - [CoreSystemExceptionFlag](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemExceptionFlag)
+  - UserTagFlag
+  - CustomTagFlag
   - ObValueDetection
   - ConsoleFlag
   - CommandSetting
 
 - Attributes
   - [CustomStaticSettingAttribute](https://github.com/Syadeu/CoreSystem/wiki/CustomStaticSettingAttribute)
+  - [StaticManagerIntializeOnLoadAttribute](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerIntializeOnLoadAttribute)
   - [SQLiteTableAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTableAttribute)
   - [SQLiteDatabaseAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabaseAttribute)
 
@@ -36,6 +40,11 @@
 - Classes
   - SyadeuSettings
   - [GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager)
+    - BinaryWrapper
+    - BinaryGrid
+    - BinaryGridCell
+    - Grid
+    - GridCell
   - [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager)
   - PrefabList
   - [RenderManager](https://github.com/Syadeu/CoreSystem/wiki/RenderManager)
@@ -44,6 +53,8 @@
   - CommandDefinition
   - CommandField
   - CommandRequires
+  - UserTagNameModule
+  - CustomTagNameModule
   - Timer
   - [BackgroundJob](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJob)
   - [ForegroundJob](https://github.com/Syadeu/CoreSystem/wiki/ForegroundJob)
