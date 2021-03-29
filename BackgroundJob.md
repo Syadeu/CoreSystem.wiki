@@ -131,16 +131,30 @@ public class CoreSystemTests
         {
             TestMath();
 
-        }, chunkSize: 100000);
+        }, chunkSize: 50000);
 
         yield return new WaitForBackgroundJob(job1);
         stopwatch.Stop();
         $"parallel job takes = {stopwatch.ElapsedMilliseconds}".ToLog();
+
+        stopwatch.Reset();
+        stopwatch.Start();
+        var result = Parallel.For(0, testIntList.Length, (i) =>
+        {
+            TestMath();
+        });
+        while (!result.IsCompleted)
+        {
+            yield return null;
+        }
+        stopwatch.Stop();
+        $"system.Threading.Task.Parallel job takes = {stopwatch.ElapsedMilliseconds}".ToLog();
     }
 
     // Expected Logs
-    // single job takes = 93
-    // parallel job takes = 45
+    // single job takes = 89
+    // parallel job takes = 41
+    // system.Threading.Task.Parallel job takes = 27
 }
 ```
 
