@@ -77,3 +77,47 @@ public class CoreSystemTests
     }
 }
 ```
+
+병렬로 지정한 배열을 탐색하거나, 배열 안에서 지정한 조건에 맞는 객체를 반환시킬 수 있습니다.  
+아래는 배열을 병렬로 탐색하는 방법에 대해 설명합니다.
+
+```csharp
+public class CoreSystemTests
+{
+    public IEnumerator ParallelJobTest()
+    {
+        List<int> testIntList = new List<int>(1000000000);
+
+        System.Diagnostics.Stopwatch stopwatch = new System.Diagnostics.Stopwatch();
+        stopwatch.Start();
+        BackgroundJob job0 = CoreSystem.AddBackgroundJob(() =>
+        {
+            for (int i = 0; i < testIntList.Count; i++)
+            {
+                if (i == 999999999)
+                {
+                    testIntList[i] *= testIntList.Count;
+                }
+            }
+        });
+        yield return new WaitForBackgroundJob(job0);
+        stopwatch.Stop();
+        $"single job takes = {stopwatch.ElapsedMilliseconds}".ToLog();
+
+        stopwatch.Reset();
+        stopwatch.Start();
+        BackgroundJob job1 = BackgroundJob.ParallelFor(testIntList, (i, value) =>
+        {
+            if (i == 999999999)
+            {
+                testIntList[i] *= testIntList.Count;
+            }
+
+        }, chunkSize: 100000);
+
+        yield return new WaitForBackgroundJob(job1);
+        stopwatch.Stop();
+        $"parallel job takes = {stopwatch.ElapsedMilliseconds}".ToLog();
+    }
+}
+```
