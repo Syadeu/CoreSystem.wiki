@@ -23,7 +23,7 @@ CoreSystem 개발은 멀티스레드에서 오는 장점을 유니티에서도 �
 
 백그라운드 스레드와 유니티 스레드와의 원활한 통신을 위한 ForegroundJob 이 개발되었고, 메인스레드에서 비동기 작업 이후, 결과를 리턴받기 위한 BackgroundJob 도 개발되었습니다.  
 
-유니티 Coroutine 과 마찬가지로, iterator를 CoreSystem에서 동일한 방법으로 백그라운드에서 실행할 수 있습니다. 몇몇 정보를 알 수 없는 유니티 내부 yield 타입을 제외한 나머지는 대부분 지원합니다. 
+유니티 Coroutine 과 마찬가지로, iterator를 CoreSystem에서 동일한 방법으로 백그라운드에서 실행할 수 있습니다. 몇몇 정보를 알 수 없는 유니티 내부 yield 타입을 제외한 나머지는 대부분 지원합니다. 지원되지 않는 yield 타입은 CoreSystemException을 throw 합니다. 
 
 ## Description
 ![1](https://user-images.githubusercontent.com/59386372/111844440-662eef00-8946-11eb-92f1-d43907a11102.PNG)
