@@ -7,7 +7,6 @@
   - [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
   - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)
   - ITag
-  
 - Enums
   - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
   - [SystemFlag](https://github.com/Syadeu/CoreSystem/wiki/SystemFlag)
@@ -17,13 +16,11 @@
   - ObValueDetection
   - ConsoleFlag
   - CommandSetting
-
 - Attributes
   - [CustomStaticSettingAttribute](https://github.com/Syadeu/CoreSystem/wiki/CustomStaticSettingAttribute)
   - [StaticManagerIntializeOnLoadAttribute](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerIntializeOnLoadAttribute)
   - [SQLiteTableAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTableAttribute)
   - [SQLiteDatabaseAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabaseAttribute)
-
 - Abstruct Classes
   - [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)
   - [StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager)
@@ -36,8 +33,8 @@
   - ObservableBag
   - DataBehaviour
   - DataComponent
-  
 - Classes
+  - [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
   - SyadeuSettings
   - [GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager)
     - BinaryWrapper
@@ -62,6 +59,7 @@
   - WaitForBackgroundJobWorker
   - WaitForForegroundJob
   - WaitForTimer
+  - [BackgroundJobWorker](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJobWorker)
   - ObArray
   - ObClass
   - ObDictionary
@@ -70,14 +68,16 @@
   - ObValue
   - ExtensionMethods
   - ThreadSafe
-  
 - Structs
   - [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)
+  - [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase)
+  - [SQLiteTable](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTable)
+  - [SQLiteColumn](https://github.com/Syadeu/CoreSystem/wiki/SQLiteColumn)
+  - [SQLiteVersionInfoTableData](https://github.com/Syadeu/CoreSystem/wiki/SQLiteVersionInfoTableData)
   - Bound
   - Pole
   - Vector2
   - Vector3
-  
 - Exceptions
   - [CoreSystemException](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemException)
   - [SQLiteAssertException](https://github.com/Syadeu/CoreSystem/wiki/SQLiteAssertException)
@@ -92,19 +92,19 @@
   - [Events](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem#static-events)  
   - [Methods](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem#static-methods)  
     - [GetStaticManagers](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-GetStaticManagers)  
-    - GetInstanceManagers  
-    - GetDataManagers  
-    - GetManager  
-    - CreateNewBackgroundJobWorker  
-    - ChangeSettingBackgroundWorker  
-    - GetBackgroundWorker  
-    - AddBackgroundJob  
-    - AddForegroundJob  
-    - IsThisMainthread  
-    - [StartBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-StartBackgroundUpdate)  
-    - [StartUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-StartUnityUpdate)  
-    - [RemoveUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-RemoveUnityUpdate)  
-    - [RemoveBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-RemoveBackgroundUpdate)  
+    - [GetInstanceManager](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-GetInstanceManager)
+    - [GetDataManagers](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-GetDataManager)
+    - [GetManager\<T>](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-GetManager)
+    - [CreateNewBackgroundJobWorker](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-CreateNewBackgroundJobWorker)
+    - [ChangeSettingBackgroundWorker](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-ChangeSettingBackgroundWorker)
+    - [GetBackgroundWorker](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-PM-GetBackgroundWorker)
+    - [AddBackgroundJob](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-AddBackgroundJob)
+    - [AddForegroundJob](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-AddForegroundJob)
+    - [IsThisMainthread](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-IsThisMainthread)
+    - [StartBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-StartBackgroundUpdate)
+    - [StartUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-StartUnityUpdate)
+    - [RemoveUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-RemoveUnityUpdate)
+    - [RemoveBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-RemoveBackgroundUpdate)
 
 - [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase)
   - [SQLiteTable](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTable)
