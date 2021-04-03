@@ -17,3 +17,12 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 ## Description
 
 ## Examples
+
+## Static Methods
+
+| Name               | Description                                                  |
+| :----------------- | ------------------------------------------------------------ |
+| GetStaticManagers  | StaticManager, 혹은 MonoManager를 참조하고, `DontDestroy` 가 `true` 인 매니저 객체들의 목록을 반환합니다. |
+| GetInstanceManager |                                                              |
+|                    |                                                              |
+

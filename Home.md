@@ -8,7 +8,7 @@
 쉬운 FMOD 사용을 위한 컬렉션도 제공됩니다.  
 이 프로젝트는 FMOD Unity Integration package가 유니티 프로젝트에 설치되어있어야됩니다.
 
-## Quick overview
+## Quick Overview
 * [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 은 Mono 기반 Background-Thread framework 입니다.
 * [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 은 백그라운드 스레드에서 Unity 스레드와의 연결을 완전히 보장하지 않습니다.
 (UnityEngine 네임스페이스안 거의 대부분의 메소드들은 백그라운드에서 사용하지 못합니다)

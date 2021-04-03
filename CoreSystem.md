@@ -28,3 +28,37 @@ CoreSystem 개발은 멀티스레드에서 오는 장점을 유니티에서도 �
 ## Description
 ![1](https://user-images.githubusercontent.com/59386372/111844440-662eef00-8946-11eb-92f1-d43907a11102.PNG)
 ![2](https://user-images.githubusercontent.com/59386372/111844447-67f8b280-8946-11eb-83a7-da8cdcb7cb3b.PNG)
+
+## Examples
+
+
+
+## Static Methods
+
+| Name                          | Description                                                  |
+| :---------------------------- | ------------------------------------------------------------ |
+| GetStaticManagers             | StaticManager, 혹은 MonoManager를 참조하고, `DontDestroy` 가 `true` 인 매니저 객체들의 목록을 반환합니다. |
+| GetInstanceManager            | StaticManager, 혹은 MonoManager를 참조하고, `DontDestroy` 가 `false` 인 매니저 객체들의 목록을 반환합니다. |
+| GetDataManager                | StaticDataManager 를 참조하는 모든 데이터 매니저 객체들의 목록을 반환합니다. |
+| GetManager<T>                 | 해당 타입의 매니저가 있으면 반환합니다.                      |
+| CreateNewBackgroundJobWorker  | 새로운 백그라운드잡 Worker 를 생성하고, 인덱스 번호를 반환합니다. |
+| ChangeSettingBackgroundWorker |                                                              |
+| GetBackgroundWorker           | 놀고있는 백그라운드잡 Worker를 반환합니다. 놀고있는 워커가 없을경우, False 를 반환합니다. |
+| AddBackgroundJob              | 워커 스레드에게 해당 잡을 수행하도록 등록합니다.             |
+| AddForegroundJob              | 유니티 메인 스레드에 해당 잡을 수행하도록 등록합니다.        |
+| IsThisMainthread              | 이 메소드가 실행된 스레드가 유니티 메인스레드인지 반환합니다. |
+| StartBackgroundUpdate         |                                                              |
+| StartUnityUpdate              |                                                              |
+| RemoveUnityUpdate             |                                                              |
+| RemoveBackgroundUpdate        |                                                              |
+
+## Static Events
+
+| Name                    | Description                                                  |
+| :---------------------- | ------------------------------------------------------------ |
+| OnBackgroundStart       | 백그라운드 스레드에서 한번만 실행될 함수를 넣을 수 있습니다. |
+| OnBackgroundUpdate      | 백그라운드 스레드에서 반복적으로 실행될 함수를 넣을 수 있습니다. |
+| OnBackgroundAsyncUpdate | 백그라운드 스레드에서 유니티 프레임 동기화하여 반복적으로 실행될 함수를 넣을 수 있습니다. |
+| OnUnityStart            | 유니티 업데이트 전 한번만 실행될 함수를 넣을 수 있습니다.    |
+| OnUnityUpdate           | 유니티 프레임에 맞춰 반복적으로 실행될 함수를 넣을 수 있습니다. |
+
