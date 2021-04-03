@@ -3,9 +3,7 @@ _Namespace: Syadeu_
 public sealed class CoreSystem : StaticManager<CoreSystem>
 ```
 
-[StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager), 
-[StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager), 
-[MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager) 를 참조한 모든 객체들의 매니저입니다.
+[StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager), [StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager), [MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager) 를 참조한 모든 객체들의 매니저입니다.
 
 **Inheritance**: [StaticManager\<T>](https://github.com/Syadeu/CoreSystem/wiki/StaticManager) -> [CoreSystem](https://github.com/Syadeu/CoreSystem/blob/main/Runtime/CoreSystem.cs)  
 
@@ -33,6 +31,16 @@ CoreSystem 개발은 멀티스레드에서 오는 장점을 유니티에서도 �
 
 
 
+## Delegates
+
+| Name           | Description |
+| :------------- | ----------- |
+| Awaiter        |             |
+| BackgroundWork |             |
+| UnityWork      |             |
+
+
+
 ## Static Methods
 
 | Name                          | Description                                                  |
@@ -47,10 +55,10 @@ CoreSystem 개발은 멀티스레드에서 오는 장점을 유니티에서도 �
 | AddBackgroundJob              | 워커 스레드에게 해당 잡을 수행하도록 등록합니다.             |
 | AddForegroundJob              | 유니티 메인 스레드에 해당 잡을 수행하도록 등록합니다.        |
 | IsThisMainthread              | 이 메소드가 실행된 스레드가 유니티 메인스레드인지 반환합니다. |
-| StartBackgroundUpdate         |                                                              |
-| StartUnityUpdate              |                                                              |
-| RemoveUnityUpdate             |                                                              |
-| RemoveBackgroundUpdate        |                                                              |
+| StartBackgroundUpdate         | 새로운 백그라운드 업데이트 루틴을 등록합니다.                |
+| StartUnityUpdate              | 새로운 유니티 업데이트 루틴을 등록합니다.                    |
+| RemoveUnityUpdate             | 커스텀 관리되던 해당 유니티 업데이트 루틴을 제거합니다.      |
+| RemoveBackgroundUpdate        | 커스텀 관리되던 해당 백그라운드 업데이트 루틴을 제거합니다.  |
 
 ## Static Events
 
@@ -61,4 +69,60 @@ CoreSystem 개발은 멀티스레드에서 오는 장점을 유니티에서도 �
 | OnBackgroundAsyncUpdate | 백그라운드 스레드에서 유니티 프레임 동기화하여 반복적으로 실행될 함수를 넣을 수 있습니다. |
 | OnUnityStart            | 유니티 업데이트 전 한번만 실행될 함수를 넣을 수 있습니다.    |
 | OnUnityUpdate           | 유니티 프레임에 맞춰 반복적으로 실행될 함수를 넣을 수 있습니다. |
+
+
+
+## Inherited Members
+
+### Static Properties
+
+| Name                                                         | Description                                      |
+| :----------------------------------------------------------- | ------------------------------------------------ |
+| [Initialized](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-SP-Initialized) | 이 매니저가 생성되고, 초기화되었는지 반환합니다. |
+| [Instance](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-SP-Instance) |                                                  |
+| [MainThread](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-SP-MainThread) |                                                  |
+| [BackgroundThread](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-SP-BackgroundThread) |                                                  |
+
+
+
+### Properties
+
+| Name                                                         | Description |
+| :----------------------------------------------------------- | ----------- |
+| [DisplayName](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-DisplayName) |             |
+| [DontDestroy](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-DontDestroy) |             |
+| [HideInHierarchy](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-HideInHierarchy) |             |
+| [ManualInitialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-ManualInitialize) |             |
+| [Flag](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity-P-Flag) |             |
+
+
+
+### Static Methods
+
+| Name                                                         | Description |
+| :----------------------------------------------------------- | ----------- |
+| [ThreadAwaiter](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity-SM-ThreadAwaiter) |             |
+| [AwaitForNotNull](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity-SM-AwaitForNotNull) |             |
+
+
+
+### Protected Static Methods
+
+| Name                                                         | Description |
+| :----------------------------------------------------------- | ----------- |
+| [IsMainthread](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PSM-IsMainThread) |             |
+
+
+
+### Public Methods
+
+| Name                                                         | Description |
+| :----------------------------------------------------------- | ----------- |
+| [OnInitialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-OnInitialize) |             |
+| [OnStart](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-OnStart) |             |
+| [Initialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-Initialize) |             |
+| [StartUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StartUnityUpdate) |             |
+| [StartBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StartBackgroundUpdate) |             |
+| [StopUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopUnityUpdate) |             |
+| [StopBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopBackgroundUpdate) |             |
 
