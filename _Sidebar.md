@@ -89,8 +89,8 @@
 - [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
   - [BackgroundJobWorker](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJobWorker)
   - [Delegates](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-Delegates)  
-  - [Events](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-Events)  
-  - [Methods](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-Methods)  
+  - [Events](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem#static-events)  
+  - [Methods](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem#static-methods)  
     - [GetStaticManagers](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-GetStaticManagers)  
     - GetInstanceManagers  
     - GetDataManagers  
