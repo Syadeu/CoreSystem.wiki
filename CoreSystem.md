@@ -29,6 +29,168 @@ CoreSystem 개발은 멀티스레드에서 오는 장점을 유니티에서도 �
 
 ## Examples
 
+아래는 CoreSystem에서 관리하는 `iterator` 에서 유니티 Coroutine을 실행하는 방법에 대해 설명합니다.
+
+```c#
+public class CoreSystemTest : MonoBehaviour
+{
+    public IEnumerator TestWhileCoreRoutine()
+    {
+        Debug.Log("Routine Start");
+        yield return null;
+
+        while (true)
+        {
+            yield return null;
+        }
+    }
+    public IEnumerator Start()
+    {
+        CoreRoutine routine = CoreSystem.StartUnityUpdate(this, TestWhileCoreRoutine());
+
+        Debug.Log("Wait 2 seconds");
+        yield return new WaitForSeconds(2);
+
+        Debug.Log($"{routine.IsRunning} isrunning");
+        yield return new WaitForSeconds(1);
+
+        BackgroundJob job = CoreSystem.RemoveUnityUpdate(routine);
+        yield return new WaitForBackgroundJob(job);
+        Debug.Log("remove routine");
+
+        Debug.Log($"{routine.IsRunning} isrunning");
+    }
+    
+    // Expected Logs
+    //
+    // Wait 2 seconds
+    // true isrunning
+    // remove routine
+    // false isrunning
+}
+```
+
+CoreSystem에 해당 `iterator`를 등록하는 것이지, 즉시 시작하는 것이 아님을 유의하여야합니다.
+
+
+
+아래는 CoreSystem에서 관리하는 백그라운드 스레드에서 `iterator`를 실행하는 방법에 대해 설명합니다.
+
+```c#
+public class CoreSystemTest : MonoBehaviour
+{
+    public IEnumerator TestWhileCoreRoutine()
+    {
+        Debug.Log("Routine Start");
+        yield return null;
+
+        while (true)
+        {
+            yield return null;
+        }
+    }
+    public IEnumerator Start()
+    {
+        CoreRoutine routine = CoreSystem.StartBackgroundUpdate(this, TestWhileCoreRoutine());
+
+        Debug.Log("Wait 2 seconds");
+        yield return new WaitForSeconds(2);
+
+        Debug.Log($"{routine.IsRunning} isrunning");
+        yield return new WaitForSeconds(1);
+
+        BackgroundJob job = CoreSystem.RemoveBackgroundUpdate(routine);
+        yield return new WaitForBackgroundJob(job);
+        Debug.Log("remove routine");
+
+        Debug.Log($"{routine.IsRunning} isrunning");
+    }
+    
+    // Expected Logs
+    //
+    // Wait 2 seconds
+    // true isrunning
+    // remove routine
+    // false isrunning
+}
+```
+
+
+
+아래는 간단한 Action `delegate`를 워커 스레드에게 할당하는 방법에 대해 설명합니다.
+
+```c#
+CoreSystem.AddBackgroundJob(
+    () =>
+    {
+		Debug.Log("Hello World!");
+    });
+```
+
+아래는 조금 더 복잡한 잡에 대해 설명합니다.
+
+```c#
+CoreSystem.AddBackgroundJob(
+    () => 
+    {
+        ForegroundJob foreJob = CoreSystem.AddForegroundJob(
+    	    () => 
+                {
+                    Debug.Log("Hello World!");
+                });
+        while (!foreJob.IsDone)
+        {
+            CoreSystem.ThreadAwaiter(1);
+        }
+        
+        Debug.Log("All job is done");
+    });
+
+// Expected Logs
+//
+// Hello World!
+// All job is done
+```
+
+사용자가 새로운 워커 스레드를 생성하고, 해당 워커스레드에게 순차적으로 `delegate`들을 실행하도록 설정할 수 있습니다. 아래는 해당 방법에 대해 설명합니다.
+
+```c#
+public class CoreSystemTest : MonoBehaviour
+{
+    private int m_WorkerIdx = -1;
+    
+    public IEnumerator Start()
+    {
+        m_WorkerIdx = CoreSystem.CreateNewBackgroundJobWorker(isStandAlone: true);
+
+        CoreSystem.AddBackgroundJob(m_WorkerIdx, () =>
+        {
+            Debug.Log("1. Job Started!");
+        }, out BackgroundJob job1);
+        CoreSystem.AddBackgroundJob(m_WorkerIdx, () =>
+        {
+            Debug.Log("2. Job Started!");
+        }, out BackgroundJob job2);
+        CoreSystem.AddBackgroundJob(m_WorkerIdx, () =>
+        {
+            Debug.Log("3. Job Started!");
+        }, out BackgroundJob job3);
+
+        job1.ConnectJob(job2).ConnectJob(job3);
+        yield return new WaitForBackgroundJob(job1);
+
+        Debug.Log("All job is done");
+    }
+    
+    // Expected Logs
+    //
+    // 1. Job Started!
+    // 2. Job Started!
+    // 3. Job Started!
+    // All job is done
+}
+```
+
 
 
 ## Delegates
