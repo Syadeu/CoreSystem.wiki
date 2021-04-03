@@ -105,7 +105,6 @@
     - [StartUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-StartUnityUpdate)
     - [RemoveUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-RemoveUnityUpdate)
     - [RemoveBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-RemoveBackgroundUpdate)
-
 - [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase)
   - [SQLiteTable](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTable)
   - [SQLiteColumn](https://github.com/Syadeu/CoreSystem/wiki/SQLiteColumn)
@@ -113,7 +112,6 @@
   - [SQLiteMigrationTool](https://github.com/Syadeu/CoreSystem/wiki/SQLiteMigrationTool)
   - [SQLiteVersionInfoTableData](https://github.com/Syadeu/CoreSystem/wiki/SQLiteVersionInfoTableData)
   - [SQLiteMigrationData](https://github.com/Syadeu/CoreSystem/wiki/SQLiteMigrationData)
-
 - [FMODSystem](https://github.com/Syadeu/CoreSystem/wiki/FMODSystem)
   - FMODListener
   - FMODSound
