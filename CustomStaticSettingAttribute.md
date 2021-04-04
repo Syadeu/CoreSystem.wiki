@@ -18,3 +18,28 @@ Assets/Resources/{CustomPath}
 ## Description
 
 ## Examples
+
+```c#
+using Syadeu;
+#if UNITY_EDITOR
+using UnityEditor;
+#endif
+
+[CustomStaticSetting("Syadeu/SettingFolder")]
+public sealed class TestSetting : StaticSettingEntity<CreatureList>
+{
+#if UNITY_EDITOR
+    [MenuItem("Syadeu/Edit TestSetting")]
+    public static void MenuItem()
+    {
+        Selection.activeObject = Instance;
+        EditorApplication.ExecuteMenuItem("Window/General/Inspector");
+    }
+#endif
+}
+
+// Expected Asset Folder
+// {UNITY_PATH}/Assets/Resources/Syadeu/SettingFolder
+```
+
+입력한 경로가 없으면 자동으로 폴더를 생성하여 에셋을 생성합니다.
