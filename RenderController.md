@@ -13,4 +13,4 @@ public class RenderController : MonoBehaviour
 ## Remarks
 
 ## Description
-![1](https://user-images.githubusercontent.com/59386372/111844836-1ef52e00-8947-11eb-88ff-1413__378dd1f1.PNG)
+<img src="E:\Syadeu\CoreSystem_Wiki\uploads\rendercontroller_1.PNG" style="zoom: 50%;" />
