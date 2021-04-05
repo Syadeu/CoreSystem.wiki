@@ -42,6 +42,7 @@
     - BinaryGridCell
     - [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid)
     - [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell)
+    - [GridRange](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridRange)
   - [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager)
   - [PrefabList](https://github.com/Syadeu/CoreSystem/wiki/PrefabList)
   - [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)

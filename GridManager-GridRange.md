@@ -1,22 +1,61 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Mono_
 
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public struct GridRange
 ```
 
-간단한 설명
+검색한 셀들의 담고있는 Native Container 입니다.
 
-**Inheritance**: [ScriptableObject](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity) -> TestClass 
-**Derived**: asdasd 
-**Implements**: [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)
+**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> GridRange
 
 ## Overview
-
-* 1
 
 ## Remarks
 
 ## Description
 
 ## Examples
+
+아래는 `#define CORESYSTEM_UNSAFE` 되었을 때 사용 방법입니다.
+
+```c#
+#define CORESYSTEM_UNSAFE
+
+public void GridRangeTest()
+{
+    int _gridIdx = GridManager.CreateGrid(bounds, 1, false);
+    ref GridManager.Grid grid = ref GridManager.GetGrid(in _gridIdx);
+    
+    GridManager.GridRange _range = grid.GetRange(0, 5);
+    unsafe
+    {
+        for (int i = 0; i < _range.Length; i++)
+        {
+            Debug.Log((*_range[i]).Location);
+        }
+    }
+}
+```
+
+
+
+아래는 일반적인 사용 방법입니다.
+
+```c#		
+public void GridRangeTest()
+{
+    int _gridIdx = GridManager.CreateGrid(bounds, 1, false);
+    ref GridManager.Grid grid = ref GridManager.GetGrid(in _gridIdx);
+    
+    GridManager.GridRange _range = grid.GetRange(0, 5);
+    for (int i = 0; i < _range.Length; i++)
+    {
+        Debug.Log(_range[i].Location);
+    }
+}
+```
+
+
+
+------
 
