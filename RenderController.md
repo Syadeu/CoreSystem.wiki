@@ -13,5 +13,8 @@ public class RenderController : MonoBehaviour
 ## Remarks
 
 ## Description
-[[/uploads/RenderController/1.PNG|frame|alt=Inspector View|align=left]]
+
+아래는 RenderController 컴포넌트의 인스펙터 뷰 입니다.
+
+[[/uploads/RenderController/1.PNG]]
 
