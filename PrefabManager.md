@@ -1,7 +1,7 @@
 _Namespace: Syadeu.Mono_
 
 ```csharp
-public abstract class PrefabManager : StaticManager<PrefabManager>
+public class PrefabManager : StaticManager<PrefabManager>
 ```
 
 [PrefabList](https://github.com/Syadeu/CoreSystem/wiki/PrefabList) 의 리스트를 기반으로 작동하는 프리팹 기반 오브젝트 풀링 매니저입니다.

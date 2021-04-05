@@ -5,6 +5,8 @@ public sealed class ForegroundJob : IJob
 
 유니티 메인 스레드에서 단일 [Action](https://docs.microsoft.com/ko-kr/dotnet/api/system.action?view=net-5.0)을 실행할 수 있는 잡 클래스입니다.
 
+**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> ForegroundJob
+
 **Implements**: [IJob](https://github.com/Syadeu/CoreSystem/wiki/IJob)
 
 ## Overview

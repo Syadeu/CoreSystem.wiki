@@ -9,7 +9,7 @@ public sealed class CustomStaticSettingAttribute : Attribute
 
 Assets/Resources/{CustomPath}
 
-**Inheritance**: Attribute -> CustomStaticSettingAttribute  
+**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0)  -> Attribute -> CustomStaticSettingAttribute  
 
 ## Overview
 
