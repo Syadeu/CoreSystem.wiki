@@ -193,6 +193,8 @@ public class CoreSystemTest : MonoBehaviour
 
 
 
+------
+
 ## Delegates
 
 | Name           | Description |
@@ -234,6 +236,8 @@ public class CoreSystemTest : MonoBehaviour
 
 
 
+------
+
 ## Inherited Members
 
 ### Static Properties
@@ -244,6 +248,14 @@ public class CoreSystemTest : MonoBehaviour
 | [Instance](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-SP-Instance) | 싱글톤입니다.                                    |
 | [MainThread](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-SP-MainThread) | 유니티 메인 스레드를 반환합니다.                 |
 | [BackgroundThread](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-SP-BackgroundThread) | 백그라운드 스레드를 반환합니다.                  |
+
+
+
+### Protected Static  Properties
+
+| Name                                                         | Description                                                  |
+| :----------------------------------------------------------- | ------------------------------------------------------------ |
+| [System](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PSP-System) | [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 의 인스턴스 객체를 반환합니다. |
 
 
 
@@ -259,20 +271,20 @@ public class CoreSystemTest : MonoBehaviour
 
 
 
+### Protected Static Methods
+
+| Name                                                         | Description                                                  |
+| :----------------------------------------------------------- | ------------------------------------------------------------ |
+| [IsMainthread](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PSM-IsMainThread) | 이 메소드가 실행된 스레드가 유니티 메인스레드인지 반환합니다. |
+
+
+
 ### Static Methods
 
 | Name                                                         | Description                            |
 | :----------------------------------------------------------- | -------------------------------------- |
 | [ThreadAwaiter](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity-SM-ThreadAwaiter) | 해당 시간만큼 스레드를 `sleep` 합니다. |
 | [AwaitForNotNull](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity-SM-AwaitForNotNull) |                                        |
-
-
-
-### Protected Static Methods
-
-| Name                                                         | Description                                                  |
-| :----------------------------------------------------------- | ------------------------------------------------------------ |
-| [IsMainthread](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PSM-IsMainThread) | 이 메소드가 실행된 스레드가 유니티 메인스레드인지 반환합니다. |
 
 
 
