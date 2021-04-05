@@ -18,6 +18,36 @@ public struct CoreRoutine : IValidation, IEquatable<CoreRoutine>
 
 ## Examples
 
+```c#
+using UnityEditor;
+using Syadeu;
+
+CoreRoutine m_Routine;
+
+public IEnumerator Test()
+{
+	m_Routine = CoreSystem.StartBackgroundUpdate(this, TestIteration());
+    yield return null;
+    Debug.Log(m_Routine.IsRunning);
+    
+    yield return new WaitForSeconds(1);
+    
+    CoreSystem.RemoveBackgroundUpdate(m_Routine);
+    yield return null;
+    Debug.Log(m_Routine.IsRunning);
+}
+
+public IEnumerator TestIteration()
+{
+    while (m_Routine.IsRunning)
+    {
+        yield return null;
+    }
+    
+    Debug.Log("This will never reached");
+}
+```
+
 
 
 ------
