@@ -70,6 +70,11 @@
   - ThreadSafe
 - Structs
   - [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)
+  - BinaryWrapper
+  - BinaryGrid
+  - BinaryGridCell
+  - Grid
+  - GridCell
   - [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase)
   - [SQLiteTable](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTable)
   - [SQLiteColumn](https://github.com/Syadeu/CoreSystem/wiki/SQLiteColumn)
