@@ -37,16 +37,17 @@
   - [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
   - SyadeuSettings
   - [GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager)
-    - BinaryWrapper
+    - [BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper)
     - BinaryGrid
     - BinaryGridCell
-    - Grid
-    - GridCell
+    - [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid)
+    - [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell)
   - [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager)
-  - PrefabList
+  - [PrefabList](https://github.com/Syadeu/CoreSystem/wiki/PrefabList)
+  - [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)
   - [RenderManager](https://github.com/Syadeu/CoreSystem/wiki/RenderManager)
   - [RenderController](https://github.com/Syadeu/CoreSystem/wiki/RenderController)
-  - ConsoleWindow
+  - [ConsoleWindow](https://github.com/Syadeu/CoreSystem/wiki/ConsoleWindow)
   - CommandDefinition
   - CommandField
   - CommandRequires
@@ -70,11 +71,11 @@
   - ThreadSafe
 - Structs
   - [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)
-  - BinaryWrapper
+  - [BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper)
   - BinaryGrid
   - BinaryGridCell
-  - Grid
-  - GridCell
+  - [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid)
+  - [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell)
   - [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase)
   - [SQLiteTable](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTable)
   - [SQLiteColumn](https://github.com/Syadeu/CoreSystem/wiki/SQLiteColumn)
