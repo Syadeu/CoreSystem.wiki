@@ -4,7 +4,7 @@ _Namespace: Syadeu.Mono_
 public struct GridRange
 ```
 
-검색한 셀들의 담고있는 Native Container 입니다.
+검색한 [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 들을 담고있는 Native Container 입니다.
 
 **Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> GridRange
 

@@ -14,13 +14,13 @@ public class GridManager : StaticManager<GridManager>
 * `#define CORESYSTEM_UNSAFE`를 통해, 포인터로 대규모 그리드 탐색을 할 수 있습니다. 
 
 ## Remarks
-GridManager는 쉽게 말해, 월드를 평면 좌표에 데이터만으로 재구성한 Grid를 만들어주고, 관리하는 매니저 객체입니다.  
+GridManager는 쉽게 말해, 월드를 평면 좌표에 데이터만으로 재구성한 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 만들어주고, 관리하는 매니저 객체입니다.  
 
-Grid와 각 GridCell들은 사용자가 정의한 커스텀 데이터를 담을 수 있는 강력한 기능을 지원합니다. 단 해당 데이터는 반드시 `struct` 이어야되며, Serializable 어트리뷰트와 ITag 구현부를 상속하여야됩니다. 해당 데이터 내 managed 타입을 포함하지않으면 성능은 더더욱 개선됩니다.  
+[Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 와 각 [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 들은 사용자가 정의한 커스텀 데이터를 담을 수 있는 강력한 기능을 지원합니다. 단 해당 데이터는 반드시 `struct` 이어야되며, Serializable 어트리뷰트와 ITag 구현부를 상속하여야됩니다. 해당 데이터 내 managed 타입을 포함하지않으면 성능은 더더욱 개선됩니다.  
 
 이러한 조건들은 이후 더 강력한 기능인 바이너리 캐스트와 메모리 캐스팅을 위함입니다. C#에서의 managed 타입은 메모리 사이즈를 측정할 수 없어 불가피하게 Serializable 어트리뷰트를 선언받아 MemoryStream으로 바이너리 변환을 시도합니다. 탐색은 사용자 선언부에 따라, 인덱스가 아닌 포인터 탐색으로 조금 더 빠른 접근도 지원합니다.  
 
-Grid를 바이너리 형태로 변환하려면 반드시 BinaryWrapper 로 변환되어야하며, 다시 바이너리를 Grid를 가져올때도 바이너리에서  BinaryWrapper로 먼저 변환되어야합니다. 
+[Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 바이너리 형태로 변환하려면 반드시 [BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper) 로 변환되어야하며, 다시 바이너리를 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 가져올때도 바이너리에서  [BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper) 로 먼저 변환되어야합니다. 
 
 ## Description
 ![1](https://user-images.githubusercontent.com/59386372/111844604-b1e19880-8946-11eb-9e32-6a1211fcc5e5.PNG)
@@ -76,9 +76,9 @@ public void CreateTestGrid()
 }
 ```
 
-GridManager를 통해 그리드를 생성하면 생성된 그리드의 고유 인덱스를 반환합니다. 해당 인덱스를 사용하여 GridManager에게 해당 인덱스의 그리드를 가져오도록 명령할 수 있습니다.
+GridManager를 통해 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 생성하면 생성된 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 의 고유 인덱스를 반환합니다. 해당 인덱스를 사용하여 GridManager에게 해당 인덱스의 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 가져오도록 명령할 수 있습니다.
 
-아래는 그리드를 생성한 후, 바이너리로 변환한 뒤, 다시 그리드로 변환하는 방법에 대해 설명합니다.
+아래는 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 생성한 후, 바이너리로 변환한 뒤, 다시 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 로 변환하는 방법에 대해 설명합니다.
 
 ```c#	
 using UnityEngine;
@@ -186,7 +186,7 @@ public void GridBinaryTest()
 | [DisplayName](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-DisplayName) | Hierarchy에서 표기될 이름을 설정합니다. 빌드에서는 아무런 기능을 하지 않습니다. |
 | [DontDestroy](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-DontDestroy) | 씬이 전환되어도 파괴되지 않을 것인지를 설정합니다.           |
 | [HideInHierarchy](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-HideInHierarchy) | Hierarchy에 표시될지를 설정합니다. 빌드에서는 아무런 기능을 하지 않습니다. |
-| [ManualInitialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-ManualInitialize) | 사용자에 의해 수동으로 초기화 할지를 설정합니다. StaticManager를 상속받고 있으면 값은 무조건 `false`이며 `override` 될 수 없습니다. |
+| [ManualInitialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-ManualInitialize) | 사용자에 의해 수동으로 초기화 할지를 설정합니다. [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)를 상속받고 있으면 값은 무조건 `false`이며 `override` 될 수 없습니다. |
 | [Flag](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity-P-Flag) | 현재 시스템의 종류입니다.                                    |
 
 
@@ -217,6 +217,6 @@ public void GridBinaryTest()
 | [Initialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-Initialize) | 초기화 함수입니다.                                           |
 | [StartUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StartUnityUpdate) | 입력한 `iterator`를 유니티 메인 스레드에서 `iteration` 합니다. |
 | [StartBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StartBackgroundUpdate) | 입력한 `iterator`를 백그라운드 스레드에서 `iteration` 합니다. |
-| [StopUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopUnityUpdate) | 입력한 CoreRoutine을 정지합니다.                             |
-| [StopBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopBackgroundUpdate) | 입력한 CoreRoutine을 정지합니다.                             |
+| [StopUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopUnityUpdate) | 입력한 [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine) 을 정지합니다. |
+| [StopBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopBackgroundUpdate) | 입력한 [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)을 정지합니다. |
 
