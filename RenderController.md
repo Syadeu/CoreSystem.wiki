@@ -13,4 +13,5 @@ public class RenderController : MonoBehaviour
 ## Remarks
 
 ## Description
-[[/uploads/RenderController/1.PNG]|frame|alt=Inspector View|align=left]
+[[/uploads/RenderController/1.PNG|frame|alt=Inspector View|align=left]]
+
