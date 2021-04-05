@@ -133,26 +133,26 @@ public void GridBinaryTest()
 
 ## Static Properties
 
-| Name           | Description |
-| :------------- | ----------- |
-| NormalColor    |             |
-| HighlightColor |             |
-| DisableColor   |             |
+| Name           | Description                                                  |
+| :------------- | ------------------------------------------------------------ |
+| NormalColor    | [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 의 기본 컬러 값 입니다. |
+| HighlightColor | [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 의 강조 컬러 값 입니다. |
+| DisableColor   | [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 의 비활성 컬러 값 입니다. |
 
 
 
 ## Static Methods
 
-| Name             | Description |
-| :--------------- | ----------- |
-| ClearGrids       |             |
-| ClearEditorGrids |             |
-| HasGrid          |             |
-| GetGrid          |             |
-| CreateGrid       |             |
-| UpdateGrid       |             |
-| ExportGrids      |             |
-| ImportGrids      |             |
+| Name             | Description                                                  |
+| :--------------- | ------------------------------------------------------------ |
+| ClearGrids       | 모든 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 들을 Dispose 하고 메모리에서 방출합니다. |
+| ClearEditorGrids | 모든 에디터 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 들을 Dispose 하고 메모리에서 방출합니다. Runtime 에서는 빌드되지 않는 메소드입니다. |
+| HasGrid          | 해당 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 가 있는지 반환합니다. |
+| GetGrid          | 해당 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 반환합니다. |
+| CreateGrid       | 지정한 값으로 새로운 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 작성하여 인덱스를 반환합니다. |
+| UpdateGrid       | 지정한 인덱스의 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 지정한 값으로 업데이트합니다. |
+| ExportGrids      | 모든 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 들을 바이너리로 변환하여 반환합니다. |
+| ImportGrids      | 입력한 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 들을 사용할 수 있게 GridManager에 등록합니다. |
 
 
 
