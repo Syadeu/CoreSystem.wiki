@@ -18,3 +18,54 @@ StaticManager와 동일한 override Property이 존재하고, override ManualIni
 Override로 StaticManager와 유사하게 만들 수 있지만, Instant 변수에 접근시 싱글톤이 즉시 생성되는 것이 아니기에 이 점을 유의하여야됩니다. 
 
 ## Description
+
+## Examples
+
+아래는 간단한 MonoManager를 만드는 방법에 대해 설명합니다.
+
+```c#
+public sealed class TestMonoManager : MonoManager<TestMonoManager>
+{
+    // 기본값은 null 입니다.
+    public override string DisplayName => "IMTESTMONO";
+    
+    // 기본값은 false 입니다.
+    public override bool DontDestory => false;
+    
+    // 기본값은 false 입니다.
+    public override bool HideInHierarchy => false;
+    
+    // 이 매니저가 Awake 함수에서 Initialize 함수를 호출할 것인지를 설정합니다.
+    // 기본값은 false 입니다.
+    public override bool ManualInitialize => false;
+    
+    public string m_UserStringValue = null;
+    public int m_UserIntValue = 0;
+    
+    protected override void Awake()
+    {
+        Debug.Log($"1. Has Instance = {HasInstance}\n1. Is Initialized = {Initialized}");
+        // 이 base.Awake()를 절때 지우면 안됩니다.
+        base.Awake();
+        Debug.Log($"2. Has Instance = {HasInstance}\n2. Is Initialized = {Initialized}");
+    }
+    public override void OnInitialize()
+    {
+        Debug.Log("Initialized");
+    }
+    public override void OnStart()
+    {
+        Debug.Log("Started");
+    }
+    
+    // Expected Log
+    //
+    // 1. Has Instance = false
+    // 1. Is Initialized = false
+    // Initialized
+    // Started
+    // 2. Has Instance = true
+    // 2. Is Initialized = true
+}
+```
+

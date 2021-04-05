@@ -72,8 +72,6 @@ public class CoreSystemTest : MonoBehaviour
 
 CoreSystem에 해당 `iterator`를 등록하는 것이지, 즉시 시작하는 것이 아님을 유의하여야합니다.
 
-
-
 아래는 CoreSystem에서 관리하는 백그라운드 스레드에서 `iterator`를 실행하는 방법에 대해 설명합니다.
 
 ```c#
