@@ -76,6 +76,7 @@
   - BinaryGridCell
   - [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid)
   - [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell)
+  - [GridRange](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridRange)
   - [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase)
   - [SQLiteTable](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTable)
   - [SQLiteColumn](https://github.com/Syadeu/CoreSystem/wiki/SQLiteColumn)

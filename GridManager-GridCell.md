@@ -1,12 +1,12 @@
 _Namespace: Syadeu.Mono_
 
 ```csharp
-public struct Grid : IValidation, IEquatable<Grid>, IDisposable
+public struct GridCell : IValidation, IEquatable<GridCell>, IDisposable
 ```
 
 
 
-**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> Grid
+**Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> GridCell
 
 **Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation), IEquatable\<T>, IDisposable
 
