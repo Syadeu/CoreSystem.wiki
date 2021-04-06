@@ -86,7 +86,7 @@ public void TestPullingTestRecycle()
 | Name                     | Description                                                  |
 | :----------------------- | ------------------------------------------------------------ |
 | GetRecycleObject\<T>     | 해당 타입과 일치하는 리사이클 인스턴스를 받아옵니다.         |
-| GetRecycleObject         | PrefabList에서 리스트 인덱스(PrefabList.m_ObjectSettings)값으로 재사용 인스턴스를 받아옵니다. |
+| GetRecycleObject         | PrefabList에서 리스트 인덱스(PrefabList.m_ObjectSettings) 값으로 재사용 인스턴스를 받아옵니다. |
 | ReleaseTerminatedObjects | 현재 Terminated 처리된 재사용 오브젝트들을 메모리에서 방출합니다. |
 
 ## Public Methods

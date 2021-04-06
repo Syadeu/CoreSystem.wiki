@@ -1,18 +1,12 @@
 _Namespace: Syadeu_
 
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public abstract class SettingEntity : ScriptableObject
 ```
 
-간단한 설명
-
-**Inheritance**: [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity) -> TestClass 
-**Derived**: asdasd 
-**Implements**: [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)
+**Inheritance**: [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) -> SettingEntity
 
 ## Overview
-
-* 1
 
 ## Remarks
 
@@ -23,4 +17,10 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 
 
 ------
+
+## Protected Static Methods
+
+| Name         | Description                                                  |
+| :----------- | ------------------------------------------------------------ |
+| IsMainthread | 이 메소드가 실행된 스레드가 유니티 메인 스레드인지 반환합니다. |
 
