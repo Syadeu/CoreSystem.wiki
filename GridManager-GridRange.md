@@ -59,3 +59,9 @@ public void GridRangeTest()
 
 ------
 
+## Public Methods
+
+| Name    | Description            |
+| :------ | ---------------------- |
+| Dispose | 메모리에서 방출합니다. |
+
