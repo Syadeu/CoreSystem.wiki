@@ -18,6 +18,43 @@ public struct Grid : IValidation, IEquatable<Grid>, IDisposable
 
 ## Examples
 
+```c#
+using UnityEngine;
+using Syadeu;
+using Syadeu.Mono;
+
+public class TestMono : Monobehaviour
+{
+    private int m_GridIdx;
+    
+    public void CreateGrid()
+    {
+        m_GridIdx = GridManager.CreateGrid
+        (
+        	// 그리드의 총 크기를 넣습니다.
+        	new Bounds(Vector3.zero, Vector3.one * 10),
+        	// 그리드 셀의 크기를 결정합니다.
+        	// 그리드 셀은 무조건 정사각형으로 생성되며,
+        	// 입력한 값은 세로폭, 가로폭이 됩니다.
+        	gridCellSize: 1,
+        	// 이 그리드가 유니티 NavMesh 에 영향받는 그리드인지를 설정합니다.
+        	enableNavMesh: false
+	    );
+    }
+    public ref GridManager.Grid GetGrid()
+    {
+        // 앞에서 생성한 그리드를 가져옵니다.
+        return ref GridManager.GetGrid(m_GridIdx);
+    }
+    
+    private void Awake()
+    {
+        ref GridManager.Grid _grid = GetGrid();
+        Debug.Log($"{m_GridIdx} == {_grid.Idx}");
+    }
+}
+```
+
 
 
 ------
