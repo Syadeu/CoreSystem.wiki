@@ -4,7 +4,7 @@ _Namespace: Syadeu.Mono_
 public struct GridCell : IValidation, IEquatable<GridCell>, IDisposable
 ```
 
-
+[Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 내 각 타일입니다.
 
 **Inheritance**: [Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=net-5.0) -> GridCell
 

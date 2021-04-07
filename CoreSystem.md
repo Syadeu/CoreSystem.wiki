@@ -294,7 +294,7 @@ public class CoreSystemTest : MonoBehaviour
 | [OnStart](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-OnStart) | 초기화가 다 끝나고 실행될 함수입니다.                        |
 | [Initialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-Initialize) | 초기화 함수입니다.                                           |
 | [StartUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StartUnityUpdate) | 입력한 `iterator`를 유니티 메인 스레드에서 `iteration` 합니다. |
-| [StartBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StartBackgroundUpdate) | 입력한 `iterator`를 백그라운드 스레드에서 `iteration` 합니다. |
-| [StopUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopUnityUpdate) | 입력한 CoreRoutine을 정지합니다.                             |
-| [StopBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopBackgroundUpdate) | 입력한 CoreRoutine을 정지합니다.                             |
+| [StartBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-StartBackgroundUpdate) | 입력한 `iterator`를 백그라운드 스레드에서 `iteration` 합니다. |
+| [StopUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-RemoveUnityUpdate) | 입력한 CoreRoutine을 정지합니다.                             |
+| [StopBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem-SM-RemoveBackgroundUpdate) | 입력한 CoreRoutine을 정지합니다.                             |
 
