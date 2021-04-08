@@ -66,7 +66,6 @@ public class TestRecycle : RecycleableMonobehaviour
 public void TestPullingTestRecycle()
 {
     // 받아올 타입을 지정하면, 자동으로 해당 스크립트가 달린 유후 인스턴스를 받아옵니다.
-    // 이 메소드는 ThreadSafe 하지 않으므로, 유니티 스레드에서만 사용되어야합니다.
     TestRecycle obj = PrefabManager.GetRecycleObject<TestRecycle>();
     obj.CallLog();
     obj.Terminate();
