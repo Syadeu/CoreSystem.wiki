@@ -14,8 +14,6 @@ public interface ITerminate
 
 ## Overview
 
-* 1
-
 ## Remarks
 
 ## Description
