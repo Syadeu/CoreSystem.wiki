@@ -118,6 +118,114 @@ public void GridBinaryTest()
 
 
 
+만들어진 그리드를 런타임에서 사용하기 위해, 월드 좌표값으로 Grid 를 가져올 수 있습니다. 아래는 해당 방법에 대해 설명합니다.
+
+```c#
+// User class 가 정의되있다는 전제하에, User의 transform 을 받아서
+// 해당 position의 Grid 와 GridCell 을 가져옵니다.
+
+private User m_User;
+public void GetGridAndCell()
+{
+    // Grid 는 구조체이므로, 포인터로 넘겨받아야지 실제 Grid를 수정할 수 있습니다.
+    // ref 를 명시하지않으면, 복사본을 반환합니다.
+    // m_User의 transform.position 으로 해당 위치에 존재하는 Grid 를 가져옵니다.
+    ref GridManager.Grid _grid = ref GridManager.GetGrid(m_User.transform.position);
+   
+    // m_User의 transform.position 으로 해당 위치의 GridCell 을 반환합니다.
+    ref GridManager.GridCell _cell = ref _grid.GetCell(m_User.transform.position);
+    
+    /*
+    	... Some Data Works ...
+    */
+}
+```
+
+
+
+Grid 와 GridCell 에는 CustomData 라는 사용자 데이터를 할당할 수 있습니다.  
+아래는 CustomData 구조체를 선언하고, 해당 데이터를 쓰고, 읽는 방법에 대해 설명합니다.
+
+```c#
+// 커스텀 데이터는 ITag interface 를 무조건 상속받아야되고, struct 타입이어야됩니다.
+// struct 데이터 타입에 unmanaged 타입이 되면 binary serialize 성능이 소폭 개선됩니다.
+public struct TestDataStruct : ITag
+{
+    public UserTagFlag UserTag { get; set; }
+    public CustomTagFlag CustomTag { get; set; }
+    
+    // 의도치않은 데이터 수정을 미연에 방지하기 위해 Property 로 선언합니다.
+    // Member 이어도 상관없습니다.
+    public int TestInteger { get; set; }
+    public bool TestBoolen { get; set; }
+}
+
+public void GridCustomDataTest()
+{
+    // Grid가 이미 Vector3(0, 0, 0) 좌표에 존재한다는 가정하에 시작됩니다.
+    ref GridManager.Grid _grid = ref GridManager.GetGrid(UnityEngine.Vector3.zero);
+
+    // 커스텀 데이터는 최상위 구조체인 Grid 에도 할당될 수 있습니다.
+    // 이 예제에서는 GridCell 에 데이터를 할당합니다.
+    ref GridManager.GridCell _cell = ref _grid.GetCell(UnityEngine.Vector3.zero);
+    
+    // 할당할 데이터를 먼저 작성합니다.
+    TestDataStruct data = new TestDataStruct
+    {
+        TestInteger = 1,
+        TestBoolen = true
+    };
+    
+    // 작성한 데이터를 할당합니다.
+    _cell.SetCustomData(data);
+    
+    /*
+    	... Some Data Works ...
+    */
+    
+    // 데이터가 잘 들어가있는지 불러와 확인합니다.
+    _cell.GetCustomData<TestDataStruct>(out TestDataStruct _customData);
+    UnityEngine.Debug.Log($"{_customData.TestInteger}, {_customData.TestBoolen}");
+}
+```
+
+
+
+상위 Grid 내, GridCell 의 값이 변경되었음을 알리는 GridCell.SetDirty() 메소드가 존재합니다.  
+이 메소드로 해당 GridCell 이 Dirty Marked 되면 상위 Grid 에서 실행할 `delegate` 를 지정할 수 있습니다.
+
+Dirty Mark 는 사용자가 새로운 커스텀 데이터를 할당하거나 제거했을때도 작동하며, 루트 셀을 지정하여 의존성을 지닌 GridCell 이 되었을 때에도 자동으로 동작합니다.
+
+아래는 Dirty Flag 에 대해 설명합니다.
+
+```c#
+public void GridDirtyFlagTest()
+{
+    // 먼저 그리드를 받아옵니다. 해당 예제에서는 Vector(0, 0, 0)에 그리드가 있다고 가정합니다.
+    ref GridManager.Grid _grid = ref GridManager.GetGrid(Vector3.zero);
+    
+    // 유니티 스레드에서 작동할 delegate를 지정합니다.
+    // _targetGrid 는 Dirty Marked 된 상위 Grid 이며, _targetCell 은 주체가 된 GridCell 입니다.
+    _grid.OnDirtyMarked(
+        (ref GridManager.Grid _targetGrid, ref GridManager.GridCell _targetCell) =>
+        
+        });
+    
+    // 백그라운드 스레드에서 비동기로 작동할 delegate를 지정합니다.
+    // _targetGrid 는 Dirty Marked 된 상위 Grid 이며, _targetCell 은 주체가 된 GridCell 입니다.
+    _grid.OnDirtyMarkedAsync(
+        (ref GridManager.Grid _targetGrid, ref GridManager.GridCell _targetCell) =>
+
+        });
+    
+    ref GridManager.GridCell _cell = ref _grid.GetCell(Vector3.zero);
+    // 해당 셀을 Dirty Mark 함으로써, 위에서 지정한 delegate 가 실행되도록 합니다.
+    _cell.SetDirty();
+}
+```
+
+
+
 ------
 
 ## Delegates
