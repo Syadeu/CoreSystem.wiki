@@ -10,7 +10,7 @@ public abstract class RecycleableMonobehaviour : MonoBehaviour, IRecycleable, IT
 
 **Derived**: [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)
 
-**Implements**: IRecycleable, ITerminate
+**Implements**: [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable), ITerminate
 
 ## Overview
 

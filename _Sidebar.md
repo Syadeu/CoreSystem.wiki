@@ -7,6 +7,7 @@
   - [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
   - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)
   - ITag
+  - ITerminate
 - Enums
   - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
   - [SystemFlag](https://github.com/Syadeu/CoreSystem/wiki/SystemFlag)
@@ -21,7 +22,7 @@
   - [StaticManagerIntializeOnLoadAttribute](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerIntializeOnLoadAttribute)
   - [SQLiteTableAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTableAttribute)
   - [SQLiteDatabaseAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabaseAttribute)
-- Abstruct Classes
+- Abstract Classes
   - [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)
   - [StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager)
   - [MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager)

@@ -54,9 +54,13 @@ public void InitializeDatabase()
 아래는 헷갈리는 `string` 형식의 쿼리문으로 테이블을 구성하는 방법이 아닌, 보다 익숙한 형태로 테이블을 정의하는 방법과 생성에 대해 설명합니다.
 
 ```csharp
+// SQLiteTable 임을 알리는 어트리뷰트를 선언하여야지 테이블 구조가 선언됩니다.
 [SQLiteTable]
 public struct SQLiteTestTableData
 {
+    // 구조체 내 값들은 Property 를 권장하지만, Member도 사용 할 수 있습니다.
+    // Property로 값을 선언하면 사용자가 외부에서 해당 Property 내부의 값을 임으로 수정할 수 없게하는 안전장치가 됩니다.
+    
     [SQLiteDatabase(IsPrimaryKey = true)] public int Idx { get; set; }
     [SQLiteDatabase] public string TestString { get; set; }
     [SQLiteDatabase] public float TestSingle { get; set; }
@@ -83,6 +87,7 @@ public IEnumerator CreateNewTableWithStruct()
     
     Assert.IsTrue(db.HasTable("TestTable"), "TestTable Create Failed");
 }
+
 public IEnumerator CreateNewTableWithRawData()
 {
     // 먼저 db를 로드합니다.
@@ -104,6 +109,7 @@ public IEnumerator CreateNewTableWithRawData()
     
     Assert.IsTrue(db.HasTable("TestTable"), "TestTable Create Failed");
 }
+
 public IEnumerator CreateNewTableWithStructList()
 {
     // 먼저 db를 로드합니다.
