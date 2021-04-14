@@ -33,8 +33,8 @@ public struct SQLiteColumn : IValidation
 
 ## Public Methods
 
-| Name         | Description |
-| :----------- | ----------- |
-| GetValue\<T> |             |
-| IsValid      |             |
+| Name         | Description                |
+| :----------- | -------------------------- |
+| GetValue\<T> | 해당 열의 값을 반환합니다. |
+| IsValid      | 이 컬럼이 유효한가요?      |
 
