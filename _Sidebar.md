@@ -7,7 +7,7 @@
   - [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
   - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)
   - ITag
-  - ITerminate
+  - [ITerminate](https://github.com/Syadeu/CoreSystem/wiki/ITerminate)
 - Enums
   - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
   - [SystemFlag](https://github.com/Syadeu/CoreSystem/wiki/SystemFlag)
