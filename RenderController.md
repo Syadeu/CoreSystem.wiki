@@ -18,3 +18,37 @@ public class RenderController : MonoBehaviour
 
 [[/uploads/RenderController/1.PNG]]
 
+
+
+------
+
+## Fields
+
+| Name                     | Description |
+| :----------------------- | ----------- |
+| IsStandalone             |             |
+| `serialized` m_Camera    |             |
+| `serialized` m_Offset    |             |
+| AdditionalRenders        |             |
+| `serialized` OnVisible   |             |
+| `serialized` OnInvisible |             |
+
+
+
+## Properties
+
+| Name        | Description |
+| :---------- | ----------- |
+| IsInvisible |             |
+| IsForcedOff |             |
+
+
+
+## Public Methods
+
+| Name           | Description |
+| :------------- | ----------- |
+| GetScreenPoint |             |
+| RenderOff      |             |
+| RenderOn       |             |
+
