@@ -22,7 +22,7 @@ FMOD 메인 시스템 사운드 컨트롤러입니다.
 
 이 시스템은 전체적인 부분에서 FMOD와의 연결을 보장해주는 다리 역할을 합니다.
 
-이후, 실제 재생이나 설정등은 [FMODSound](https://github.com/Syadeu/CoreSystem/wiki/FMODSound), FMODSettings 내부에서 관리하게 됩니다.
+이후, 실제 재생이나 설정등은 [FMODSound](https://github.com/Syadeu/CoreSystem/wiki/FMODSound), [FMODSettings](https://github.com/Syadeu/CoreSystem/wiki/FMODSettings) 내부에서 관리하게 됩니다.
 
 ## Examples
 
@@ -58,11 +58,11 @@ FMOD 메인 시스템 사운드 컨트롤러입니다.
 | :------------------ | ------------------------------------------------------------ |
 | FMODStudioSystem    | FMOD Unity Integration 의 StudioSystem 인스턴스를 반환합니다. |
 | FMODCoreSystem      | FMOD Unity Integration 의 CoreSystem 인스턴스를 반환합니다.  |
-| SoundLists          | 등록된 모든 SoundList 들의 Dictionary 입니다.                |
+| SoundLists          | 등록된 모든 [SoundList](https://github.com/Syadeu/CoreSystem/wiki/SoundList) 들의 Dictionary 입니다. |
 | SoundRooms          | 등록된 모든 SoundRooms 들의 Dictionary 입니다.               |
-| CurrentListenerRoom | 현재 메인 FMODListener 가 위치해 있는 SoundRoom 을 반환합니다. |
-| MainListener        | 현재 메인 FMODListener 를 반환합니다.                        |
-| MainListenerTarget  | 현제 메인 FMODListener 의 타겟 Transform 을 반환합니다.      |
+| CurrentListenerRoom | 현재 메인 [FMODListener](https://github.com/Syadeu/CoreSystem/wiki/FMODListener) 가 위치해 있는 SoundRoom 을 반환합니다. |
+| MainListener        | 현재 메인 [FMODListener](https://github.com/Syadeu/CoreSystem/wiki/FMODListener) 를 반환합니다. |
+| MainListenerTarget  | 현제 메인 [FMODListener](https://github.com/Syadeu/CoreSystem/wiki/FMODListener) 의 타겟 Transform 을 반환합니다. |
 
 
 
@@ -119,7 +119,7 @@ FMOD 메인 시스템 사운드 컨트롤러입니다.
 | [DisplayName](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-DisplayName) | Hierarchy에서 표기될 이름을 설정합니다. 빌드에서는 아무런 기능을 하지 않습니다. |
 | [DontDestroy](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-DontDestroy) | 씬이 전환되어도 파괴되지 않을 것인지를 설정합니다.           |
 | [HideInHierarchy](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-HideInHierarchy) | Hierarchy에 표시될지를 설정합니다. 빌드에서는 아무런 기능을 하지 않습니다. |
-| [ManualInitialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-ManualInitialize) | 사용자에 의해 수동으로 초기화 할지를 설정합니다. StaticManager를 상속받고 있으면 값은 무조건 `false`이며 `override` 될 수 없습니다. |
+| [ManualInitialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-P-ManualInitialize) | 사용자에 의해 수동으로 초기화 할지를 설정합니다. [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)를 상속받고 있으면 값은 무조건 `false`이며 `override` 될 수 없습니다. |
 | [Flag](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity-P-Flag) | 현재 시스템의 종류입니다.                                    |
 
 
