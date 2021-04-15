@@ -16,13 +16,13 @@ FMOD 메인 시스템 사운드 컨트롤러입니다.
 
 ## Remarks
 
-이 시스템은 독립적으로 작동하지 않고, FMODListener, FMODSettings, FMODSound, SoundList, SoundRoom 와 연결되어 작동합니다.
+이 시스템은 독립적으로 작동하지 않고, [FMODListener](https://github.com/Syadeu/CoreSystem/wiki/FMODListener), [FMODSettings](https://github.com/Syadeu/CoreSystem/wiki/FMODSettings), [FMODSound](https://github.com/Syadeu/CoreSystem/wiki/FMODSound), [SoundList](https://github.com/Syadeu/CoreSystem/wiki/SoundList), SoundRoom 와 연결되어 작동합니다.
 
 ## Description
 
 이 시스템은 전체적인 부분에서 FMOD와의 연결을 보장해주는 다리 역할을 합니다.
 
-이후, 실제 재생이나 설정등은 FMODSound, FMODSettings 내부에서 관리하게 됩니다.
+이후, 실제 재생이나 설정등은 [FMODSound](https://github.com/Syadeu/CoreSystem/wiki/FMODSound), FMODSettings 내부에서 관리하게 됩니다.
 
 ## Examples
 

@@ -55,6 +55,7 @@
     - CommandField
     - CommandRequires
   - [FMODSystem](https://github.com/Syadeu/CoreSystem/wiki/FMODSystem)
+    * [FMODSettings](https://github.com/Syadeu/CoreSystem/wiki/FMODSettings)
     * [FMODListener](https://github.com/Syadeu/CoreSystem/wiki/FMODListener)
     * [FMODSound](https://github.com/Syadeu/CoreSystem/wiki/FMODSound)
     * [SoundList](https://github.com/Syadeu/CoreSystem/wiki/SoundList)
