@@ -31,6 +31,7 @@
   - [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity)
   - [SettingEntity](https://github.com/Syadeu/CoreSystem/wiki/SettingEntity)
   - [RecycleableMonoBehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour)
+  - [RecycleableDatabase](https://github.com/Syadeu/CoreSystem/wiki/RecycleableDatabase)
   - ObservableBag
   - DataBehaviour
   - DataComponent
