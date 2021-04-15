@@ -30,6 +30,9 @@ public struct TestTable
     // 이 어트리뷰트가 없으면 해당 변수는 Injection에서 무시됩니다.
     [SQLiteDatabase] public int Idx { get; set; }
     [SQLiteDatabase] public string TestValue { get; set; }
+    
+    // 이 변수는 SQLiteDatabase 에 의해 db에 저장되지않는 변수입니다.
+    public bool TestBoolen { get; set; }
 }
 ```
 
