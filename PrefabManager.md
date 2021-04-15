@@ -15,7 +15,7 @@ public class PrefabManager : StaticManager<PrefabManager>
 
 ## Remarks
 
-이 매니저는 상단 메뉴의 Syadeu -> Edit Prefab List 을 선택하면 나오는 [PrefabList](https://github.com/Syadeu/CoreSystem/wiki/PrefabList) ScriptableObject를 기반으로 작동합니다. 해당 에셋내 아무 리스트가 없으면 사용시 에러가 발생합니다.
+이 매니저는 상단 메뉴의 CoreSystem -> Edit Prefab List 을 선택하면 나오는 [PrefabList](https://github.com/Syadeu/CoreSystem/wiki/PrefabList) ScriptableObject를 기반으로 작동합니다. 해당 에셋내 아무 리스트가 없으면 사용시 에러가 발생합니다.
 
 ## Description
 
