@@ -5,7 +5,7 @@
 
 백그라운드 스레드에서 Mono 객체들을 접근하기위한 각종 Thread-Safe Entity abstract class 들을 지원하며, 이를 통해 백그라운드에서 Mono 객체를 안전하게 접근하여 사용 할 수 있습니다.
 
-쉬운 FMOD 사용을 위한 컬렉션도 제공됩니다. 
+쉬운 FMOD 사용을 위한 컬렉션, [FMODSystem](https://github.com/Syadeu/CoreSystem/wiki/FMODSystem) 도 제공됩니다. 
 
 ## Quick Overview
 * [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 은 Mono 기반 Background-Thread framework 입니다.
@@ -16,4 +16,5 @@
 * [MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager) 는 사용자가 싱글톤 객체를 만들 수 있게 도와주는 Mono abstruct class입니다.
 * [StaticSettingEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticSettingEntity) 는 백그라운드 스레드에서 즉시 싱글톤 [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) 객체를 만들 수 있는 Mono abstruct class입니다.
 * [BackgroundJob](https://github.com/Syadeu/CoreSystem/wiki/BackgroundJob), [ForegroundJob](https://github.com/Syadeu/CoreSystem/wiki/ForegroundJob) 는 각각 백그라운드, 유니티 스레드에서 delegate를 실행할 수 있는 객체입니다.
+* [GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager) 는 그리드를 데이터로 제작하여 방대한 데이터를 담기 위한 시스템입니다.
 * [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase) 는 비동기 및 편리한 작업을 위한 데이터베이스 시스템입니다.

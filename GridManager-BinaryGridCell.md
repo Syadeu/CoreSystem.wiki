@@ -4,7 +4,7 @@ _Namespace: Syadeu.Mono_
 internal struct BinaryGridCell
 ```
 
-**Inheritance**: System.Object -> BinaryGridCell
+**Inheritance**: System.[Object](https://docs.microsoft.com/en-us/dotnet/api/system.object?view=net-5.0) -> BinaryGridCell
 
 ## Overview
 
