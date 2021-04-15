@@ -3,9 +3,8 @@ _Namespace: Syadeu_
 public abstract class ManagerEntity : UnityEngine.MonoBehaviour
 ```
 
-**Inheritance**: UnityEngine.[MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) -> ManagerEntity 
-
-**Derived**: [StaticManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity), [MonoManager\<T>](https://github.com/Syadeu/CoreSystem/wiki/MonoManager)
+**Inheritance**: UnityEngine.[MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html) -> ManagerEntity  
+**Derived**: [StaticManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerEntity), [MonoManager\<T>](https://github.com/Syadeu/CoreSystem/wiki/MonoManager)  
 
 ## Overview
 

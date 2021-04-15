@@ -6,21 +6,16 @@ public interface ITerminate
 
 [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager) 에서 재사용 풀로 등록하기 위한 interface 입니다.
 
-**Inheritance**: [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object?view=net-5.0) -> ITerminate
-
-**Derived**: [RecycleableMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour)
-
-
-
-## Overview
-
-## Remarks
-
-## Description
-
-## Examples
+**Inheritance**: [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object?view=net-5.0) -> ITerminate  
+**Derived**: [RecycleableMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour)  
 
 
 
 ------
+
+## Properties
+
+| Name      | Description                                          |
+| :-------- | ---------------------------------------------------- |
+| Terminate | 이 오브젝트의 사용이 완료되었음을 알리는 함수입니다. |
 

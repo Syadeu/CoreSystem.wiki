@@ -4,13 +4,9 @@ _Namespace: Syadeu.Mono_
 public abstract class RecycleableMonobehaviour : MonoBehaviour, IRecycleable, ITerminate
 ```
 
-간단한 설명
-
-**Inheritance**: MonoBehaviour -> RecycleableMonobehaviour
-
-**Derived**: [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)
-
-**Implements**: [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable), [ITerminate](https://github.com/Syadeu/CoreSystem/wiki/ITerminate)
+**Inheritance**: MonoBehaviour -> RecycleableMonobehaviour  
+**Derived**: [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)  
+**Implements**: [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable), [ITerminate](https://github.com/Syadeu/CoreSystem/wiki/ITerminate)  
 
 ## Overview
 
@@ -90,7 +86,7 @@ public sealed class ManagedRecycleObject : RecycleableMonobehaviour
 
 | Name                  | Description                                                  |
 | :-------------------- | ------------------------------------------------------------ |
-| `internal` Initialize | PrefabManager 에서 사용하는 메소드입니다.                    |
+| `internal` Initialize | [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager) 에서 사용하는 메소드입니다. |
 | OnCreated             | 이 오브젝트가 생성되었을때 한번만 실행하는 함수입니다.       |
 | OnInitialize          | 이 오브젝트가 재사용 풀에서 대기 중, 요청에 의해 다시 꺼내져왔을때 호출되는 함수입니다. |
 | OnTerminate           | 이 오브젝트가 사용을 마치고, 재사용 풀로 되돌아 갈때 호출되는 함수입니다. |

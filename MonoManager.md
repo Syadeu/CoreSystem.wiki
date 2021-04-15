@@ -3,9 +3,8 @@ _Namespace: Syadeu_
 public abstract class MonoManager<T> : ManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
 ```
 
-**Inheritance**: [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity) -> MonoManager\<T> 
-
-**Implements**: [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)
+**Inheritance**: [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity) -> MonoManager\<T>  
+**Implements**: [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)  
 
 ## Overview
 * 사용자가 모노스크립트내, 설정값이나 씬마다 유동적으로 배치 할 수 있는 싱글톤 객체를 만들 수 있습니다. 
@@ -100,7 +99,7 @@ public sealed class TestMonoManager : MonoManager<TestMonoManager>
 | DisplayName      | Hierarchy에서 표시될 이름을 설정합니다. 런타임에 아무런 영향을 주지 않습니다. |
 | DontDestroy      | 씬이 전환되어도 파괴되지 않을 것인지를 설정합니다.           |
 | HideInHierarchy  | Hierarchy에 표시될지를 설정합니다. 빌드에서는 아무런 기능을 하지 않습니다. |
-| ManualInitialize | 사용자에 의해 수동으로 초기화 할지를 설정합니다. StaticManager를 상속받고 있으면 값은 무조건 `false`이며 `override` 될 수 없습니다. |
+| ManualInitialize | 사용자에 의해 수동으로 초기화 할지를 설정합니다.<br />StaticManager를 상속받고 있으면 값은 무조건 `false`이며 `override` 될 수 없습니다. |
 
 
 

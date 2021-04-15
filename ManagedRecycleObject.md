@@ -4,8 +4,6 @@ _Namespace: Syadeu.Mono_
 public sealed class ManagedRecycleObject : RecycleableMonobehaviour
 ```
 
-
-
 **Inheritance**: [RecycleableMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour) -> ManagedRecycleObject
 
 ## Overview
