@@ -67,22 +67,22 @@ public void TestPullingData()
 
 ## Public Static Properties
 
-| Name          | Description |
-| :------------ | ----------- |
-| InstanceCount |             |
-| Instances     |             |
+| Name          | Description                                   |
+| :------------ | --------------------------------------------- |
+| InstanceCount | 이 객체 타입의 총 인스턴스 갯수를 반환합니다. |
+| Instances     | 이 객체 타입의 인스턴스들을 반환합니다.       |
 
 
 
 ## Properties
 
-| Name                         | Description |
-| :--------------------------- | ----------- |
-| DataIndex                    |             |
-| Activated                    |             |
-| Disposed                     |             |
-| `Deprecated` transform       |             |
-| `Deprecated` WaitForDeletion |             |
+| Name                         | Description                                    |
+| :--------------------------- | ---------------------------------------------- |
+| DataIndex                    | 인스턴스의 고유 인덱스입니다.                  |
+| Activated                    | 이 객체가 사용 중 인지 반환합니다.             |
+| Disposed                     | 이 객체의 메모리가 방출될 예정인지 반환합니다. |
+| `Deprecated` transform       |                                                |
+| `Deprecated` WaitForDeletion |                                                |
 
 
 
@@ -97,27 +97,27 @@ public void TestPullingData()
 
 ## Protected Static Methods
 
-| Name         | Description |
-| :----------- | ----------- |
-| IsMainThread |             |
+| Name         | Description                                                  |
+| :----------- | ------------------------------------------------------------ |
+| IsMainThread | 이 메소드가 실행된 스레드가 유니티 메인스레드인지 반환합니다. |
 
 
 
 ## Protected Methods
 
-| Name         | Description |
-| :----------- | ----------- |
-| OnInitialize |             |
-| OnTerminate  |             |
+| Name         | Description                                                  |
+| :----------- | ------------------------------------------------------------ |
+| OnInitialize | 이 오브젝트가 재사용 풀에서 대기 중, 요청에 의해 다시 꺼내져왔을때 호출되는 함수입니다. |
+| OnTerminate  | 이 오브젝트가 사용을 마치고, 재사용 풀로 되돌아 갈때 호출되는 함수입니다. |
 
 
 
 ## Public Methods
 
-| Name       | Description |
-| :--------- | ----------- |
-| Initialize |             |
-| Terminate  |             |
-| Dispose    |             |
-| IsValid    |             |
+| Name       | Description                                          |
+| :--------- | ---------------------------------------------------- |
+| Initialize | 이 객체를 초기화합니다.                              |
+| Terminate  | 이 오브젝트의 사용이 완료되었음을 알리는 함수입니다. |
+| Dispose    | 이 객체를 메모리에서 방출합니다.                     |
+| IsValid    | 이 객체가 유효한지 반환합니다.                       |
 
