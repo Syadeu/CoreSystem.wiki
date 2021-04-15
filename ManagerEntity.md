@@ -49,5 +49,6 @@ public abstract class ManagerEntity : UnityEngine.MonoBehaviour
 | :----------------------------------------------------------- | ------------------------------------------------------------ |
 | [StartUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StartUnityUpdate) | 입력한 `iterator`를 유니티 메인 스레드에서 `iteration` 합니다. |
 | [StartBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StartBackgroundUpdate) | 입력한 `iterator`를 백그라운드 스레드에서 `iteration` 합니다. |
-| [StopUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopUnityUpdate) | 입력한 [CoreRoutine](CoreRoutine.md)을 정지합니다.           |
-| [StopBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopBackgroundUpdate) | 입력한 [CoreRoutine](CoreRoutine.md)을 정지합니다.           |
+| [StopUnityUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopUnityUpdate) | 입력한 [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)을 정지합니다. |
+| [StopBackgroundUpdate](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity-PM-StopBackgroundUpdate) | 입력한 [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)을 정지합니다. |
+

@@ -98,9 +98,9 @@ ExampleManager.Instance.TestMethod() 를 호출시 자동으로 ExampleManager�
 
 | Name                                                         | Description                           |
 | :----------------------------------------------------------- | ------------------------------------- |
+| Initialize                                                   | 초기화 함수입니다.                    |
 | [OnInitialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-OnInitialize) | 초기화 될 때 실행될 함수입니다.       |
 | [OnStart](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-OnStart) | 초기화가 다 끝나고 실행될 함수입니다. |
-| [Initialize](https://github.com/Syadeu/CoreSystem/wiki/StaticManager-PM-Initialize) | 초기화 함수입니다.                    |
 
 
 

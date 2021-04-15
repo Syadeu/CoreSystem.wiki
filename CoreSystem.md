@@ -60,7 +60,7 @@ public class CoreSystemTest : MonoBehaviour
 
         Debug.Log($"{routine.IsRunning} isrunning");
     }
-    
+
     // Expected Logs
     //
     // Wait 2 seconds
@@ -103,7 +103,7 @@ public class CoreSystemTest : MonoBehaviour
 
         Debug.Log($"{routine.IsRunning} isrunning");
     }
-    
+
     // Expected Logs
     //
     // Wait 2 seconds
@@ -121,7 +121,7 @@ public class CoreSystemTest : MonoBehaviour
 CoreSystem.AddBackgroundJob(
     () =>
     {
-		Debug.Log("Hello World!");
+        Debug.Log("Hello World!");
     });
 ```
 
@@ -132,15 +132,15 @@ CoreSystem.AddBackgroundJob(
     () => 
     {
         ForegroundJob foreJob = CoreSystem.AddForegroundJob(
-    	    () => 
-                {
-                    Debug.Log("Hello World!");
-                });
+            () => 
+            {
+                Debug.Log("Hello World!");
+            });
         while (!foreJob.IsDone)
         {
             CoreSystem.ThreadAwaiter(1);
         }
-        
+
         Debug.Log("All job is done");
     });
 
@@ -156,30 +156,33 @@ CoreSystem.AddBackgroundJob(
 public class CoreSystemTest : MonoBehaviour
 {
     private int m_WorkerIdx = -1;
-    
+
     public IEnumerator Start()
     {
         m_WorkerIdx = CoreSystem.CreateNewBackgroundJobWorker(isStandAlone: true);
 
-        CoreSystem.AddBackgroundJob(m_WorkerIdx, () =>
-        {
-            Debug.Log("1. Job Started!");
-        }, out BackgroundJob job1);
-        CoreSystem.AddBackgroundJob(m_WorkerIdx, () =>
-        {
-            Debug.Log("2. Job Started!");
-        }, out BackgroundJob job2);
-        CoreSystem.AddBackgroundJob(m_WorkerIdx, () =>
-        {
-            Debug.Log("3. Job Started!");
-        }, out BackgroundJob job3);
+        CoreSystem.AddBackgroundJob(
+            m_WorkerIdx, () =>
+            {
+                Debug.Log("1. Job Started!");
+            }, out BackgroundJob job1);
+        CoreSystem.AddBackgroundJob(
+            m_WorkerIdx, () =>
+            {
+                Debug.Log("2. Job Started!");
+            }, out BackgroundJob job2);
+        CoreSystem.AddBackgroundJob(
+            m_WorkerIdx, () =>
+            {
+                Debug.Log("3. Job Started!");
+            }, out BackgroundJob job3);
 
         job1.ConnectJob(job2).ConnectJob(job3);
         yield return new WaitForBackgroundJob(job1);
 
         Debug.Log("All job is done");
     }
-    
+
     // Expected Logs
     //
     // 1. Job Started!
