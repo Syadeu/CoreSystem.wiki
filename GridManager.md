@@ -16,9 +16,9 @@ public class GridManager : StaticManager<GridManager>
 ## Remarks
 GridManager는 쉽게 말해, 월드를 평면 좌표에 데이터만으로 재구성한 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 만들어주고, 관리하는 매니저 객체입니다.  
 
-[Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 와 각 [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 들은 사용자가 정의한 커스텀 데이터를 담을 수 있는 강력한 기능을 지원합니다. 단 해당 데이터는 반드시 `struct` 이어야되며, Serializable 어트리뷰트와 ITag 구현부를 상속하여야됩니다. 해당 데이터 내 managed 타입을 포함하지않으면 성능은 더더욱 개선됩니다.  
+[Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 와 각 [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 들은 사용자가 정의한 커스텀 데이터를 담을 수 있는 강력한 기능을 지원합니다. 단 해당 데이터는 반드시 `struct` 이어야되며, [Serializable](https://docs.microsoft.com/en-us/dotnet/api/system.serializableattribute?view=net-5.0) 어트리뷰트와 ITag 구현부를 상속하여야됩니다. 해당 데이터 내 managed 타입을 포함하지않으면 성능은 더더욱 개선됩니다.  
 
-이러한 조건들은 이후 더 강력한 기능인 바이너리 캐스트와 메모리 캐스팅을 위함입니다. C#에서의 managed 타입은 메모리 사이즈를 측정할 수 없어 불가피하게 Serializable 어트리뷰트를 선언받아 MemoryStream으로 바이너리 변환을 시도합니다. 탐색은 사용자 선언부에 따라, 인덱스가 아닌 포인터 탐색으로 조금 더 빠른 접근도 지원합니다.  
+이러한 조건들은 이후 더 강력한 기능인 바이너리 캐스트와 메모리 캐스팅을 위함입니다. C#에서의 managed 타입은 메모리 사이즈를 측정할 수 없어 불가피하게 [Serializable](https://docs.microsoft.com/en-us/dotnet/api/system.serializableattribute?view=net-5.0) 어트리뷰트를 선언받아 [MemoryStream](https://docs.microsoft.com/en-us/dotnet/api/system.io.memorystream?view=net-5.0)으로 바이너리 변환을 시도합니다. 탐색은 사용자 선언부에 따라, 인덱스가 아닌 포인터 탐색으로 조금 더 빠른 접근도 지원합니다.  
 
 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 바이너리 형태로 변환하려면 반드시 [BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper) 로 변환되어야하며, 다시 바이너리를 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 가져올때도 바이너리에서  [BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper) 로 먼저 변환되어야합니다. 
 
@@ -118,7 +118,7 @@ public void GridBinaryTest()
 
 
 
-만들어진 그리드를 런타임에서 사용하기 위해, 월드 좌표값으로 Grid 를 가져올 수 있습니다. 아래는 해당 방법에 대해 설명합니다.
+만들어진 그리드를 런타임에서 사용하기 위해, 월드 좌표값으로 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 를 가져올 수 있습니다. 아래는 해당 방법에 대해 설명합니다.
 
 ```c#
 // User class 가 정의되있다는 전제하에, User의 transform 을 받아서
@@ -143,7 +143,7 @@ public void GetGridAndCell()
 
 
 
-Grid 와 GridCell 에는 CustomData 라는 사용자 데이터를 할당할 수 있습니다.  
+[Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 와 [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 에는 CustomData 라는 사용자 데이터를 할당할 수 있습니다.  
 아래는 CustomData 구조체를 선언하고, 해당 데이터를 쓰고, 읽는 방법에 대해 설명합니다.
 
 ```c#
@@ -155,7 +155,7 @@ public struct TestDataStruct : ITag
     public CustomTagFlag CustomTag { get; set; }
     
     // 의도치않은 데이터 수정을 미연에 방지하기 위해 Property 로 선언합니다.
-    // Member 이어도 상관없습니다.
+    // field 이어도 상관없습니다.
     public int TestInteger { get; set; }
     public bool TestBoolen { get; set; }
 }
@@ -191,10 +191,10 @@ public void GridCustomDataTest()
 
 
 
-상위 Grid 내, GridCell 의 값이 변경되었음을 알리는 GridCell.SetDirty() 메소드가 존재합니다.  
-이 메소드로 해당 GridCell 이 Dirty Marked 되면 상위 Grid 에서 실행할 `delegate` 를 지정할 수 있습니다.
+상위 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 내, [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 의 값이 변경되었음을 알리는 [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell).SetDirty() 메소드가 존재합니다.  
+이 메소드로 해당 [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 이 Dirty Marked 되면 상위 [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid) 에서 실행할 `delegate` 를 지정할 수 있습니다.
 
-Dirty Mark 는 사용자가 새로운 커스텀 데이터를 할당하거나 제거했을때도 작동하며, 루트 셀을 지정하여 의존성을 지닌 GridCell 이 되었을 때에도 자동으로 동작합니다.
+Dirty Mark 는 사용자가 새로운 커스텀 데이터를 할당하거나 제거했을때도 작동하며, 루트 셀을 지정하여 의존성을 지닌 [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell) 이 되었을 때에도 자동으로 동작합니다.
 
 아래는 Dirty Flag 에 대해 설명합니다.
 
