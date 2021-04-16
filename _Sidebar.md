@@ -20,6 +20,7 @@
 - Attributes
   - [CustomStaticSettingAttribute](https://github.com/Syadeu/CoreSystem/wiki/CustomStaticSettingAttribute)
   - [StaticManagerIntializeOnLoadAttribute](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerIntializeOnLoadAttribute)
+  - [CreatureDataAttribute](https://github.com/Syadeu/CoreSystem/wiki/CreatureDataAttribute)
   - [SQLiteTableAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTableAttribute)
   - [SQLiteDatabaseAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabaseAttribute)
 - Abstract Classes
@@ -50,6 +51,7 @@
   - [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)
   - [RenderManager](https://github.com/Syadeu/CoreSystem/wiki/RenderManager)
   - [RenderController](https://github.com/Syadeu/CoreSystem/wiki/RenderController)
+  - [CreatureManager](https://github.com/Syadeu/CoreSystem/wiki/CreatureManager)
   - [ConsoleWindow](https://github.com/Syadeu/CoreSystem/wiki/ConsoleWindow)
     - CommandDefinition
     - CommandField
