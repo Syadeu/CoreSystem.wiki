@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Mono_
+_Namespace: Syadeu.Mono.Creature_
 
 ```csharp
 [AttributeUsage(AttributeTargets.Class, AllowMultiple = true, Inherited = true)]
