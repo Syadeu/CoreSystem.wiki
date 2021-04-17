@@ -17,8 +17,9 @@ public struct GridCell : IValidation, IEquatable<GridCell>, IDisposable
 
 ## Description
 
-## Examples
+## Examples  
 GridCell 은 상위 Grid 내에서 자신과 이웃하는 GridCell 를 검색할 수 있습니다.  
+
 ------
 
 ## Properties
