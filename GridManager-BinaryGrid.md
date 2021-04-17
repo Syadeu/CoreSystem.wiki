@@ -11,6 +11,7 @@ internal struct BinaryGrid
 ## Remarks
 
 ## Description
+Grid 를 binary 로 변환하기위해 포장하는 구조체입니다.  
 
 ## Examples
 
