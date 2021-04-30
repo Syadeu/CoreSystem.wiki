@@ -1,14 +1,19 @@
-- Interfaces
-  - [IStaticManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticManager)
-  - [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)
-  - [IStaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticDataManager)
-  - [IJob](https://github.com/Syadeu/CoreSystem/wiki/IJob)
-  - [ISQLiteReadOnlyTable](https://github.com/Syadeu/CoreSystem/wiki/ISQLiteReadOnlyTable)
-  - [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
-  - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)
-  - [ITag](https://github.com/Syadeu/CoreSystem/wiki/ITag)
-  - [ITerminate](https://github.com/Syadeu/CoreSystem/wiki/ITerminate)
-- Enums
+<details>
+  <summary>- Interfaces</summary>
+
+  - [IStaticManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticManager)  
+  - [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)  
+  - [IStaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticDataManager)  
+  - [IJob](https://github.com/Syadeu/CoreSystem/wiki/IJob)  
+  - [ISQLiteReadOnlyTable](https://github.com/Syadeu/CoreSystem/wiki/ISQLiteReadOnlyTable)  
+  - [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)  
+  - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)  
+  - [ITag](https://github.com/Syadeu/CoreSystem/wiki/ITag)  
+  - [ITerminate](https://github.com/Syadeu/CoreSystem/wiki/ITerminate)  
+</details>
+<details>
+  <summary>- Enums</summary>
+
   - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
   - [SystemFlag](https://github.com/Syadeu/CoreSystem/wiki/SystemFlag)
   - [CoreSystemExceptionFlag](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemExceptionFlag)
@@ -17,13 +22,19 @@
   - ObValueDetection
   - ConsoleFlag
   - CommandSetting
-- Attributes
+</details>
+<details>
+  <summary>- Attributes</summary>
+
   - [CustomStaticSettingAttribute](https://github.com/Syadeu/CoreSystem/wiki/CustomStaticSettingAttribute)
   - [StaticManagerIntializeOnLoadAttribute](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerIntializeOnLoadAttribute)
   - [CreatureDataAttribute](https://github.com/Syadeu/CoreSystem/wiki/CreatureDataAttribute)
   - [SQLiteTableAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTableAttribute)
   - [SQLiteDatabaseAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabaseAttribute)
-- Abstract Classes
+</details>
+<details>
+  <summary>- Abstract Classes</summary>
+
   - [StaticManager](https://github.com/Syadeu/CoreSystem/wiki/StaticManager)
   - [StaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager)
   - [MonoManager](https://github.com/Syadeu/CoreSystem/wiki/MonoManager)
@@ -36,7 +47,10 @@
   - ObservableBag
   - DataBehaviour
   - DataComponent
-- Classes
+</details>
+<details>
+  <summary>- Classes</summary>
+
   - [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
   - SyadeuSettings
   - [GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager)
@@ -83,7 +97,10 @@
   - ObValue
   - ExtensionMethods
   - ThreadSafe
-- Structs
+</details>
+<details>
+  <summary>- Structs</summary>
+
   - [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)
   - [GridManager.BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper)
   - [GridManager.BinaryGrid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryGrid)
@@ -99,11 +116,15 @@
   - Pole
   - Vector2
   - Vector3
-- Exceptions
+</details>
+<details>
+  <summary>- Exceptions</summary>
+
   - [CoreSystemException](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemException)
   - [SQLiteAssertException](https://github.com/Syadeu/CoreSystem/wiki/SQLiteAssertException)
   - [SQLiteUnreadableException](https://github.com/Syadeu/CoreSystem/wiki/SQLiteUnreadableException)
   - [SQLiteExcuteExcpetion](https://github.com/Syadeu/CoreSystem/wiki/SQLiteExcuteExcpetion)
-  
+</details>
+
 ***
 
