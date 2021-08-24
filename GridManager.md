@@ -1,5 +1,6 @@
 _Namespace: Syadeu.Mono_
 ```csharp
+[obsolete]
 public class GridManager : StaticManager<GridManager>
 ```
 
