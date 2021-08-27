@@ -28,7 +28,6 @@
 
   - [CustomStaticSettingAttribute](https://github.com/Syadeu/CoreSystem/wiki/CustomStaticSettingAttribute)
   - [StaticManagerIntializeOnLoadAttribute](https://github.com/Syadeu/CoreSystem/wiki/StaticManagerIntializeOnLoadAttribute)
-  - [CreatureDataAttribute](https://github.com/Syadeu/CoreSystem/wiki/CreatureDataAttribute)
   - [SQLiteTableAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTableAttribute)
   - [SQLiteDatabaseAttribute](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabaseAttribute)
 </details>
@@ -45,27 +44,17 @@
   - [RecycleableMonoBehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour)
   - [RecycleableDatabase](https://github.com/Syadeu/CoreSystem/wiki/RecycleableDatabase)
   - ObservableBag
-  - DataBehaviour
-  - DataComponent
-</details>
+    </details>
 <details>
   <summary>- Classes</summary>
 
   - [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem)
-  - SyadeuSettings
-  - [GridManager](https://github.com/Syadeu/CoreSystem/wiki/GridManager)
-    - [BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper)
-    - BinaryGrid
-    - BinaryGridCell
-    - [Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid)
-    - [GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell)
-    - [GridRange](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridRange)
+  - CoreSystemSettings
   - [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager)
   - [PrefabList](https://github.com/Syadeu/CoreSystem/wiki/PrefabList)
   - [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)
   - [RenderManager](https://github.com/Syadeu/CoreSystem/wiki/RenderManager)
   - [RenderController](https://github.com/Syadeu/CoreSystem/wiki/RenderController)
-  - [CreatureManager](https://github.com/Syadeu/CoreSystem/wiki/CreatureManager)
   - [ConsoleWindow](https://github.com/Syadeu/CoreSystem/wiki/ConsoleWindow)
     - CommandDefinition
     - CommandField
@@ -102,12 +91,6 @@
   <summary>- Structs</summary>
 
   - [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine)
-  - [GridManager.BinaryWrapper](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryWrapper)
-  - [GridManager.BinaryGrid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryGrid)
-  - [GridManager.BinaryGridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-BinaryGridCell)
-  - [GridManager.Grid](https://github.com/Syadeu/CoreSystem/wiki/GridManager-Grid)
-  - [GridManager.GridCell](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridCell)
-  - [GridManager.GridRange](https://github.com/Syadeu/CoreSystem/wiki/GridManager-GridRange)
   - [SQLiteDatabase](https://github.com/Syadeu/CoreSystem/wiki/SQLiteDatabase)
   - [SQLiteTable](https://github.com/Syadeu/CoreSystem/wiki/SQLiteTable)
   - [SQLiteColumn](https://github.com/Syadeu/CoreSystem/wiki/SQLiteColumn)
@@ -123,7 +106,7 @@
   - [CoreSystemException](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemException)
   - [SQLiteAssertException](https://github.com/Syadeu/CoreSystem/wiki/SQLiteAssertException)
   - [SQLiteUnreadableException](https://github.com/Syadeu/CoreSystem/wiki/SQLiteUnreadableException)
-  - [SQLiteExcuteExcpetion](https://github.com/Syadeu/CoreSystem/wiki/SQLiteExcuteExcpetion)
+  - [SQLiteExcuteException](https://github.com/Syadeu/CoreSystem/wiki/SQLiteExcuteExcpetion)
 </details>
 
 ***
@@ -136,11 +119,11 @@
   - [EntityDataList](https://github.com/Syadeu/CoreSystem/wiki/EntityDataList)
   - CustomLoadingScene
   - DefaultPresentationGroup
-  - DataContainerSystem
   - PresentationGroupEntity
   - PresentationSystemEntity
   - IPresentationSystemGroup
   - [IReference](https://github.com/Syadeu/CoreSystem/wiki/IReference)
+  - [Reference](https://github.com/Syadeu/CoreSystem/wiki/Reference)
   - SubSystemAttribute
   - LoadingSceneSetupEntity
   - SceneReference
