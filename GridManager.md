@@ -1,3 +1,4 @@
+*# Deleted at 2.0.0*  
 _Namespace: Syadeu.Mono_
 ```csharp
 [obsolete]
