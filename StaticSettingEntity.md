@@ -29,7 +29,7 @@ using UnityEditor;
 // 사용자가 설정한 폴더내에 저장합니다.
 // 경로는 /Assets/Resources/ 부터 시작합니다.
 [CustomStaticSetting("Syadeu/SettingFolder")]
-public sealed class TestSetting : StaticSettingEntity<CreatureList>
+public sealed class TestSetting : StaticSettingEntity<TestSetting>
 {
 #if UNITY_EDITOR
     [MenuItem("Syadeu/Edit TestSetting")]
