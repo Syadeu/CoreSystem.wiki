@@ -133,14 +133,14 @@
 
   - PresentationManager
   - SceneList
-  - EntityDataList
+  - [EntityDataList](https://github.com/Syadeu/CoreSystem/wiki/EntityDataList)
   - CustomLoadingScene
   - DefaultPresentationGroup
   - DataContainerSystem
   - PresentationGroupEntity
   - PresentationSystemEntity
   - IPresentationSystemGroup
-  - IReference
+  - [IReference](https://github.com/Syadeu/CoreSystem/wiki/IReference)
   - SubSystemAttribute
   - LoadingSceneSetupEntity
   - SceneReference
@@ -148,7 +148,7 @@
 </details>
 <details>
   <summary>- Syadeu.Presentation.Internal</summary>
-  
+
   - IAfterPresentation
   - IAttributeProcessor
   - IBeforePresentation
@@ -161,7 +161,7 @@
 </details>
 <details>
   <summary>- Syadeu.Presentation.Render</summary>
-  
+
   - CameraData
   - CameraFrustum
   - IntersectionType

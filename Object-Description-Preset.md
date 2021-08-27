@@ -5,9 +5,9 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 
 간단한 설명
 
-**Inheritance**: [ManagerEntity](https://github.com/Syadeu/CoreSystem/wiki/ManagerEntity) -> TestClass  
+**Inheritance**: ManagerEntity -> TestClass  
 **Derived**: asdasd  
-**Implements**: [IStaticMonoManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticMonoManager)  
+**Implements**: IStaticMonoManager  
 
 ## Overview
 
