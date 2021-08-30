@@ -1,2 +1,2 @@
-[[/Syadeu.Presentation/resources/EntityWindow.PNG]]
+[[/Syadeu.Presentation/resources/EntityWindow_1.PNG]]
 
