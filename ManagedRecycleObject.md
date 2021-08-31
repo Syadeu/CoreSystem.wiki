@@ -1,4 +1,4 @@
-*# Moved to Syadeu.Presentation.Proxy at 2.0.2*  
+*# Moved to Syadeu.Presentation.Proxy from Syadeu.Mono at 2.0.2*  
 _Namespace: Syadeu.Presentation.Proxy_
 
 ```csharp
