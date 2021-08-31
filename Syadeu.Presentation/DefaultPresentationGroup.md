@@ -6,7 +6,7 @@ internal sealed class DefaultPresentationGroup : PresentationGroupEntity
 
 Presentation 시스템의 기본 시스템들을 포함하는 시스템 그룹입니다.
 
-**Inheritance**: PresentationGroupEntity -> DefaultPresentationGroup  
+**Inheritance**: [PresentationGroupEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationGroupEntity) -> DefaultPresentationGroup  
 
 ## Overview
 

@@ -114,14 +114,14 @@
 <details>
   <summary>- Syadeu.Presentation</summary>
 
-  - PresentationManager
+  - [PresentationManager](https://github.com/Syadeu/CoreSystem/wiki/PresentationManager)
   - SceneList
   - [EntityDataList](https://github.com/Syadeu/CoreSystem/wiki/EntityDataList)
   - CustomLoadingScene
-  - DefaultPresentationGroup
-  - PresentationGroupEntity
-  - PresentationSystemEntity
-  - IPresentationSystemGroup
+  - [DefaultPresentationGroup](https://github.com/Syadeu/CoreSystem/wiki/DefaultPresentationGroup)
+  - [PresentationGroupEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationGroupEntity)
+  - [PresentationSystemEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity)
+  - [IPresentationSystemGroup](https://github.com/Syadeu/CoreSystem/wiki/IPresentationSystemGroup)
   - [IReference](https://github.com/Syadeu/CoreSystem/wiki/IReference)
   - [Reference](https://github.com/Syadeu/CoreSystem/wiki/Reference)
   - SubSystemAttribute

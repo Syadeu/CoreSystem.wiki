@@ -6,7 +6,7 @@ public abstract partial class PresentationSystemEntity : IInitPresentation,
         IDisposable
 ```
 
-프레젠테이션 시스템 interface 입니다.
+Presentation 시스템 `interface` 입니다.
 
 직접 상속은 허용하지 않습니다. PresentationSystemEntity\<T>로 상속받아서 사용하세요.
 
@@ -34,7 +34,7 @@ _Namespace: Syadeu.Presentation_
 public abstract class PresentationSystemEntity<T> : PresentationSystemEntity where T : PresentationSystemEntity
 ```
 
-PresentationManager에서 수행할 시스템의 Entity 클래스입니다.
+[PresentationManager](https://github.com/Syadeu/CoreSystem/wiki/PresentationManager) 에서 수행할 시스템의 Entity 클래스입니다.
 
 인스턴스를 생성하여 인스턴스 값으로만 작동하도록 제작되었습니다.
 

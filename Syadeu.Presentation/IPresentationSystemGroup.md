@@ -4,11 +4,11 @@ _Namespace: Syadeu.Presentation_
 public interface IPresentationSystemGroup : IValidation
 ```
 
-PresentationSystemGroup\<T> 의 구현부입니다. 직접 상속은 허용하지 않습니다.
+[PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 의 구현부입니다. 직접 상속은 허용하지 않습니다.
 
 **Inheritance**: System.Object -> IPresentationSystemGroup  
-**Derived**: PresentationSystemGroup\<T>  
-**Implements**: IValidation  
+**Derived**: [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup)  
+**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)  
 
 ## Overview
 
@@ -28,14 +28,14 @@ PresentationSystemGroup\<T> 의 구현부입니다. 직접 상속은 허용하�
 
 | Name    | Description                                                  |
 | ------- | ------------------------------------------------------------ |
-| Systems | 이 그룹내에서 실행되고 있는 모든 PresentationSystem\<T> 배열을 반환합니다. |
+| Systems | 이 그룹내에서 실행되고 있는 모든 [PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem) 배열을 반환합니다. |
 
 
 
 ## Methods
 
-| Name    | Description                                                 |
-| ------- | ----------------------------------------------------------- |
-| Start() | 이 그룹내 모든 시스템(PresentationSystem\<T>)를 실행합니다. |
-| Stop()  | 이 그룹내 모든 시스템(PresentationSystem\<T>)를 정지합니다. |
+| Name    | Description                                                  |
+| ------- | ------------------------------------------------------------ |
+| Start() | 이 그룹내 모든 시스템([PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem))를 실행합니다. |
+| Stop()  | 이 그룹내 모든 시스템([PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem))를 정지합니다. |
 
