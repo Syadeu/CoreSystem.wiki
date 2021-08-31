@@ -7,7 +7,7 @@ public sealed class PresentationManager : StaticDataManager<PresentationManager>
 
 Presentation 시스템의 시동 객체입니다.
 
-**Inheritance**: StaticDataManager\<T> -> PresentationManager
+**Inheritance**: [StaticDataManager\<T>](https://github.com/Syadeu/CoreSystem/wiki/StaticDataManager) -> PresentationManager
 
 ## Overview
 

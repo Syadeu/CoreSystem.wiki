@@ -4,17 +4,17 @@ _Namespace: Syadeu.Presentation_
 public abstract class PresentationGroupEntity : IPresentationRegister
 ```
 
-PresentationManager 에게 시스템을 등록하기 위한 Register class입니다. 이 abstract 를 참조한 class 는 그룹 (PresentationGroup) 이 됩니다.
+[PresentationManager](https://github.com/Syadeu/CoreSystem/wiki/PresentationManager) 에게 시스템을 등록하기 위한 Register class입니다. 이 abstract 를 참조한 class 는 그룹 ([PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup)) 이 됩니다.
 
 **Inheritance**: System.Object -> PresentationGroupEntity  
-**Derived**: DefaultPresentationGroup  
+**Derived**: [DefaultPresentationGroup](https://github.com/Syadeu/CoreSystem/wiki/DefaultPresentationGroup)  
 **Implements**: IPresentationRegister 
 
 ## Overview
 
-* Register() 메소드를 override 하여 RegisterSystem(System.Type[]) 메소드를 통해 시스템을 이 그룹 class으로 묶을 수 있습니다.
+* Register() 메소드를 `override` 하여 RegisterSystem(System.Type[]) 메소드를 통해 시스템을 이 그룹 `class`으로 묶을 수 있습니다.
 * 등록할 시스템 객체는 반드시 PresentationSystemEntity\<T> 를 참조하여야 합니다.
-* 게임이 실행된 이후, 이 객체의 인스턴스를 PresentationSystemGroup\<T> 를 통해 받아올 수 있습니다.
+* 게임이 실행된 이후, 이 객체의 인스턴스를 [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 를 통해 받아올 수 있습니다.
 
 ## Remarks
 

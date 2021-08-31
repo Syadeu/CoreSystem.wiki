@@ -122,6 +122,8 @@
   - [PresentationGroupEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationGroupEntity)
   - [PresentationSystemEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity)
   - [IPresentationSystemGroup](https://github.com/Syadeu/CoreSystem/wiki/IPresentationSystemGroup)
+  - [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup)
+  - [PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem)
   - [IReference](https://github.com/Syadeu/CoreSystem/wiki/IReference)
   - [Reference](https://github.com/Syadeu/CoreSystem/wiki/Reference)
   - SubSystemAttribute
