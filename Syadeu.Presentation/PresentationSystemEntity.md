@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Presentation.Internal_
 
 ```csharp
 public abstract partial class PresentationSystemEntity : IInitPresentation, 
