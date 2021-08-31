@@ -1,4 +1,5 @@
-_Namespace: Syadeu.Mono_
+*# Moved to Syadeu.Presentation.Proxy at 2.0.2*  
+_Namespace: Syadeu.Presentation.Proxy_
 
 ```csharp
 public sealed class ManagedRecycleObject : RecycleableMonobehaviour
