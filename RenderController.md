@@ -1,5 +1,8 @@
 *# Deleted at 2.0.0*  
 _Namespace: Syadeu.Mono_
+
+**이 객체는 더 이상 사용되지않습니다. 모든 기능은 Syadeu.Presentation.Render.RenderSystem 으로 이관되었습니다.**
+
 ```csharp
 public class RenderController : MonoBehaviour
 ```

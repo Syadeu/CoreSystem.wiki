@@ -31,7 +31,7 @@ public abstract class PresentationGroupEntity : IPresentationRegister
 | Name              | Description                                                  |
 | ----------------- | ------------------------------------------------------------ |
 | StartOnInitialize | 게임이 실행될 때 즉시 실행할 여부를 설정할 수 있습니다.      |
-| DependenceScene   | `null` 이 아닐 경우, 설정된 씬이 Load되거나 Unload 될 때 실행되거나 제거될때 이 시스템 그룹도 실행되거나 종료됩니다. |
+| DependenceScene   | `null` 이 아닐 경우, 설정된 씬이 Load되거나 Unload 될 때 이 시스템 그룹도 실행되거나 종료됩니다. |
 
 
 
