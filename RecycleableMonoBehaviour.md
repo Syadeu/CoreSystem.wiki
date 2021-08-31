@@ -1,4 +1,5 @@
-_Namespace: Syadeu.Mono_
+*# Moved to Syadeu.Presentation.Proxy from Syadeu.Mono at 2.0.2*  
+_Namespace: Syadeu.Presentation.Proxy_
 
 ```csharp
 public abstract class RecycleableMonobehaviour : MonoBehaviour, IRecycleable, ITerminate
@@ -10,8 +11,8 @@ public abstract class RecycleableMonobehaviour : MonoBehaviour, IRecycleable, IT
 
 ## Overview
 
-* [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager) 의 풀링 시스템에서 사용하는 abstract 객체입니다.
-* 간단하게 풀링 시스템에 편입 할 수 있는 Mono 객체를 작성 할 수 있습니다.
+* GameObjectProxySystem 에서 사용하는 abstract 객체입니다.
+* 간단하게 프록시 시스템에 편입 할 수 있는 Mono 객체를 작성 할 수 있습니다.
 
 ## Remarks
 
