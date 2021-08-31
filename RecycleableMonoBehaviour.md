@@ -75,11 +75,11 @@ public sealed class ManagedRecycleObject : RecycleableMonobehaviour
 
 ## Properties
 
-| Name            | Description                                                  |
-| :-------------- | ------------------------------------------------------------ |
-| DisplayName     | [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager) 인스펙터 뷰에서 보여질 이름을 설정합니다. |
-| Activated       | 현재 이 재사용 객체가 사용 중 인가요?                        |
-| WaitForDeletion | 이 재사용 객체가 [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager) 에 의한 최적화로 파괴될 예정인가요? |
+| Name                         | Description                                                  |
+| :--------------------------- | ------------------------------------------------------------ |
+| DisplayName                  | [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager) 인스펙터 뷰에서 보여질 이름을 설정합니다. |
+| Activated                    | 현재 이 재사용 객체가 사용 중 인가요?                        |
+| `Deprecated` WaitForDeletion | 이 재사용 객체가 [PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager) 에 의한 최적화로 파괴될 예정인가요? |
 
 
 

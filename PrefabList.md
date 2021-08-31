@@ -46,11 +46,10 @@ public void PrefabPullingTest()
 
 ## Static Methods
 
-| Name                   | Description                                                  |
-| :--------------------- | ------------------------------------------------------------ |
-| GetRecycleObject       | ObjectSettings에서 리스트 인덱스 값으로 재사용 인스턴스를 받아옵니다. |
-| GetRecycleObject\<T>   | 해당 타입과 일치하는 리사이클 인스턴스를 받아옵니다.         |
-| `EDITOR ONLY` MenuItem |                                                              |
+| Name                              | Description                                                  |
+| :-------------------------------- | ------------------------------------------------------------ |
+| `Deprecated` GetRecycleObject     | ObjectSettings에서 리스트 인덱스 값으로 재사용 인스턴스를 받아옵니다. |
+| `Deprecated` GetRecycleObject\<T> | 해당 타입과 일치하는 리사이클 인스턴스를 받아옵니다.         |
 
 
 
