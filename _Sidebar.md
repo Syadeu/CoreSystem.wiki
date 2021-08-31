@@ -130,21 +130,6 @@
   - LoadingSceneSetupEntity
   - SceneReference
   - SceneSystem
-  - Cluster
-  - ClusterGroup
-  - ClusterID
-  - ClusterItem
-  - IComponentID
-  - ComponentID
-  - GameObjectProxySystem
-  - NativeProxyData
-  - ITransform
-  - IProxyTransform
-  - IUnityTransform
-  - ProxyTransform
-  - UnityTransform
-  - RecycleableMonobehaviour
-  - ManagedRecycleObject
   - EntitySystem
   - EntityBoundSystem
   - EntityRaycastSystem
@@ -155,6 +140,25 @@
   - IEntityData
   - ObjectBase
   - ProcessorBase
+</details>
+<details>
+  <summary>- Syadeu.Presentation.Proxy</summary>
+
+  - GameObjectProxySystem
+  - Cluster
+  - ClusterGroup
+  - ClusterID
+  - ClusterItem
+  - IComponentID
+  - ComponentID
+  - NativeProxyData
+  - ITransform
+  - IProxyTransform
+  - IUnityTransform
+  - ProxyTransform
+  - UnityTransform
+  - RecycleableMonobehaviour
+  - ManagedRecycleObject
 </details>
 <details>
   <summary>- Syadeu.Presentation.Internal</summary>
