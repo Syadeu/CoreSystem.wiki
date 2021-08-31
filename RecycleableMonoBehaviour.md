@@ -18,7 +18,7 @@ public abstract class RecycleableMonobehaviour : MonoBehaviour, IRecycleable, IT
 
 ## Description
 
-[PrefabManager](https://github.com/Syadeu/CoreSystem/wiki/PrefabManager) 에서 이 abstract를 상속받는 오브젝트를 불러오게되면, 기본 컴포넌트로 [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject) 컴포넌트를 추가하여 반환합니다.
+GameObjectProxySystem 에서 이 abstract를 상속받는 오브젝트를 불러오게되면, 기본 컴포넌트로 [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject) 컴포넌트를 추가하여 반환합니다.
 
 이 abstract를 참조함으로써, 불필요한 컴포넌트 객체 갯수를 줄이고, 빠르게 풀링 시스템에 편입함으로서 게임에서의 성능 최적화를 기대할 수 있습니다.
 
