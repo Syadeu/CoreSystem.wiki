@@ -1,0 +1,51 @@
+_Namespace: Syadeu.Presentation_
+
+```csharp
+public abstract class PresentationGroupEntity : IPresentationRegister
+```
+
+PresentationManager 에게 시스템을 등록하기 위한 Register class입니다. 이 abstract 를 참조한 class 는 그룹 (PresentationGroup) 이 됩니다.
+
+**Inheritance**: System.Object -> PresentationGroupEntity  
+**Derived**: DefaultPresentationGroup  
+**Implements**: IPresentationRegister 
+
+## Overview
+
+* Register() 메소드를 override 하여 RegisterSystem(System.Type[]) 메소드를 통해 시스템을 이 그룹 class으로 묶을 수 있습니다.
+* 등록할 시스템 객체는 반드시 PresentationSystemEntity\<T> 를 참조하여야 합니다.
+* 게임이 실행된 이후, 이 객체의 인스턴스를 PresentationSystemGroup\<T> 를 통해 받아올 수 있습니다.
+
+## Remarks
+
+## Description
+
+## Examples
+
+
+
+------
+
+## Properties
+
+| Name              | Description                                                  |
+| ----------------- | ------------------------------------------------------------ |
+| StartOnInitialize | 게임이 실행될 때 즉시 실행할 여부를 설정할 수 있습니다.      |
+| DependenceScene   | `null` 이 아닐 경우, 설정된 씬이 Load되거나 Unload 될 때 실행되거나 제거될때 이 시스템 그룹도 실행되거나 종료됩니다. |
+
+
+
+## Public Methods
+
+| Name       | Description                                                  |
+| ---------- | ------------------------------------------------------------ |
+| Register() | 시스템들을 이 시스템 그룹으로 묶기 위해서 존재하는 메소드입니다. 이 메소드 안에서 RegisterSystem(param System.Type[]) 을 호출하여 시스템을 등록 할 수 있습니다. |
+
+
+
+## Protected Methods
+
+| Name                                | Description                                                  |
+| ----------------------------------- | ------------------------------------------------------------ |
+| RegisterSystem(param System.Type[]) | 시스템을 이 시스템 그룹에 묶습니다. 묶이지 않은 시스템은 런타임에서 동작하지 않습니다. 이 메소드는 반드시 Register()  메소드에서만 호출되어야 합니다. |
+
