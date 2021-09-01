@@ -44,7 +44,7 @@ public struct PresentationSystem<T> : IValidation, IDisposable, IEquatable<Prese
 | Name         | Description                                                  |
 | ------------ | ------------------------------------------------------------ |
 | IsValid()    | 이 시스템의 인스턴스가 생성되었는지 (실행 중인지) 반환합니다. |
-| GetAwaiter() | 이 시스템의 인스턴스가 생성될때까지 기다리는 ICustomYieldAwaiter 를 반환합니다. 이 `interface` 는 Unity 의 Coroutine이 아닌 CoreSystem 의 CoreRoutine 을 타겟으로 개발되었습니다. |
+| GetAwaiter() | 이 시스템의 인스턴스가 생성될때까지 기다리는 ICustomYieldAwaiter 를 반환합니다. 이 `interface` 는 Unity 의 Coroutine이 아닌 CoreSystem 의 [CoreRoutine](https://github.com/Syadeu/CoreSystem/wiki/CoreRoutine) 을 타겟으로 개발되었습니다. |
 
 
 

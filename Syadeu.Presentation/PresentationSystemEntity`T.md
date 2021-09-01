@@ -11,8 +11,8 @@ public abstract class PresentationSystemEntity<T> : PresentationSystemEntity whe
 `static` 값이 있으면 Dispose를 `override` 하여 해당 값을 초기화하세요.
 C#에서는 클래스가 소멸해도 해당 인스턴스의 `static` 필드, `Property` 값은 메모리에서 해제되지 않습니다.
 
-**Inheritance**: PresentationSystemEntity -> PresentationSystemEntity\<T>  
-**Derived**: asdasd  
+**Inheritance**: [PresentationSystemEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity) -> PresentationSystemEntity\<T>  
+**Derived**: EntitySystem, EntityBoundSystem, EntityRaycastSystem, EventSystem,  GameObjectProxySystem, DataContainerSystem, MapSystem, GridSystem, RenderSystem, SceneSystem
 
 ## Overview
 
