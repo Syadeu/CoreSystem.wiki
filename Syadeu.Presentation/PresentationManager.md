@@ -21,7 +21,7 @@ Presentation 시스템은 별도의 Simulation 이 존재하지 않습니다. Un
 
 UnityEngine 은 OOP (Object Oriented Programing) 으로, GameObject 하나하나가 각각의 독립성을 가지도록 설계되었습니다. 같은 기능을 공유하여도 객체 지향이라는 설계로 인해 중복 연산등의 불필요한 연산 작업을 하는 특성상, 오브젝트의 개수가 많아질 수록 전체 시스템 성능이 비례하여 낮아지게되는 단점을 가지고 있습니다.
 
-Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data Oriented Programing) 를 절반씩 섞은 방식으로, UnityEngine 의 코어는 그대로 사용하되, 사용한 UnityEngine 의 모든 객체를 재사용하도록 말이죠.
+Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data Oriented Programing) 를 절반씩 섞은 방식으로, UnityEngine 의 코어는 그대로 사용하되, 사용한 UnityEngine 의 모든 객체를 재사용하도록하고, 동일한 연산은 한번에 수행하도록 말이죠.
 
 [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) (이하 프록시 시스템)과 [RecycleableMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour) 는 이러한 설계 철학에 따릅니다. Proxy pattern 으로 [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 통해 생성된 모든 UnityEngine.Object 들을 재사용하도록합니다. 프록시 시스템은 완전한 DOP 설계 철학을 따르며, UnityEngine 과 [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 의 연결을 보장해주는 역할을 합니다. 또한, 모든 데이터 연산은 필요할 때에만 실행되며, Unity.Jobs, Burst 컴파일러를 통해 병렬 연산처리되어 결과값만 Unity 스레드에서 처리함으로서 성능을 극대화하였습니다.
 
