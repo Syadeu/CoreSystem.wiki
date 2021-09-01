@@ -31,3 +31,11 @@ public sealed class ManagedRecycleObject : RecycleableMonobehaviour
 
 ------
 
+## Fields
+
+| Name             | Description |
+| ---------------- | ----------- |
+| onCreation       |             |
+| onInitialization |             |
+| onTermination    |             |
+

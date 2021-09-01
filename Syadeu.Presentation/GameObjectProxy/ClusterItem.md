@@ -22,3 +22,10 @@ internal struct ClusterItem<T>
 
 ------
 
+## Fields
+
+| Name         | Description |
+| ------------ | ----------- |
+| m_IsOccupied |             |
+| m_ArrayIndex |             |
+

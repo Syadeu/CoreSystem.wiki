@@ -23,3 +23,10 @@ UnityEngine.Transform 을 랩핑하는 구현부입니다.
 
 ------
 
+## Properties
+
+| Name     | Description |
+| -------- | ----------- |
+| entity   |             |
+| provider |             |
+

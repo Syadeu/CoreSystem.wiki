@@ -23,3 +23,28 @@ public interface IProxyTransform : ITransform
 
 ------
 
+## Properties
+
+| Name            | Description |
+| --------------- | ----------- |
+| index           |             |
+| generation      |             |
+| enableCull      |             |
+| isVisible       |             |
+| hasProxy        |             |
+| hasProxyQueued  |             |
+| proxy           |             |
+| isDestroyed     |             |
+| isDestroyQueued |             |
+| prefab          |             |
+| center          |             |
+| size            |             |
+
+
+
+## Methods
+
+| Name                                          | Description |
+| --------------------------------------------- | ----------- |
+| Synchronize(ProxyTransform.SynchronizeOption) |             |
+

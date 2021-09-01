@@ -23,3 +23,50 @@ unsafe internal struct NativeProxyData : IDisposable
 
 ------
 
+## Public Static Fields
+
+| Name            | Description |
+| --------------- | ----------- |
+| `readonly` Null |             |
+
+
+
+## Private Fields
+
+| Name                                                      | Description |
+| --------------------------------------------------------- | ----------- |
+| `unsafe` [NativeDisableUnsafePtrRestriction] m_UnsafeList |             |
+| m_AllocatorLabel                                          |             |
+
+
+
+## Public Fields
+
+| Name                                                         | Description |
+| ------------------------------------------------------------ | ----------- |
+| `EditorOnly` m_Safety                                        |             |
+| `EditorOnly` [NativeSetClassTypeToNullOnSchedule] m_DisposeSentinel |             |
+
+
+
+## Properties
+
+| Name      | Description |
+| --------- | ----------- |
+| this[int] |             |
+| List      |             |
+
+
+
+## Methods
+
+| Name                                                         | Description |
+| ------------------------------------------------------------ | ----------- |
+| Dispose()                                                    |             |
+| Add(PrefabReference, float3, quaternion, float3, bool, float3, float3) |             |
+| Remove(ProxyTransform)                                       |             |
+| Clear()                                                      |             |
+| ElementAt(int)                                               |             |
+| GetActiveData(Allocator)                                     |             |
+| `obsolete` For(System.Action\<ProxyTransform>)               |             |
+

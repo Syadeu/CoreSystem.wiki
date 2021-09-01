@@ -27,3 +27,26 @@ public interface ITransform : IEquatable<ITransform>
 
 ------
 
+## Properties
+
+| Name               | Description |
+| ------------------ | ----------- |
+| position           |             |
+| rotation           |             |
+| eulerAngles        |             |
+| scale              |             |
+| right              |             |
+| up                 |             |
+| forward            |             |
+| localToWorldMatrix |             |
+| worldToLocalMatrix |             |
+| aabb               |             |
+
+
+
+## Methods
+
+| Name    | Description |
+| ------- | ----------- |
+| Destroy |             |
+
