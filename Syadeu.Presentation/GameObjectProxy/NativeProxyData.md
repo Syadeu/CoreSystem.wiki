@@ -64,9 +64,9 @@ unsafe internal struct NativeProxyData : IDisposable
 | ------------------------------------------------------------ | ----------- |
 | Dispose()                                                    |             |
 | Add(PrefabReference, float3, quaternion, float3, bool, float3, float3) |             |
-| Remove(ProxyTransform)                                       |             |
+| Remove([ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform)) |             |
 | Clear()                                                      |             |
 | ElementAt(int)                                               |             |
 | GetActiveData(Allocator)                                     |             |
-| `obsolete` For(System.Action\<ProxyTransform>)               |             |
+| `obsolete` For(System.Action\<[ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform)>) |             |
 

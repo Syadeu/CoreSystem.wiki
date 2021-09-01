@@ -44,7 +44,7 @@ public interface IProxyTransform : ITransform
 
 ## Methods
 
-| Name                                          | Description |
-| --------------------------------------------- | ----------- |
-| Synchronize(ProxyTransform.SynchronizeOption) |             |
+| Name                                                         | Description |
+| ------------------------------------------------------------ | ----------- |
+| Synchronize([ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform).SynchronizeOption) |             |
 
