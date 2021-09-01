@@ -15,7 +15,17 @@ Presentation 시스템의 시동 객체입니다.
 
 ## Remarks
 
+Presentation 시스템은 별도의 Simulation 이 존재하지 않습니다. Unity에서 이미 Simluate 된 결과를 사용하여 게임에 보다 더 효과적으로 보여주기 위한 용도이지, 물리 연산과 같은 높은 레벨의 연산을 처리하도록 디자인되지 않았습니다.
+
 ## Description
+
+UnityEngine 은 OOP (Object Oriented Programing) 으로, GameObject 하나하나가 각각의 독립성을 가지도록 설계되었습니다. 같은 기능을 공유하여도 객체 지향이라는 설계로 인해 중복 연산등의 불필요한 연산 작업을 하는 특성상, 오브젝트의 개수가 많아질 수록 전체 시스템 성능이 비례하여 낮아지게되는 단점을 가지고 있습니다.
+
+Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data Oriented Programing) 를 절반씩 섞은 방식으로, UnityEngine 의 코어는 그대로 사용하되, 사용한 UnityEngine 의 모든 객체를 재사용하도록 말이죠.
+
+[GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) (이하 프록시 시스템)과 [RecycleableMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour) 는 이러한 설계 철학에 따릅니다. Proxy pattern 으로 [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 통해 생성된 모든 UnityEngine.Object 들을 재사용하도록합니다. 프록시 시스템은 완전한 DOP 설계 철학을 따르며, UnityEngine 과 [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 의 연결을 보장해주는 역할을 합니다. 또한, 모든 데이터 연산은 필요할 때에만 실행되며, Unity.Jobs, Burst 컴파일러를 통해 병렬 연산처리되어 결과값만 Unity 스레드에서 처리함으로서 성능을 극대화하였습니다.
+
+프록시 시스템 내부에서는 RenderSystem 과 연결되어 화면상에 해당 Entity\<T> 가 보여지고 있는지 여부를 체크하여 프록시가 필요한지 아닌지를 판단하고, 자동으로 해당 Entity 에 프록시를 할당합니다. 사용자가 프록시를 컨트롤할 수 있도록 일종의 ID 인 [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 을 반환합니다. 프록시 시스템은 매우 큰 데이터 chunk(50만+ 의 객체) 를 처리할 수 있도록 설계되었기에 각 프록시들을 Cluster analysis, 클러스터 분석 중 partitioning 을 사용한 [Cluster\<T>](https://github.com/Syadeu/CoreSystem/wiki/Cluster) 를 사용하여 정렬합니다.
 
 ## Examples
 
