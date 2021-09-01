@@ -14,7 +14,7 @@ Entity\<T> (EntityBase 를 상속받는) 와 EntityData\<T> (EntityDataBase 를 
 
 ## Remarks
 
-EntitySystem 에서 Entity 와 관련된 모든 작업을 수행합니다. Entity 의 구현부인 EntityDataProcessor, Attribute 의 구현부인 AttributeProcessor 및 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 의 인스턴스 생성, EntityBase 와 [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 과의 연결등 [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 의 상위 시스템이라 보아도 무방합니다.
+EntitySystem 에서 Entity 와 관련된 모든 작업을 수행합니다. Entity 의 구현부인 [EntityDataProcessor](https://github.com/Syadeu/CoreSystem/wiki/EntityDataProcessor), Attribute 의 구현부인 AttributeProcessor 및 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 의 인스턴스 생성, [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 와 [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 과의 연결등 [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 의 상위 시스템이라 보아도 무방합니다.
 
 ## Description
 

@@ -179,11 +179,12 @@
   - [ConvertedEntity](https://github.com/Syadeu/CoreSystem/wiki/ConvertedEntity)
   - [ConvertedEntityComponent](https://github.com/Syadeu/CoreSystem/wiki/ConvertedEntityComponent)
   - [IEntity](https://github.com/Syadeu/CoreSystem/wiki/IEntity)
-  - [Entity](https://github.com/Syadeu/CoreSystem/wiki/Entity)
+  - [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity)
   - [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase)
-  - [EntityData](https://github.com/Syadeu/CoreSystem/wiki/EntityData)
+  - [EntityData\<T>](https://github.com/Syadeu/CoreSystem/wiki/EntityData)
   - [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase)
   - [EntityDataProcessor](https://github.com/Syadeu/CoreSystem/wiki/EntityDataProcessor)
+  - EntityDataProcessor\<T>
   - [ObjectEntity](https://github.com/Syadeu/CoreSystem/wiki/ObjectEntity)
   - [UIObjectEntity](https://github.com/Syadeu/CoreSystem/wiki/UIObjectEntity)
 </details>
