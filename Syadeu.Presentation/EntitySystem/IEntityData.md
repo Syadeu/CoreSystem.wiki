@@ -6,7 +6,7 @@ public interface IEntityData : IValidation
 [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 통해 생성(혹은 생성되지 않은 저장된 데이터)한 엔티티 구조의 제일 하단 객체입니다.
 
 **Inheritance**: System.Object -> IEntityData  
-**Derived**: EntityDataBase  
+**Derived**: [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase)  
 **Implements**: IValidation
 
 ## Overview
