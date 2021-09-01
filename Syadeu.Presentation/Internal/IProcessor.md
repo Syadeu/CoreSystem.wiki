@@ -1,13 +1,14 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Internal_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[RequireImplementors]
+internal interface IProcessor : IDisposable
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> IProcessor  
+**Derived**: [IAttributeProcessor](https://github.com/Syadeu/CoreSystem/wiki/IAttributeProcessor), [IEntityDataProcessor](https://github.com/Syadeu/CoreSystem/wiki/IEntityDataProcessor)  
+**Implements**: IDisposable  
 
 ## Overview
 

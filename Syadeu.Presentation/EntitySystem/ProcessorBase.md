@@ -4,10 +4,10 @@ _Namespace: Syadeu.Presentation_
 public abstract class ProcessorBase
 ```
 
-EntityDataBase, EntityBase 혹은 AttributeBase 를 상속받는 모든 오브젝트들의 구현부를 작성할 수 있는 프로세서의 가장 기초 `abstract class` 입니다. EntityDataProcessor, AttributeProcessor 를 통해 해당 오브젝트의 구현이 어떻게 이루어질 것인가에 대해 정의할 수 있습니다.
+[EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase), [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 혹은 AttributeBase 를 상속받는 모든 오브젝트들의 구현부를 작성할 수 있는 프로세서의 가장 기초 `abstract class` 입니다. [EntityDataProcessor](https://github.com/Syadeu/CoreSystem/wiki/EntityDataProcessor), AttributeProcessor 를 통해 해당 오브젝트의 구현이 어떻게 이루어질 것인가에 대해 정의할 수 있습니다.
 
 **Inheritance**: System.Object -> ProcessorBase  
-**Derived**: EntityDataProcessor, AttributeProcessor  
+**Derived**: [IEntityDataProcessor](https://github.com/Syadeu/CoreSystem/wiki/IEntityDataProcessor), [IAttributeProcessor](https://github.com/Syadeu/CoreSystem/wiki/IAttributeProcessor)  
 
 ## Overview
 

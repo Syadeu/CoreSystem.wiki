@@ -1,13 +1,12 @@
 _Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public sealed class UnityTransform : IUnityTransform
 ```
 
-간단한 설명
+[EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem).Convert(GameObject) 를 통해 컨버트된 [ConvertedEntity](https://github.com/Syadeu/CoreSystem/wiki/ConvertedEntity) ([Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity)) 의 트랜스폼입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> UnityTransform  
+**Implements**: [IUnityTransform](https://github.com/Syadeu/CoreSystem/wiki/IUnityTransform)  
 
 ## Overview
 

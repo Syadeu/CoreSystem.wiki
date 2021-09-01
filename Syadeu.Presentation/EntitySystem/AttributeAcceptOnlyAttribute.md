@@ -4,7 +4,7 @@ _Namespace: Syadeu.Presentation_
 public sealed class AttributeAcceptOnlyAttribute : Attribute
 ```
 
-AttributeBase 가 부모로 삼을 EntityDataBase 를 제한 할 수 있는 Attribute 입니다.
+AttributeBase 가 부모로 삼을 [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 를 제한 할 수 있는 Attribute 입니다.
 
 **Inheritance**: Attribute -> AttributeAcceptOnlyAttribute
 

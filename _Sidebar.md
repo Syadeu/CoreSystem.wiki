@@ -170,7 +170,6 @@
   - [IOnPresentation](https://github.com/Syadeu/CoreSystem/wiki/IOnPresentation)
   - [IPresentationRegister](https://github.com/Syadeu/CoreSystem/wiki/IPresentationRegister)
   - [IProcessor](https://github.com/Syadeu/CoreSystem/wiki/IProcessor)
-  - [IInternalDataComponent](https://github.com/Syadeu/CoreSystem/wiki/IInternalDataComponent)
   - [PresentationSystemEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity)
 </details>
 <details>

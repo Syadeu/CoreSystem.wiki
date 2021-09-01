@@ -6,8 +6,8 @@ public interface IProxyTransform : ITransform
 프록시 Transformation 의 인터페이스입니다.
 
 **Inheritance**: System.Object -> IProxyTransform  
-**Derived**: ProxyTransform  
-**Implements**: ITransform  
+**Derived**: [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform)  
+**Implements**: [ITransform](https://github.com/Syadeu/CoreSystem/wiki/ITransform)  
 
 ## Overview
 

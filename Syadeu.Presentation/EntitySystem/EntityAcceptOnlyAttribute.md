@@ -10,7 +10,7 @@ public sealed class EntityAcceptOnlyAttribute : Attribute
 
 ## Overview
 
-* EntityDataBase 가 상속받을 수 Attribute 를 제한 할 수 있습니다.
+* [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 가 상속받을 수 Attribute 를 제한 할 수 있습니다.
 
 ## Remarks
 

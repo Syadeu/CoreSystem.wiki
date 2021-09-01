@@ -1,13 +1,11 @@
 _Namespace: Syadeu.Presentation.Entities_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public sealed class ConvertedEntityComponent : MonoBehaviour
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: UnityEngine.MonoBehaviour -> ConvertedEntityComponent  
 
 ## Overview
 
