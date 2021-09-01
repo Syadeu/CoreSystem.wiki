@@ -176,16 +176,16 @@
 <details>
   <summary>- Syadeu.Presentation.Entities</summary>
 
-  - ConvertedEntity
-  - ConvertedEntityComponent
-  - IEntity
-  - Entity
-  - EntityBase
-  - EntityData
-  - EntityDataBase
-  - EntityDataProcessor
-  - ObjectEntity
-  - UIObjectEntity
+  - [ConvertedEntity](https://github.com/Syadeu/CoreSystem/wiki/ConvertedEntity)
+  - [ConvertedEntityComponent](https://github.com/Syadeu/CoreSystem/wiki/ConvertedEntityComponent)
+  - [IEntity](https://github.com/Syadeu/CoreSystem/wiki/IEntity)
+  - [Entity](https://github.com/Syadeu/CoreSystem/wiki/Entity)
+  - [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase)
+  - [EntityData](https://github.com/Syadeu/CoreSystem/wiki/EntityData)
+  - [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase)
+  - [EntityDataProcessor](https://github.com/Syadeu/CoreSystem/wiki/EntityDataProcessor)
+  - [ObjectEntity](https://github.com/Syadeu/CoreSystem/wiki/ObjectEntity)
+  - [UIObjectEntity](https://github.com/Syadeu/CoreSystem/wiki/UIObjectEntity)
 </details>
 <details>
   <summary>- Syadeu.Presentation.Attributes</summary>

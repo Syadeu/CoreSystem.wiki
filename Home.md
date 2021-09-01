@@ -40,3 +40,4 @@ CoreSystem 은 Addressable 을 통해 리소스를 관리합니다. 이후 Entit
 CoreSystem 은 기본으로 PrefabList 이름으로 Addressable Group 을 생성합니다. 이곳에 에셋을 추가하거나, 사용자가 추가한 Addressable Group 에 Prefab List Schema 를 추가하면 정상적으로 반영됩니다.
 
 [[/uploads/SetupWizard_4.PNG]]
+
