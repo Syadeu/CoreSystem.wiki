@@ -1,13 +1,13 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[BurstCompile(CompileSynchronously = true)]
+public readonly struct ClusterID : IEquatable<ClusterID>
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> ClusterID  
+**Implements**: IEquatable\<ClusterID>  
 
 ## Overview
 

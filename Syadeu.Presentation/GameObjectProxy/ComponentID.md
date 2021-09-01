@@ -1,13 +1,36 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public readonly struct ComponentID : IComponentID
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> ComponentID  
+**Implements**: IComponentID  
+
+## Overview
+
+* 1
+
+## Remarks
+
+## Description
+
+## Examples
+
+
+
+------
+
+_Namespace: Syadeu.Presentation.Proxy_
+
+```csharp
+public readonly struct ComponentID<T> where T : Component
+```
+
+간단한 설명
+
+**Inheritance**: System.Object -> ComponentID\<T>  
 
 ## Overview
 

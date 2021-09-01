@@ -1,4 +1,4 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Proxy_
 
 ```csharp
 internal sealed class GameObjectProxySystem : PresentationSystemEntity<GameObjectProxySystem>

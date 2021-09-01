@@ -1,4 +1,4 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Proxy_
 ```csharp
 public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
 ```

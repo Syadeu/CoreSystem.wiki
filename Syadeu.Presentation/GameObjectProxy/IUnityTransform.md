@@ -1,13 +1,13 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public interface IUnityTransform : ITransform, IDisposable
 ```
 
-간단한 설명
+UnityEngine.Transform 을 랩핑하는 구현부입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> IUnityTransform  
+**Derived**: UnityTransform  
+**Implements**: ITransform, IDisposable
 
 ## Overview
 

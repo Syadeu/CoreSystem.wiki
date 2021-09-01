@@ -1,11 +1,12 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[BurstCompile(CompileSynchronously = true)]
+internal unsafe struct ClusterGroup<T> : IDisposable
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
+**Inheritance**: System.Object -> ClusterGroup\<T>  
 **Derived**: asdasd  
 **Implements**: IStaticMonoManager  
 

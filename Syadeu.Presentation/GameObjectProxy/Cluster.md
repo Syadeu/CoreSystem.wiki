@@ -1,13 +1,14 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[BurstCompile(CompileSynchronously = true)]
+[NativeContainer]
+internal unsafe struct Cluster<T> : IDisposable
 ```
 
-간단한 설명
+Translation 값을 기준으로 그룹을 정의하는 새로운 방법의 Cluster Data Structure입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> Cluster\<T>  
+**Implements**: IDisposable  
 
 ## Overview
 

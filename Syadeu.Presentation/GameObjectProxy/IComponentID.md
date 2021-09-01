@@ -1,13 +1,13 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public interface IComponentID : IEquatable<IComponentID>
 ```
 
-간단한 설명
+RecycleableMonobehaviour 에서 UnityEngine.Component 에게 고유 ID를 부여하는 구현부입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> IComponentID  
+**Derived**: ComponentID  
+**Implements**: IEquatable\<IComponentID>  
 
 ## Overview
 
