@@ -12,7 +12,7 @@ public abstract class ObjectBase : ICloneable, IDisposable
 
 ## Overview
 
-* 1
+* Json serialize 가 가능한 객체를 작성할 수 있습니다.
 
 ## Remarks
 

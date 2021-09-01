@@ -5,13 +5,16 @@ public sealed class EntitySystem : PresentationSystemEntity<EntitySystem>
 
 Entity\<T> (EntityBase 를 상속받는) 와 EntityData\<T> (EntityDataBase 를 상속받는) 모든 오브젝트들의 매니저 시스템입니다.
 
-**Inheritance**: PresentationSystemEntity\<EntitySystem> -> EntitySystem
+**Inheritance**: [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity) -> EntitySystem
 
 ## Overview
 
-* 1
+* UnityEngine.GameObject, 또는 UnityEngine.Object 들을 [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 을 통해 생성된 [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 으로 효율적으로 관리할 수 있습니다.
+* Json serialize 된 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 의 인스턴스를 생성할 수 있습니다.
 
 ## Remarks
+
+EntitySystem 에서 Entity 와 관련된 모든 작업을 수행합니다. Entity 의 구현부인 EntityDataProcessor, Attribute 의 구현부인 AttributeProcessor 및 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 의 인스턴스 생성, EntityBase 와 [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 과의 연결등 [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 의 상위 시스템이라 보아도 무방합니다.
 
 ## Description
 
