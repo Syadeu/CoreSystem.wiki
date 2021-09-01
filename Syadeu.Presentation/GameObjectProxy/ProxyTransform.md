@@ -4,7 +4,7 @@ _Namespace: Syadeu.Presentation.Proxy_
 public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransform>
 ```
 
-Entity\<T> 의 Translation 데이터입니다.
+[Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 의 Translation 데이터입니다.
 
 **Inheritance**: System.Object -> ProxyTransform  
 **Implements**: [IProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/IProxyTransform),  IEquatable\<ProxyTransform> 
