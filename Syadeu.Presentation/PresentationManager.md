@@ -33,3 +33,19 @@ Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data
 
 ------
 
+## Internal Static Methods
+
+| Name                                               | Description                                                  |
+| -------------------------------------------------- | ------------------------------------------------------------ |
+| RegisterSystem(Type, SceneReference, param Type[]) | 시스템을 등록합니다.                                         |
+| RegisterRequestSystem\<T, TA>(Action\<TA>)         | [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) 에서 요청한 RequestSystem\<TA>(Action\<TA>) 의 작업을 수행합니다. |
+
+
+
+## Internal Methods
+
+| Name                    | Description             |
+| ----------------------- | ----------------------- |
+| StartPresentation(Hash) | 해당 그룹을 실행합니다. |
+| StopPresentation(Hash)  | 해당 그룹을 정지합니다. |
+
