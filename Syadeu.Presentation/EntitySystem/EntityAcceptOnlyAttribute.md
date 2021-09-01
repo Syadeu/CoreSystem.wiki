@@ -1,9 +1,10 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[AttributeUsage(AttributeTargets.Class, AllowMultiple = false, Inherited = true)]
+public sealed class EntityAcceptOnlyAttribute : Attribute
 ```
 
-간단한 설명
+EntityDataBase 가 상속받을 수 있는 AttributeBase 를 제한 할 수 있는 Attribute 입니다.
 
 **Inheritance**: ManagerEntity -> TestClass  
 **Derived**: asdasd  
@@ -11,7 +12,7 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 
 ## Overview
 
-* 1
+* EntityDataBase 가 상속받을 수 Attribute 를 제한 할 수 있습니다.
 
 ## Remarks
 

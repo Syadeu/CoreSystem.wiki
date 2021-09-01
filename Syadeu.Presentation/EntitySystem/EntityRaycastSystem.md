@@ -1,13 +1,11 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public sealed class EntityRaycastSystem : PresentationSystemEntity<EntityRaycastSystem>
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: PresentationSystemEntity\<EntityRaycastSystem> -> EntityRaycastSystem
 
 ## Overview
 

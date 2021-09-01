@@ -1,6 +1,6 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+internal sealed class EntityBoundSystem : PresentationSystemEntity<EntityBoundSystem>
 ```
 
 간단한 설명

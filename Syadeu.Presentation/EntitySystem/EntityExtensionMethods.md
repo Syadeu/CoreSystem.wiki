@@ -1,13 +1,11 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public static class EntityExtensionMethods
 ```
 
-간단한 설명
+Entity\<T> , EntityData\<T> 에 대한 추가적인 도움을 주는 메소드를 담는 `static class` 입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> EntityExtensionMethods  
 
 ## Overview
 

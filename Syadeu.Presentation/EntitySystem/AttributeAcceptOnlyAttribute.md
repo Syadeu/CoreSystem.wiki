@@ -1,17 +1,16 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[AttributeUsage(AttributeTargets.Class, AllowMultiple = false, Inherited = true)]
+public sealed class AttributeAcceptOnlyAttribute : Attribute
 ```
 
-간단한 설명
+AttributeBase 가 부모로 삼을 EntityDataBase 를 제한 할 수 있는 Attribute 입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: Attribute -> AttributeAcceptOnlyAttribute
 
 ## Overview
 
-* 1
+* AttributeBase 가 부모를 제한할 수 있습니다.
 
 ## Remarks
 

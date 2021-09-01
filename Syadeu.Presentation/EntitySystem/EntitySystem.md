@@ -1,13 +1,11 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public sealed class EntitySystem : PresentationSystemEntity<EntitySystem>
 ```
 
-간단한 설명
+Entity\<T> (EntityBase 를 상속받는) 와 EntityData\<T> (EntityDataBase 를 상속받는) 모든 오브젝트들의 매니저 시스템입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: PresentationSystemEntity\<EntitySystem> -> EntitySystem
 
 ## Overview
 
