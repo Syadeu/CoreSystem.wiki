@@ -15,6 +15,8 @@ Entity\<T> 의 Translation 데이터입니다.
 
 ## Remarks
 
+사용자가 안전하게 데이터를 읽기 쓰기 할 수 있도록 도와주는 구조체입니다. 실제 데이터는 [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 에서 관리되는 [NativeProxyData](https://github.com/Syadeu/CoreSystem/wiki/NativeProxyData) 의 [ProxyTransformData](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransformData) 를 읽고 수정합니다.
+
 ## Description
 
 ## Examples

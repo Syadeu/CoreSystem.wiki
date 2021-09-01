@@ -4,11 +4,10 @@ _Namespace: Syadeu.Presentation.Proxy_
 internal unsafe struct ClusterGroup<T> : IDisposable
 ```
 
-Cluster\<T> 의 하위 그룹입니다. 이 그룹부터 실제 배열 데이터가 담겨있습니다.
+[Cluster\<T>](https://github.com/Syadeu/CoreSystem/wiki/Cluster) 의 하위 그룹입니다. 이 그룹부터 실제 배열 데이터가 담겨있습니다.
 
 **Inheritance**: System.Object -> ClusterGroup\<T>  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Implements**: IDisposable  
 
 ## Overview
 

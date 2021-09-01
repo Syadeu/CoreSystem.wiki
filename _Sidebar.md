@@ -144,13 +144,14 @@
   <summary>- Syadeu.Presentation.Proxy</summary>
 
   - [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem)
-  - [Cluster](https://github.com/Syadeu/CoreSystem/wiki/Cluster)
-  - [ClusterGroup](https://github.com/Syadeu/CoreSystem/wiki/ClusterGroup)
+  - [Cluster\<T>](https://github.com/Syadeu/CoreSystem/wiki/Cluster)
+  - [ClusterGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/ClusterGroup)
   - [ClusterID](https://github.com/Syadeu/CoreSystem/wiki/ClusterID)
-  - [ClusterItem](https://github.com/Syadeu/CoreSystem/wiki/ClusterItem)
+  - [ClusterItem\<T>](https://github.com/Syadeu/CoreSystem/wiki/ClusterItem)
   - [IComponentID](https://github.com/Syadeu/CoreSystem/wiki/IComponentID)
   - [ComponentID](https://github.com/Syadeu/CoreSystem/wiki/ComponentID)
   - [NativeProxyData](https://github.com/Syadeu/CoreSystem/wiki/NativeProxyData)
+  - [ProxyTransformData](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransformData)
   - [ITransform](https://github.com/Syadeu/CoreSystem/wiki/ITransform)
   - [IProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/IProxyTransform)
   - [IUnityTransform](https://github.com/Syadeu/CoreSystem/wiki/IUnityTransform)

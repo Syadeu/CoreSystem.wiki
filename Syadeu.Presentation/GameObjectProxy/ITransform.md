@@ -3,11 +3,13 @@ _Namespace: Syadeu.Presentation.Proxy_
 public interface ITransform : IEquatable<ITransform>
 ```
 
-Entity\<T> 의 트랜스폼입니다.
+[Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 의 트랜스폼입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+직접 상속은 허용하지 않습니다.
+
+**Inheritance**: System.Object -> ITransform  
+**Derived**: [IProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/IProxyTransform), [IUnityTransform](https://github.com/Syadeu/CoreSystem/wiki/IUnityTransform)  
+**Implements**: IEquatable\<ITransform>  
 
 ## Overview
 
@@ -15,7 +17,7 @@ Entity\<T> 의 트랜스폼입니다.
 
 ## Remarks
 
-EntitySystem.Convert(UnityEngine.GameObject) 를 통해 컨버트된 게임오브젝트 엔티티도 사용 할 수 있도록 고안되어 설계되었습니다. 이 인터페이스는 IUnityTransform, IProxyTransform 에서 사용되어집니다.
+[EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem).Convert(UnityEngine.GameObject) 를 통해 컨버트된 GameObject Entity([ConvertedEntity](https://github.com/Syadeu/CoreSystem/wiki/ConvertedEntity))도 사용 할 수 있도록 고안되어 설계되었습니다. 이 구현부는 [IUnityTransform](https://github.com/Syadeu/CoreSystem/wiki/IUnityTransform), [IProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 에서 사용되어집니다.
 
 ## Description
 

@@ -1,13 +1,12 @@
 _Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+internal struct ProxyTransformData : IEquatable<ProxyTransformData>
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> ProxyTransformData  
+**Implements**: IEquatable\<ProxyTransformData>  
 
 ## Overview
 

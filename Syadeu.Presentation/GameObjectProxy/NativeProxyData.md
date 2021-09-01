@@ -1,13 +1,13 @@
 _Namespace: Syadeu.Presentation.Proxy_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[NativeContainer, StructLayout(LayoutKind.Sequential)]
+unsafe internal struct NativeProxyData : IDisposable
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> NativeProxyData  
+**Implements**: IDisposable  
 
 ## Overview
 

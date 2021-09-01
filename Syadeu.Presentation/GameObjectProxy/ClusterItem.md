@@ -4,7 +4,7 @@ _Namespace: Syadeu.Presentation.Proxy_
 internal struct ClusterItem<T>
 ```
 
-ClusterGroup\<T> 내 배열의 데이터입니다. 사용자가 외부에서 입력한 배열의 인덱스를 담고있습니다.
+[ClusterGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/ClusterGroup) 내 배열의 데이터입니다. 사용자가 외부에서 입력한 배열의 인덱스를 담고있습니다.
 
 **Inheritance**: System.Object -> ClusterItem\<T>
 

@@ -17,7 +17,7 @@ Translation 값을 기준으로 그룹을 정의하는 새로운 방법의 Clust
 
 ## Remarks
 
-`unsafe` 로 구현되었기에 딜리버리에는 포함하지 않는 구조체입니다. 안전을 위해 내부 시스템에서만 사용합니다. GameObjectProxySystem 을 참조하세요.
+`unsafe` 로 구현되었기에 딜리버리에는 포함하지 않는 구조체입니다. 안전을 위해 내부 시스템에서만 사용합니다. [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 을 참조하세요.
 
 ## Description
 
