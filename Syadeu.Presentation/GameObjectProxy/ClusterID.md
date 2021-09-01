@@ -23,3 +23,36 @@ public readonly struct ClusterID : IEquatable<ClusterID>
 
 ------
 
+## Static Fields
+
+| Name                 | Description |
+| -------------------- | ----------- |
+| `readonly` Empty     |             |
+| `readonly` Requested |             |
+
+
+
+## Private Fields
+
+| Name                    | Description |
+| ----------------------- | ----------- |
+| `readonly` m_GroupIndex |             |
+| `readonly` m_ItemIndex  |             |
+
+
+
+## Internal Properties
+
+| Name       | Description |
+| ---------- | ----------- |
+| GroupIndex |             |
+| ItemIndex  |             |
+
+
+
+## Methods
+
+| Name              | Description |
+| ----------------- | ----------- |
+| Equals(ClusterID) |             |
+

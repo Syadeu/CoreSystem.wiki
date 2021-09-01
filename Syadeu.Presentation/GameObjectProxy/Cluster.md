@@ -13,7 +13,7 @@ Translation 값을 기준으로 그룹을 정의하는 새로운 방법의 Clust
 ## Overview
 
 * 키 값으로 Translation 를 사용하여 데이터 분산 정렬을 합니다.  
-* float3(15, 15, 15) 단위로 데이터를 그룹으로 묶어 검색시 더 빠르게 검색하도록 개발되었습니다.  
+* float3(25, 25, 25) 단위로 데이터를 그룹으로 묶어 검색시 더 빠르게 검색하도록 개발되었습니다.  
 
 ## Remarks
 
@@ -21,9 +21,60 @@ Translation 값을 기준으로 그룹을 정의하는 새로운 방법의 Clust
 
 ## Description
 
+
+
 ## Examples
 
 
 
 ------
+
+## Constant
+
+| Name           | Description                                          |
+| -------------- | ---------------------------------------------------- |
+| c_ClusterRange | partitioning 할 최소 translation bounds size 입니다. |
+
+
+
+## Private Fields
+
+| Name                                                  | Description |
+| ----------------------------------------------------- | ----------- |
+| `unsafe` [NativeDisableUnsafePtrRestriction] m_Buffer |             |
+| m_Length                                              |             |
+
+
+
+## Public Fields
+
+| Name                                                         | Description |
+| ------------------------------------------------------------ | ----------- |
+| `EditorOnly` m_Safety                                        |             |
+| `EditorOnly`[NativeSetClassTypeToNullOnSchedule] m_DisposeSentinel |             |
+
+
+
+## Properties
+
+| Name      | Description |
+| --------- | ----------- |
+| this[int] |             |
+| UsedCount |             |
+| Length    |             |
+
+
+
+## Methods
+
+| Name                                                  | Description |
+| ----------------------------------------------------- | ----------- |
+| Dispose()                                             |             |
+| [WriteAccessRequired] AsParallelWriter()              |             |
+| GetClusterIndex(in float3, out float3)                |             |
+| GetGroups(CameraFrustum, Allocator)                   |             |
+| GetGroup(in ClusterID)                                |             |
+| [WriteAccessRequired] Update(in ClusterID, in float3) |             |
+| [WriteAccessRequired] Add(in float3, in int)          |             |
+| [WriteAccessRequired] Remove(in ClusterID)            |             |
 

@@ -23,3 +23,36 @@ internal unsafe struct ClusterGroup<T> : IDisposable
 
 ------
 
+## Private Fields
+
+| Name                                                  | Description |
+| ----------------------------------------------------- | ----------- |
+| `readonly` m_GroupIndex                               |             |
+| `readonly` m_Translation                              |             |
+| `readonly` m_IsCreated                                |             |
+| `unsafe` [NativeDisableUnsafePtrRestriction] m_Buffer |             |
+| m_Length                                              |             |
+
+
+
+## Properties
+
+| Name        | Description |
+| ----------- | ----------- |
+| this[int]   |             |
+| Length      |             |
+| Translation |             |
+| IsCreated   |             |
+| AABB        |             |
+
+
+
+## Methods
+
+| Name                  | Description |
+| --------------------- | ----------- |
+| AsReadOnly(Allocator) |             |
+| Add(in int)           |             |
+| RemoveAt(in int)      |             |
+| HasElementAt(int)     |             |
+

@@ -7,7 +7,7 @@ public interface IEntityData : IValidation
 
 **Inheritance**: System.Object -> IEntityData  
 **Derived**: [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase)  
-**Implements**: IValidation
+**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)
 
 ## Overview
 
