@@ -24,3 +24,17 @@ EntityDataBase 가 상속받을 수 있는 AttributeBase 를 제한 할 수 있�
 
 ------
 
+## Fields
+
+| Name  | Description |
+| ----- | ----------- |
+| Types |             |
+
+
+
+## Constructor
+
+| Name                                                    | Description |
+| ------------------------------------------------------- | ----------- |
+| EntityAcceptOnlyAttribute(params Type[] attributeTypes) |             |
+

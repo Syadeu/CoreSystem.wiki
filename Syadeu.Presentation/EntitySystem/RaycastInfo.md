@@ -1,13 +1,11 @@
 _Namespace: Syadeu_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public readonly struct RaycastInfo
 ```
 
-간단한 설명
+EntityRaycastSystem 에서 Raycast, RaycastAll 메소드를 통해 반환받는 데이터입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> RaycastInfo  
 
 ## Overview
 
@@ -22,4 +20,21 @@ public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager
 
 
 ------
+
+## Static Fields
+
+| Name  | Description |
+| ----- | ----------- |
+| Empty |             |
+
+
+
+## Fields
+
+| Name     | Description |
+| -------- | ----------- |
+| entity   |             |
+| hit      |             |
+| distance |             |
+| point    |             |
 

@@ -22,3 +22,17 @@ AttributeBase 가 부모로 삼을 EntityDataBase 를 제한 할 수 있는 Attr
 
 ------
 
+## Fields
+
+| Name  | Description |
+| ----- | ----------- |
+| Types |             |
+
+
+
+## Constructor
+
+| Name                                              | Description |
+| ------------------------------------------------- | ----------- |
+| AttributeAcceptOnlyAttribute(params Type[] types) |             |
+

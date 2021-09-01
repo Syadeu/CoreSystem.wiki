@@ -1,13 +1,14 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[RequireDerived]
+public abstract class ObjectBase : ICloneable, IDisposable
 ```
 
-간단한 설명
+EntitySystem 의 모든 객체들이 참조하는 가장 기본 `abstract class` 입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> ObjectBase  
+**Derived**: EntityDataBase, EntityBase, AttributeBase, DataObjectBase, ActionBase  
+**Implements**: ICloneable, IDisposable  
 
 ## Overview
 
