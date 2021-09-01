@@ -184,7 +184,7 @@
   - [EntityData\<T>](https://github.com/Syadeu/CoreSystem/wiki/EntityData)
   - [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase)
   - [EntityDataProcessor](https://github.com/Syadeu/CoreSystem/wiki/EntityDataProcessor)
-  - EntityDataProcessor\<T>
+  - [EntityDataProcessor\<T>](https://github.com/Syadeu/CoreSystem/wiki/EntityDataProcessor%60T)
   - [ObjectEntity](https://github.com/Syadeu/CoreSystem/wiki/ObjectEntity)
   - [UIObjectEntity](https://github.com/Syadeu/CoreSystem/wiki/UIObjectEntity)
 </details>
