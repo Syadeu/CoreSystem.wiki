@@ -118,7 +118,6 @@
   - CustomLoadingScene
   - [DefaultPresentationGroup](https://github.com/Syadeu/CoreSystem/wiki/DefaultPresentationGroup)
   - [PresentationGroupEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationGroupEntity)
-  - [PresentationSystemEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity)
   - [IPresentationSystemGroup](https://github.com/Syadeu/CoreSystem/wiki/IPresentationSystemGroup)
   - [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup)
   - [PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem)

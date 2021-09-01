@@ -3,13 +3,13 @@ _Namespace: Syadeu.Presentation_
 public sealed class EntityRaycastSystem : PresentationSystemEntity<EntityRaycastSystem>
 ```
 
-Raycast를 통해 TriggerBoundAttribute 를 가진 EntityBase 를 검출 할 수 있는 시스템입니다.
+Raycast를 통해 TriggerBoundAttribute 를 가진 [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 를 검출 할 수 있는 시스템입니다.
 
-**Inheritance**: PresentationSystemEntity\<EntityRaycastSystem> -> EntityRaycastSystem
+**Inheritance**: [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) -> EntityRaycastSystem
 
 ## Overview
 
-* Physic를 통해 Raycasting 하지않습니다. EntityBase 의 AABB를 참조하여 캐스팅합니다.
+* Physic를 통해 Raycasting 하지않습니다. [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 의 AABB를 참조하여 캐스팅합니다.
 
 ## Remarks
 

@@ -3,11 +3,9 @@ _Namespace: Syadeu.Presentation_
 internal sealed class EntityBoundSystem : PresentationSystemEntity<EntityBoundSystem>
 ```
 
-간단한 설명
+TriggerBoundAttribute 를 가진 [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 끼리 AABB 충돌 연산하는 시스템입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) -> EntityBoundSystem
 
 ## Overview
 

@@ -4,11 +4,9 @@ _Namespace: Syadeu.Presentation_
 public sealed class EntityAcceptOnlyAttribute : Attribute
 ```
 
-EntityDataBase 가 상속받을 수 있는 AttributeBase 를 제한 할 수 있는 Attribute 입니다.
+[EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 가 상속받을 수 있는 Attribute 를 제한 할 수 있는 System.Attribute 입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: Attribute -> EntityAcceptOnlyAttribute
 
 ## Overview
 
