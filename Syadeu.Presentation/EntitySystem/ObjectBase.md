@@ -16,7 +16,13 @@ EntitySystem 의 모든 객체들이 참조하는 가장 기본 `abstract class`
 
 ## Remarks
 
+현재는 이 오브젝트를 통해 사용자가 확장 할 수는 있지만, 데이터 저장 및 로드에 대한 지원이 없습니다. 상위 객체를 상속받아 사용하세요.
+
 ## Description
+
+Entity 시스템의 핵심 중 하나는 json serializing 을 통해 UnityEngine 외부에서도 다양한 데이터를 수정 및 편집을 할 수 있는 것 입니다. ObjectBase 를 상속받음로서 각 Entity 오브젝트들의 고유 해시값을 가지도록 하며, EntitySystem 을 통해 인스턴스 객체를 생성할 때에도 인스턴스 해쉬값을 각각 가지도록 합니다.  
+
+ObjectBase는 이후 다양한 데이터로 확장 가능성을 넓히기 위해 json serialize, 인스턴스 객체를 생성하기 위한 정보로만 구성되었습니다. 추가적인 확장은 전부 상속을 통해 이루어집니다. EntityDataBase, AttributeBase, ActionBase 를 참조하세요. 
 
 ## Examples
 
