@@ -16,7 +16,7 @@ internal sealed class GameObjectProxySystem : PresentationSystemEntity<GameObjec
 
 UnityEngine.GameObject 는 상속받는 UnityEngine.Component 의 개수가 많아질 수록 성능이 비례하여 감소합니다. GameObjectProxySystem (이하 프록시 시스템) 은 이를 회피하고, 게임의 카메라에서 보여지는 객체들만 사용하도록 proxy pattern 으로 설계되었습니다.
 
-[EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 통해 GameObject (Entity\<T>) 를 매우 많이 생성하여도, 실제 화면에 비춰지는 객체의 개수만 생성하여 직전 프레임에 화면에 배치하고 노출시킵니다. 만약 50만개를 생성하였고, 화면에는 3천개의 객체만 보여진다면 3천개의 GameObject 만 생성하여 표시합니다. 더 이상 화면에 비춰지지 않거나 파괴된 GameObject 는 Pool 로 돌아가며, 이후 다른 Entity 의 프록시에 초기화 된 후 배치됩니다.
+[EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 통해 GameObject ([Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity)) 를 매우 많이 생성하여도, 실제 화면에 비춰지는 객체의 개수만 생성하여 직전 프레임에 화면에 배치하고 노출시킵니다. 만약 50만개를 생성하였고, 화면에는 3천개의 객체만 보여진다면 3천개의 GameObject 만 생성하여 표시합니다. 더 이상 화면에 비춰지지 않거나 파괴된 GameObject 는 Pool 로 돌아가며, 이후 다른 [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 의 프록시에 초기화 된 후 배치됩니다.
 
 ## Description
 
