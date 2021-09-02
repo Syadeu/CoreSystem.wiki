@@ -7,7 +7,7 @@ public sealed class TriggerBoundAttribute : AttributeBase
 
 간단한 설명
 
-**Inheritance**: AttributeBase -> TriggerBoundAttribute
+**Inheritance**: [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) -> TriggerBoundAttribute
 
 ## Overview
 

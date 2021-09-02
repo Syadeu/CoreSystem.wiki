@@ -7,7 +7,7 @@ public sealed class NavAgentAttribute : AttributeBase
 
 간단한 설명
 
-**Inheritance**: AttributeBase -> NavAgentAttribute
+**Inheritance**: [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) -> NavAgentAttribute
 
 ## Overview
 

@@ -8,7 +8,7 @@ public sealed class NavObstacleAttribute : AttributeBase
 
 간단한 설명
 
-**Inheritance**: AttributeBase -> NavObstacleAttribute
+**Inheritance**: [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) -> NavObstacleAttribute
 
 ## Overview
 
