@@ -24,7 +24,7 @@ C#에서는 클래스가 소멸해도 해당 인스턴스의 `static` 필드, `P
 
 아래는 시스템의 워크 플로우에 대해 다이어그램으로 설명합니다.
 
-[[/Syadeu.Presentation/resources/presentationsystementity-flow_1.png]]
+[[/Syadeu.Presentation/resources/presentationsystementity-flow_2.png]]
 
 ## Examples
 
