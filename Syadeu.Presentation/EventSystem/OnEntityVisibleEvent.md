@@ -1,13 +1,11 @@
 _Namespace: Syadeu.Presentation.Events_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public sealed class OnEntityVisibleEvent : SynchronizedEvent<OnEntityVisibleEvent>
 ```
 
-간단한 설명
+Entity\<T> 가 화면에서 비춰질 때 발생하는 이벤트입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: SynchronizedEvent\<TEvent> -> OnEntityVisibleEvent
 
 ## Overview
 

@@ -238,7 +238,7 @@
 
   - [EventSystem](https://github.com/Syadeu/CoreSystem/wiki/EventSystem)
   - [SynchronizedEventBase](https://github.com/Syadeu/CoreSystem/wiki/SynchronizedEventBase)
-  - SynchronizedEvent\<TEvent>
+  - [SynchronizedEvent\<TEvent>](https://github.com/Syadeu/CoreSystem/wiki/SynchronizedEvent%60TEvent)
   - [EntityTriggerBoundEvent](https://github.com/Syadeu/CoreSystem/wiki/EntityTriggerBoundEvent)
   - [OnEntityInvisibleEvent](https://github.com/Syadeu/CoreSystem/wiki/OnEntityInvisibleEvent)
   - [OnEntityVisibleEvent](https://github.com/Syadeu/CoreSystem/wiki/OnEntityVisibleEvent)

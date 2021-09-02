@@ -1,13 +1,11 @@
 _Namespace: Syadeu.Presentation.Events_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public sealed class OnTransformChangedEvent : SynchronizedEvent<OnTransformChangedEvent>
 ```
 
-간단한 설명
+Entity\<T> 의 ITransform 이 수정될 때 발생되는 이벤트입니다.
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: SynchronizedEvent\<TEvent> -> OnTransformChangedEvent  
 
 ## Overview
 
