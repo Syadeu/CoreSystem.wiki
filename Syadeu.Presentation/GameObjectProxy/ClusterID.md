@@ -4,14 +4,14 @@ _Namespace: Syadeu.Presentation.Proxy_
 public readonly struct ClusterID : IEquatable<ClusterID>
 ```
 
-간단한 설명
+[Cluster\<T>](https://github.com/Syadeu/CoreSystem/wiki/Cluster) 에 Translation 를 Key 값으로 등록한 Value의 클러스터내 주소를 가르키는 ID 입니다.
 
 **Inheritance**: System.Object -> ClusterID  
 **Implements**: IEquatable\<ClusterID>  
 
 ## Overview
 
-* 1
+* 이 구조체를 통해 등록한 [Cluster\<T>](https://github.com/Syadeu/CoreSystem/wiki/Cluster) 데이터를 업데이트하거나 제거할 수 있습니다.
 
 ## Remarks
 
