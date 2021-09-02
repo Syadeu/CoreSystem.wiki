@@ -21,6 +21,17 @@ public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransfo
 
 ## Examples
 
+```csharp
+public void TestMethod()
+{
+	ProxyTransform tr = /* Some data works.. */;
+    
+    // 만약 프록시 객체가 할당이 된 상태이면 프록시 오브젝트의 위치도 같이 업데이트합니다.
+    // 이때, OnTransformChangedEvent 도 같이 Post 됩니다.
+    tr.position = new float3(100, 0, 100);
+}
+```
+
 
 
 ------
