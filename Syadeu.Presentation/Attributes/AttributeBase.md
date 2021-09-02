@@ -5,9 +5,9 @@ public abstract class AttributeBase : ObjectBase, IAttribute
 
 간단한 설명
 
-**Inheritance**: ObjectBase -> AttributeBase  
+**Inheritance**: [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) -> AttributeBase  
 **Derived**: asdasd  
-**Implements**: IAttribute  
+**Implements**: [IAttribute](https://github.com/Syadeu/CoreSystem/wiki/IAttribute)  
 
 ## Overview
 
