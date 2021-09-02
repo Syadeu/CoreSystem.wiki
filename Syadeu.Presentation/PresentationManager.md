@@ -27,6 +27,10 @@ Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data
 
 프록시 시스템 내부에서는 RenderSystem 과 연결되어 화면상에 해당 [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 가 보여지고 있는지 여부를 체크하여 프록시가 필요한지 아닌지를 판단하고, 자동으로 해당 Entity 에 프록시를 할당합니다. 사용자가 프록시를 컨트롤할 수 있도록 일종의 ID 인 [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 을 반환합니다. 프록시 시스템은 매우 큰 데이터 chunk(50만+ 의 객체) 를 처리할 수 있도록 설계되었기에 각 프록시들을 Cluster analysis, 클러스터 분석 중 partitioning 을 사용한 [Cluster\<T>](https://github.com/Syadeu/CoreSystem/wiki/Cluster) 를 사용하여 정렬합니다.
 
+아래는 Presentation System 의 Flow 를 다이어그램으로 설명합니다.
+
+[[/Syadeu.Presentation/resources/presentationsystem-flow.png]]
+
 ## Examples
 
 
