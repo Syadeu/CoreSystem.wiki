@@ -20,6 +20,8 @@ EntitySystem 을 통해 GameObject 를 매우 많이 생성하여도, 실제 화
 
 ## Description
 
+프록시 시스템의 가장 꽃이라 부를 수 있는 것은 GameObject 의 무한한 재사용입니다. PrefabList 에서 등록되어 EntitySystem 을 통해 Factorying 된 객체들은 얼마든 다시 재초기화되어 프록시 시스템에서 사용가능하므로, 목표로 하는 Prefab 의 child tree 복잡도가 증가할 수록 기본 UnityEngine과의 성능 차이가 기하급수적으로 증가합니다. 
+
 ## Examples
 
 
