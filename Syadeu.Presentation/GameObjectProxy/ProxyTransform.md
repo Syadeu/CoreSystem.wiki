@@ -75,9 +75,9 @@ public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransfo
 | right              | 이 Transformation 의 오른쪽 방향 백터입니다.                 |
 | up                 | 이 Transformation 의 위쪽 방향 백터입니다.                   |
 | forward            | 이 Transformation 의 앞쪽 방향 백터입니다.                   |
-| center             | 이 Transformation 의 AABB center 값 입니다.                  |
-| size               | 이 Transformation 의 AABB size 값 입니다.                    |
-| aabb               |                                                              |
+| center             | 이 Transformation 의 [AABB](https://github.com/Syadeu/CoreSystem/wiki/AABB) center 값 입니다. |
+| size               | 이 Transformation 의 [AABB](https://github.com/Syadeu/CoreSystem/wiki/AABB) size 값 입니다. |
+| aabb               | 이 Transformation 의 [AABB](https://github.com/Syadeu/CoreSystem/wiki/AABB) 입니다. |
 | localToWorldMatrix |                                                              |
 | worldToLocalMatrix |                                                              |
 

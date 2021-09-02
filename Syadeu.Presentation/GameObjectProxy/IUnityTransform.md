@@ -11,7 +11,7 @@ UnityEngine.Transform 을 랩핑하는 구현부입니다.
 
 ## Overview
 
-* 이미 생성된 UnityEngine.GameObject 를 EntitySystem 으로 편입하기 위해 설계되었습니다.
+* 이미 생성된 UnityEngine.GameObject 를 [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 으로 편입하기 위해 설계되었습니다.
 
 ## Remarks
 

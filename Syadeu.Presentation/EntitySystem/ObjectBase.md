@@ -22,7 +22,7 @@ public abstract class ObjectBase : ICloneable, IDisposable
 
 ## Description
 
-[EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 의 핵심 중 하나는 json serializing 을 통해 UnityEngine 외부에서도 다양한 데이터를 수정 및 편집을 할 수 있는 것 입니다. [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 를 상속받음로서 각 Entity 객체들이 고유 해시값을 가지도록 하며, [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 통해 인스턴스 객체를 생성할 때에도 인스턴스 해쉬값을 각각 가지도록 합니다.  
+[EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 의 핵심 중 하나는 json serializing 을 통해 UnityEngine 외부에서도 다양한 데이터를 수정 및 편집을 할 수 있는 것 입니다. [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 를 상속받음로서 각 Entity 객체들이 고유 해시값 ([Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash)) 을 가지도록 하며, [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 통해 인스턴스 객체를 생성할 때에도 인스턴스 해쉬값을 각각 가지도록 합니다.  
 
 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 는 이후 다양한 데이터로 확장 가능성을 넓히기 위해 json serialize, 인스턴스 객체를 생성하기 위한 정보로만 구성되었습니다. 추가적인 확장은 전부 상속을 통해 이루어집니다. [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase), [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase), [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase), DataObjectBase, ActionBase 를 참조하세요. 
 

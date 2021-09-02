@@ -39,8 +39,8 @@ public interface IProxyTransform : ITransform
 | isDestroyed     | 이 데이터가 할당 해제되었는지 반환합니다.                    |
 | isDestroyQueued | 이 데이터가 할당 해제 요청되었는지 반환합니다.               |
 | prefab          | 이 데이터의 Prefab (PrefabReference) 를 반환합니다.          |
-| center          | 이 Transformation 의 AABB center 값 입니다.                  |
-| size            | 이 Transformation 의 AABB size 값 입니다.                    |
+| center          | 이 Transformation 의 [AABB](https://github.com/Syadeu/CoreSystem/wiki/AABB) center 값 입니다. |
+| size            | 이 Transformation 의 [AABB](https://github.com/Syadeu/CoreSystem/wiki/AABB) size 값 입니다. |
 
 
 
