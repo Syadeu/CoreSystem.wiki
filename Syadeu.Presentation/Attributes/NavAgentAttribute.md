@@ -1,13 +1,13 @@
 _Namespace: Syadeu.Presentation.Attributes_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[DisplayName("Attribute: NavAgent")]
+[AttributeAcceptOnly(typeof(EntityBase))]
+public sealed class NavAgentAttribute : AttributeBase
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: AttributeBase -> NavAgentAttribute
 
 ## Overview
 

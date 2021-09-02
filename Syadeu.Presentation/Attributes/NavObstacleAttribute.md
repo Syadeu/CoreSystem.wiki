@@ -1,13 +1,14 @@
 _Namespace: Syadeu.Presentation.Attributes_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[DisplayName("Attribute: NavObstacle")]
+[AttributeAcceptOnly(typeof(EntityBase))]
+[ReflectionDescription("실시간 NavMesh 베이킹을 위해 고안된 어트리뷰트입니다.")]
+public sealed class NavObstacleAttribute : AttributeBase
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: AttributeBase -> NavObstacleAttribute
 
 ## Overview
 

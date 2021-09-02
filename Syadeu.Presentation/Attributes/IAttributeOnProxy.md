@@ -1,13 +1,13 @@
 _Namespace: Syadeu.Presentation.Attributes_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+public interface IAttributeOnProxy : IAttributeOnProxyCreated, IAttributeOnProxyRemoved
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
+**Inheritance**: System.Object -> IAttributeOnProxy  
 **Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Implements**: IAttributeOnProxyCreated, IAttributeOnProxyRemoved  
 
 ## Overview
 

@@ -1,13 +1,13 @@
 _Namespace: Syadeu.Presentation.Attributes_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[DisplayName("Attribute: Trigger Bound")]
+[AttributeAcceptOnly(typeof(EntityBase))]
+public sealed class TriggerBoundAttribute : AttributeBase
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: AttributeBase -> TriggerBoundAttribute
 
 ## Overview
 

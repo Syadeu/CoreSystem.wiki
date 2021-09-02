@@ -1,13 +1,14 @@
 _Namespace: Syadeu.Presentation.Attributes_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[Preserve]
+public abstract class AttributeProcessor : ProcessorBase, IAttributeProcessor
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
+**Inheritance**: ProcessorBase -> AttributeProcessor  
 **Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Implements**: IAttributeProcessor  
 
 ## Overview
 
