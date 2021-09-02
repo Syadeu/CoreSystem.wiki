@@ -39,3 +39,13 @@ public sealed class ManagedRecycleObject : RecycleableMonobehaviour
 | onInitialization |             |
 | onTermination    |             |
 
+
+
+## Protected Methods
+
+| Name           | Description |
+| -------------- | ----------- |
+| OnCreate()     |             |
+| OnInitialize() |             |
+| OnTerminate()  |             |
+

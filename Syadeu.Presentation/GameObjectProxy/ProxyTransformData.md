@@ -22,3 +22,43 @@ internal struct ProxyTransformData : IEquatable<ProxyTransformData>
 
 ------
 
+## Fields
+
+| Name            | Description |
+| --------------- | ----------- |
+| m_IsOccupied    |             |
+| m_EnableCull    |             |
+| m_IsVisible     |             |
+| m_DestroyQueued |             |
+| m_ClusterID     |             |
+| m_Index         |             |
+| m_ProxyIndex    |             |
+| m_Hash          |             |
+| m_Generation    |             |
+| m_Prefab        |             |
+| m_Translation   |             |
+| m_Rotation      |             |
+| m_Scale         |             |
+| m_Center        |             |
+| m_Size          |             |
+
+
+
+## Properties
+
+| Name        | Description |
+| ----------- | ----------- |
+| destroyed   |             |
+| translation |             |
+| rotation    |             |
+| scale       |             |
+
+
+
+## Methods
+
+| Name                       | Description |
+| -------------------------- | ----------- |
+| GetAABB()                  |             |
+| Equals(ProxyTransformData) |             |
+
