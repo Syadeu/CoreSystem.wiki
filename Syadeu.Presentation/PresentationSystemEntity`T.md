@@ -24,6 +24,61 @@ C#에서는 클래스가 소멸해도 해당 인스턴스의 `static` 필드, `P
 
 ## Examples
 
+```csharp
+public sealed class TestSystem : PresentationSystemEntity<TestSystem>
+{
+    // PresentationSystem 은 그룹 내 각각의 위치에서 실행될 메소드를
+    // 정확하게 정의할 수 있도록 설계되었습니다.
+    // 또한, 불필요한 메소드 호출을 피하기위해 그룹내 해당 위치에
+    // 매 프레임마다 호출할 여부를 결정하여야 합니다.
+    public override bool EnableBeforePresentation => true;
+    public override bool EnableOnPresentation => true;
+    public override bool EnableAfterPresentation => true;
+    
+    // OnInitialize 메소드는 이 시스템이 속한 그룹에서
+    // 시작 명령이 내려졌을때 가장 먼저 호출되는 초기화 메소드입니다.
+    // 여기서 초기화에 필요한 모든 메소드들을 실행할 수 있으며, 비용별로 분산하여
+    // 비용이 큰 메소드는 OnInitializeAsync() 에 할당할 수 있습니다.
+    public override PresentationResult OnInitialize()
+    {
+        // 이 시스템이 필요한 다른 시스템을 등록합니다.
+        // 요청한 시스템은 OnStartPresentation() 메소드부터 반환되어
+        // 사용될 수 있습니다.
+        RequestSystem<EntitySystem>(Bind);
+        
+        // 여기서 아래 메소드는 NullReferenceException 을 throw 합니다.
+        // m_EntitySystem.CreateEntity(~~)
+        
+        return base.OnInitialize();
+    }
+    public override PresentationResult OnInitializeAsync()
+    {
+        RequestSystem<RenderSystem>(Bind);
+        
+        return base.OnInitializeAsync();
+    }
+    
+    public override PresentationResult OnStartPresentation()
+    {
+        // 이 메소드 부터 요청한 시스템을 사용할 수 있습니다.
+        m_EntitySystem.CreateEntity(~);
+        m_RenderSystem.Frustrum;
+    }
+    
+    private EntitySystem m_EntitySystem;
+    private void Bind(EntitySystem other)
+    {
+        m_EntitySystem = other;
+    }
+    
+    private RenderSystem m_RenderSystem;
+    private void Bind(RenderSystem other)
+    {
+        m_RenderSystem = other;
+    }
+}
+```
+
 
 
 ------

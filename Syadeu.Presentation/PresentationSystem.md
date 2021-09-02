@@ -18,6 +18,23 @@ public struct PresentationSystem<T> : IValidation, IDisposable, IEquatable<Prese
 
 ## Examples
 
+아래는 Presentation 시스템 외부에서 EntitySystem 을 참조하는 방법에 대해 설명합니다.
+
+```csharp
+public void TestMethod()
+{
+    // 기본 시스템 그룹에 속한 EntitySystem 은 게임이 시작하는 동시에 초기화됩니다.
+    // 하지만 확실하게 인스턴스가 생성되었는지 확인이 어려운
+    // UnityEngine.Monobehaviour.Awake() 메소드 등에서
+    // 호출이 이루어질때에는 목표 시스템의 인스턴스가 생성되어
+    // 정상적으로 작동 중인지를 체크해야됩니다.
+    if (!PresentationSystem<EntitySystem>.IsValid()) return;
+    
+    // 목표 시스템의 인스턴스를 가져옵니다.
+    EntitySystem entitySystem = PresentationSystem<EntitySystem>.System;
+}
+```
+
 
 
 ------
