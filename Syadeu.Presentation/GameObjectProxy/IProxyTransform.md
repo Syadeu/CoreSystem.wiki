@@ -3,7 +3,7 @@ _Namespace: Syadeu.Presentation.Proxy_
 public interface IProxyTransform : ITransform
 ```
 
-프록시 Transformation 의 인터페이스입니다.
+프록시 Transformation 의 구현부입니다.
 
 **Inheritance**: System.Object -> IProxyTransform  
 **Derived**: [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform)  
@@ -14,6 +14,8 @@ public interface IProxyTransform : ITransform
 * 1
 
 ## Remarks
+
+이 구현부의 직접 상속은 허용하지 않습니다. [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 를 참조하세요.
 
 ## Description
 

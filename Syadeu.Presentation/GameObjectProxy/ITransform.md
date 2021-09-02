@@ -3,7 +3,7 @@ _Namespace: Syadeu.Presentation.Proxy_
 public interface ITransform : IEquatable<ITransform>
 ```
 
-[Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 의 트랜스폼입니다.
+[Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 의 Transformation 입니다.
 
 직접 상속은 허용하지 않습니다.
 

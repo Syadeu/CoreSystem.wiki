@@ -18,7 +18,7 @@ public interface IEntityData : IValidation
 `class` 맴버, ReferenceType 선언을 그리 추천하고 싶지 않지만, 필요에 의해 선언이 내부에 되었다면, 해당 값을 복사하여 인스턴스를 만들기 위해 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase).Copy() 메소드를 `override` 하여 해당 값을 복사하여야합니다.  
 
 이 구현부의 직접 상속은 허용하지않습니다.  
-오브젝트를 선언하고싶다면 선언할 목적에 맞게 [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase), [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase), AttributeBase, DataObjectBase, ActionBase 를 상속하세요.
+오브젝트를 선언하고싶다면 선언할 목적에 맞게 [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase), [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase), [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase), DataObjectBase, ActionBase 를 상속하세요.
 
 ## Description
 

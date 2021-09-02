@@ -4,15 +4,17 @@ _Namespace: Syadeu.Presentation_
 public sealed class AttributeAcceptOnlyAttribute : Attribute
 ```
 
-AttributeBase 가 부모로 삼을 [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 를 제한 할 수 있는 Attribute 입니다.
+[AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 가 부모로 삼을 [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 를 제한 할 수 있는 Attribute 입니다.
 
 **Inheritance**: Attribute -> AttributeAcceptOnlyAttribute
 
 ## Overview
 
-* AttributeBase 가 부모를 제한할 수 있습니다.
+* [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 가 부모를 제한할 수 있습니다.
 
 ## Remarks
+
+이 System.Attribute 는 [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 를 상속받는 `class` 에게만 선언되어야 합니다. 다른 타입에 선언되어도 아무런 기능을 하지않습니다.
 
 ## Description
 

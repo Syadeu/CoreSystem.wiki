@@ -6,7 +6,7 @@ public readonly struct ComponentID : IComponentID
 
 
 **Inheritance**: System.Object -> ComponentID  
-**Implements**: IComponentID  
+**Implements**: [IComponentID](https://github.com/Syadeu/CoreSystem/wiki/IComponentID)  
 
 ## Overview
 
