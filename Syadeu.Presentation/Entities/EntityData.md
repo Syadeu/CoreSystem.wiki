@@ -9,11 +9,11 @@ public readonly struct EntityData<T> : IValidation, IEquatable<EntityData<T>>, I
 이 `struct` 는 이미 생성된 엔티티만 담습니다. Raw 데이터 접근은 허용하지 않습니다.
 
 **Inheritance**: System.Object -> EntityData\<T>  
-**Implements**: IValidation, IEquatable\<EntityData\<T>>, IEquatable\<Hash>  
+**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation), IEquatable\<EntityData\<T>>, IEquatable\<Hash>  
 
 ## Overview
 
-* 1
+* 모든 Entity 들을 wrapping 할 수 있는 구조체입니다.
 
 ## Remarks
 

@@ -1,9 +1,7 @@
 _Namespace: Syadeu.Presentation.Internal_
 
 ```csharp
-public abstract partial class PresentationSystemEntity : IInitPresentation, 
-        IBeforePresentation, IOnPresentation, IAfterPresentation, 
-        IDisposable
+public abstract partial class PresentationSystemEntity : IInitPresentation, IBeforePresentation, IOnPresentation, IAfterPresentation, IDisposable
 ```
 
 Presentation 시스템 구현부입니다.

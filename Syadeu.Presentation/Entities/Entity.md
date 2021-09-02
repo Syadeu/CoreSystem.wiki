@@ -9,11 +9,11 @@ public readonly struct Entity<T> : IValidation, IEquatable<Entity<T>>, IEquatabl
 이 `struct` 는 이미 생성된 엔티티만 담습니다. Raw 데이터 접근은 허용하지 않습니다.
 
 **Inheritance**: System.Object -> Entity\<T>  
-**Implements**: IValidation, IEquatable\<Entity\<T>>, IEquatable\<Hash>  
+**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation), IEquatable\<Entity\<T>>, IEquatable\<Hash>  
 
 ## Overview
 
-* 1
+* [ITransform](https://github.com/Syadeu/CoreSystem/wiki/ITransform) 이 있는 [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 를 wrapping 할 수 있는 구조체입니다.
 
 ## Remarks
 

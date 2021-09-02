@@ -3,15 +3,15 @@ _Namespace: Syadeu.Presentation.Entities_
 public abstract class EntityBase : EntityDataBase, IEntity
 ```
 
-EntitySystem 을 통해 생성하는(혹은 생성된) ProxyTransform 이 있는 엔티티입니다.
+[EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 통해 생성하는(혹은 생성된) [ITransform](https://github.com/Syadeu/CoreSystem/wiki/ITransform) 이 있는 Entity 입니다.
 
 **Inheritance**: [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) -> EntityBase  
-**Derived**: ObjectEntity, UIObjectEntity, ActorEntity  
+**Derived**: [ObjectEntity](https://github.com/Syadeu/CoreSystem/wiki/ObjectEntity), [UIObjectEntity](https://github.com/Syadeu/CoreSystem/wiki/UIObjectEntity), ActorEntity  
 **Implements**: [IEntity](https://github.com/Syadeu/CoreSystem/wiki/IEntity)  
 
 ## Overview
 
-* 1
+* 프록시 객체가 필요한 모든 Entity 의 기본 `abstract` 입니다.
 
 ## Remarks
 
