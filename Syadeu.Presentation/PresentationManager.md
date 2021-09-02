@@ -31,6 +31,8 @@ Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data
 
 [[/Syadeu.Presentation/resources/presentationsystem-flow.png]]
 
+PresentationManager 는 각 [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 에 대해 [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 의 Background 스레드로 연속적인 동기 작업을 수행합니다. 각 스레드의 현재 단계에 맞춰서 가장 느리게 완료되는 스레드에 맞춰 기다렸다가 다음 단계를 실행합니다. 예를 들어, OnPresentation() 과 OnPresentationAsync() 작업은 동시에 시작하고, 두 작업이 모두 끝날때까지 기다린 후 다음 단계인 AfterPresentation(), AfterPresentationAsync() 을 동시에 시작합니다.
+
 ## Examples
 
 사용자가 PresentationManager 로 직접 시스템에 간섭하는 방법은 없습니다. [PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem), [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 을 참조하세요.
