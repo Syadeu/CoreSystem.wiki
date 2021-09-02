@@ -64,7 +64,7 @@ public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransfo
 | isVisible          | 현재 화면에서 보여지고 있는지 반환합니다.                    |
 | hasProxy           | 현재 이 데이터가 프록시를 보유하고 있거나 요청한 상태인지 반환합니다. |
 | hasProxyQueued     | 현재 이 데이터가 프록시 데이터를 요청한 상태인지 반환합니다. |
-| proxy              | 이 데이터의 프록시([RecycleableMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour))를 반환합니다 |
+| proxy              | 이 데이터의 프록시([RecycleableMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour))를 반환합니다. |
 | isDestroyed        | 이 데이터가 할당 해제되었는지 반환합니다.                    |
 | isDestroyQueued    | 이 데이터가 할당 해제 요청되었는지 반환합니다.               |
 | prefab             | 이 데이터의 Prefab (PrefabReference) 를 반환합니다.          |
@@ -72,11 +72,11 @@ public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransfo
 | rotation           | 이 데이터의 회전값입니다. 데이터를 설정할 경우 OnTransformChangedEvent 를 호출합니다. |
 | eulerAngles        | 이 데이터의 회전 값을 Degree 로 연산한 값입니다. 데이터를 설정할 경우 OnTransformChangedEvent 를 호출합니다. |
 | scale              | 이 데이터의 크기값입니다. 데이터를 설정할 경우 OnTransformChangedEvent 를 호출합니다. |
-| right              |                                                              |
-| up                 |                                                              |
-| forward            |                                                              |
-| center             |                                                              |
-| size               |                                                              |
+| right              | 이 Transformation 의 오른쪽 방향 백터입니다.                 |
+| up                 | 이 Transformation 의 위쪽 방향 백터입니다.                   |
+| forward            | 이 Transformation 의 앞쪽 방향 백터입니다.                   |
+| center             | 이 Transformation 의 AABB center 값 입니다.                  |
+| size               | 이 Transformation 의 AABB size 값 입니다.                    |
 | aabb               |                                                              |
 | localToWorldMatrix |                                                              |
 | worldToLocalMatrix |                                                              |
@@ -85,10 +85,10 @@ public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransfo
 
 ## Methods
 
-| Name                           | Description                                                  |
-| ------------------------------ | ------------------------------------------------------------ |
-| Synchronize(SynchronizeOption) | 현재 데이터를 할당받은 프록시 데이터의 Translation 값과 일치시킵니다. 이 메소드는 Unity 스레드에서만 실행되야되며, 프록시가 없는 경우 NullReferenceException 을 `throw` 합니다 |
-| Destroy()                      | 이 데이터를 파괴 요청합니다.                                 |
-| Equals(ProxyTransform)         |                                                              |
-| Equals(ITransform)             |                                                              |
+| Name                                          | Description                                                  |
+| --------------------------------------------- | ------------------------------------------------------------ |
+| Synchronize(ProxyTransform.SynchronizeOption) | 현재 데이터를 할당받은 프록시 데이터의 Translation 값과 일치시킵니다. 이 메소드는 Unity 스레드에서만 실행되야되며, 프록시가 없는 경우 NullReferenceException 을 `throw` 합니다 |
+| Destroy()                                     | 이 데이터를 파괴 요청합니다.                                 |
+| Equals(ProxyTransform)                        |                                                              |
+| Equals(ITransform)                            |                                                              |
 
