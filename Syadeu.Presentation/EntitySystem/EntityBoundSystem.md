@@ -9,7 +9,7 @@ TriggerBoundAttribute 를 가진 [Entity\<T>](https://github.com/Syadeu/CoreSyst
 
 ## Overview
 
-* Entity\<T> 들이 충돌, 혹은 트리거로 상황에 어떻게 반응할지 연산할 수 있도록 합니다.
+* [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 들이 충돌, 혹은 트리거로 상황에 어떻게 반응할지 연산할 수 있도록 합니다.
 
 ## Remarks
 

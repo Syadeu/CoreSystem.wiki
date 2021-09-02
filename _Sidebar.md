@@ -190,16 +190,16 @@
 <details>
   <summary>- Syadeu.Presentation.Attributes</summary>
 
-  - IAttribute
-  - IAttributeOnProxy
-  - IAttributeOnProxyCreated
-  - IAttributeOnProxyRemoved
-  - AttributeBase
-  - AttributeProcessor
-  - CreateEntityAttribute
-  - TriggerBoundAttribute
-  - NavAgentAttribute
-  - NavObstacleAttribute
+  - [IAttribute](https://github.com/Syadeu/CoreSystem/wiki/IAttribute)
+  - [IAttributeOnProxy](https://github.com/Syadeu/CoreSystem/wiki/IAttributeOnProxy)
+  - [IAttributeOnProxyCreated](https://github.com/Syadeu/CoreSystem/wiki/IAttributeOnProxyCreated)
+  - [IAttributeOnProxyRemoved](https://github.com/Syadeu/CoreSystem/wiki/IAttributeOnProxyRemoved)
+  - [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase)
+  - [AttributeProcessor](https://github.com/Syadeu/CoreSystem/wiki/AttributeProcessor)
+  - [CreateEntityAttribute](https://github.com/Syadeu/CoreSystem/wiki/CreateEntityAttribute)
+  - [TriggerBoundAttribute](https://github.com/Syadeu/CoreSystem/wiki/TriggerBoundAttribute)
+  - [NavAgentAttribute](https://github.com/Syadeu/CoreSystem/wiki/NavAgentAttribute)
+  - [NavObstacleAttribute](https://github.com/Syadeu/CoreSystem/wiki/NavObstacleAttribute)
   - AnimatorAttribute
   - AnimatorComponent
 </details>
