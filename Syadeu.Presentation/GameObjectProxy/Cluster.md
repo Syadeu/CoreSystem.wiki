@@ -13,7 +13,7 @@ Translation 값을 기준으로 그룹을 정의하는 새로운 방법의 Clust
 ## Overview
 
 * 키 값으로 Translation 를 사용하여 데이터 분산 정렬을 합니다.  
-* float3(25, 25, 25) 단위로 데이터를 그룹으로 묶어 검색시 더 빠르게 검색하도록 개발되었습니다.  
+* float3(25, 25, 25) 단위로 데이터를 그룹으로 묶어 (Partitioning) 검색시 더 빠르게 검색하도록 개발되었습니다. 
 
 ## Remarks
 
@@ -29,7 +29,7 @@ Translation 값을 추가하면, 클러스터는 [ClusterID](https://github.com/
 
 [[/Syadeu.Presentation/GameObjectProxy/resources/cluster_structure.png]]
 
-클러스터는 Cluster analysis 중, Partitioning 으로 데이터 배열을 정렬합니다. 그룹의 해시 값이 충돌할 경우, Linear-hashing (선형 해싱) 알고리듬을 사용합니다.
+클러스터는 Cluster analysis 중, Partitioning 으로 데이터 배열을 정렬합니다. 해당 값과 가장  그룹의 해시 값이 충돌할 경우, Linear-hashing (선형 해싱) 알고리듬을 사용합니다.
 
 ## Examples
 

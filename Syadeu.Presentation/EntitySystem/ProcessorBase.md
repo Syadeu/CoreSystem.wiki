@@ -11,7 +11,7 @@ public abstract class ProcessorBase
 
 ## Overview
 
-* 1
+* 모든 프로세서들의 기본 `abstract` 입니다.
 
 ## Remarks
 
