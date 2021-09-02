@@ -3,7 +3,7 @@ _Namespace: Syadeu.Presentation.Proxy_
 public readonly struct ComponentID : IComponentID
 ```
 
-간단한 설명
+
 
 **Inheritance**: System.Object -> ComponentID  
 **Implements**: IComponentID  
@@ -28,7 +28,7 @@ _Namespace: Syadeu.Presentation.Proxy_
 public readonly struct ComponentID<T> where T : Component
 ```
 
-간단한 설명
+
 
 **Inheritance**: System.Object -> ComponentID\<T>  
 

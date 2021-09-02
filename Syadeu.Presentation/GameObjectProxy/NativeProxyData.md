@@ -4,7 +4,7 @@ _Namespace: Syadeu.Presentation.Proxy_
 unsafe internal struct NativeProxyData : IDisposable
 ```
 
-간단한 설명
+프록시 데이터들 보다 효과적으로 관리하기 위해 설계된 구조체입니다.
 
 **Inheritance**: System.Object -> NativeProxyData  
 **Implements**: IDisposable  
