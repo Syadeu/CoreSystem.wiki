@@ -5,7 +5,7 @@ public sealed class ConvertedEntity : EntityBase
 
 간단한 설명
 
-**Inheritance**: EntityBase -> ConvertedEntity  
+**Inheritance**: [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) -> ConvertedEntity  
 
 ## Overview
 

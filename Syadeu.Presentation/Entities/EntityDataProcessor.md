@@ -1,13 +1,14 @@
 _Namespace: Syadeu.Presentation.Entities_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[Preserve]
+public abstract class EntityDataProcessor : ProcessorBase, IEntityDataProcessor
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
+**Inheritance**: [ProcessorBase](https://github.com/Syadeu/CoreSystem/wiki/ProcessorBase) -> EntityDataProcessor  
 **Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Implements**: [IEntityDataProcessor](https://github.com/Syadeu/CoreSystem/wiki/IEntityDataProcessor)  
 
 ## Overview
 

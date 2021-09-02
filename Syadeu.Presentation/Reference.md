@@ -30,8 +30,7 @@ _Namespace: Syadeu.Presentation_
 public struct Reference<T> : IReference<T>, IEquatable<Reference<T>> where T : ObjectBase
 ```
 
-
-**Implements**: IReference\<T>, IEquatable\<Reference\<T>>
+**Implements**: [IReference\<T>](https://github.com/Syadeu/CoreSystem/wiki/IReference), IEquatable\<Reference\<T>>
 
 ## Overview
 

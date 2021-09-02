@@ -1,13 +1,13 @@
 _Namespace: Syadeu.Presentation.Entities_
 ```csharp
-public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
+[Serializable, StructLayout(LayoutKind.Sequential)]
+public readonly struct EntityData<T> : IValidation, IEquatable<EntityData<T>>, IEquatable<Hash> where T : class, IEntityData
 ```
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> EntityData\<T>  
+**Implements**: IValidation, IEquatable\<EntityData\<T>>, IEquatable\<Hash>  
 
 ## Overview
 

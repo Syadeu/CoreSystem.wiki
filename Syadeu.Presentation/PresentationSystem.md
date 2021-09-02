@@ -18,7 +18,7 @@ public struct PresentationSystem<T> : IValidation, IDisposable, IEquatable<Prese
 
 ## Examples
 
-아래는 Presentation 시스템 외부에서 EntitySystem 을 참조하는 방법에 대해 설명합니다.
+아래는 Presentation 시스템 외부에서 [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 을 참조하는 방법에 대해 설명합니다.
 
 ```csharp
 public void TestMethod()
