@@ -27,7 +27,7 @@ Translation 값을 추가하면, 클러스터는 [ClusterID](https://github.com/
 
 아래는 클러스터의 구조에 대해 다이어그램으로 설명합니다.
 
-[[/Syadeu.Presentation/GameObjectProxy/resources/cluster_structure.PNG]]
+[[/Syadeu.Presentation/GameObjectProxy/resources/cluster_structure.png]]
 
 ## Examples
 
