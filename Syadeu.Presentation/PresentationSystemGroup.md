@@ -25,3 +25,27 @@ public struct PresentationSystemGroup<T> : IPresentationSystemGroup where T : Pr
 
 ------
 
+## Static Fields
+
+| Name | Description |
+| ---- | ----------- |
+| Null |             |
+
+
+
+## Static Properties
+
+| Name    | Description |
+| ------- | ----------- |
+| Systems |             |
+
+
+
+## Static Methods
+
+| Name      | Description |
+| --------- | ----------- |
+| IsValid() |             |
+| Start()   |             |
+| Stop()    |             |
+
