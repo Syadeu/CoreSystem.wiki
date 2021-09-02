@@ -26,6 +26,31 @@ PresentationGroupEntity 를 상속받은 Presentation 시스템 그룹은 별다
 
 ## Examples
 
+```csharp
+// 그룹에 등록할 시스템을 먼저 선언합니다.
+public sealed class TestSystem : PresentationSystemEntity<TestSystem>
+{
+    /*
+    	Some data works..
+    */
+}
+
+// 그룹을 선언합니다.
+// 선언된 그룹은 자동으로 PresenationManager 에 의해 타입이 등록되므로,
+// 사용자가 추가적인 작업을 할 필요가 없습니다.
+// 이후 이 그룹에 대한 작업을 하려면 PresentationSystemGroup<TestSystemGroup> 으로 참조할 수 있습니다.
+public sealed class TestSystemGroup : PresentationGroupEntity
+{
+    public override void Register()
+    {
+        // typeof() 는 매 호출시마다 해당 타입의 정보를
+        // 다시 읽어오므로, TypeHelper 를 통해 미리 메모리에 저장된
+        // 목표 타입의 정보를 읽어옵니다.
+        RegisterSystem(TypeHelper.TypeOf<TestSystem>.Type);
+    }
+}
+```
+
 
 
 ------

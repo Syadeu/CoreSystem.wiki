@@ -33,7 +33,7 @@ Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data
 
 ## Examples
 
-
+사용자가 PresentationManager 로 직접 시스템에 간섭하는 방법은 없습니다. [PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem), [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 을 참조하세요.
 
 ------
 
