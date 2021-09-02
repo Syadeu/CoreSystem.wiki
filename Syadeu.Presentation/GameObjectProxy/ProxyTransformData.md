@@ -3,14 +3,14 @@ _Namespace: Syadeu.Presentation.Proxy_
 internal struct ProxyTransformData : IEquatable<ProxyTransformData>
 ```
 
-NativeProxyData 내부 배열의 데이터입니다.
+[NativeProxyData](https://github.com/Syadeu/CoreSystem/wiki/NativeProxyData) 내부 배열의 데이터입니다.
 
 **Inheritance**: System.Object -> ProxyTransformData  
 **Implements**: IEquatable\<ProxyTransformData>  
 
 ## Overview
 
-* 1
+* [ProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/ProxyTransform) 의 실제 데이터를 담습니다.
 
 ## Remarks
 
