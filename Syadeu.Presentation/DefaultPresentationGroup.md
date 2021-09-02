@@ -1,4 +1,4 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 
 ```csharp
 internal sealed class DefaultPresentationGroup : PresentationGroupEntity

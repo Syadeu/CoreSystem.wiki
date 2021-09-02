@@ -1,4 +1,4 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Presentation_
 
 ```csharp
 [PreferBinarySerialization] [CustomStaticSetting("Syadeu")]
@@ -7,7 +7,7 @@ public sealed class EntityDataList : StaticSettingEntity<EntityDataList>
 
 Runtime, 혹은 EntityWindow 에서 데이터를 불러오기 위한 ScriptableObject 입니다.
 
-**Inheritance**: StaticSettingEntity\<EntityDataList> -> EntityDataList  
+**Inheritance**: [StaticSettingEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/StaticSettingEntity) -> EntityDataList  
 
 ## Overview
 

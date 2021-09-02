@@ -4,7 +4,7 @@ _Namespace: Syadeu.Presentation_
 public abstract class PresentationGroupEntity : IPresentationRegister
 ```
 
-[PresentationManager](https://github.com/Syadeu/CoreSystem/wiki/PresentationManager) 에게 시스템을 등록하기 위한 Register class입니다. 이 abstract 를 참조한 class 는 그룹 ([PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup)) 이 됩니다.
+[PresentationManager](https://github.com/Syadeu/CoreSystem/wiki/PresentationManager) 에게 시스템을 등록하기 위한 Register class입니다. 이 `abstract` 를 참조한 `class` 는 그룹 ([PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup)) 이 됩니다.
 
 **Inheritance**: System.Object -> PresentationGroupEntity  
 **Derived**: [DefaultPresentationGroup](https://github.com/Syadeu/CoreSystem/wiki/DefaultPresentationGroup)  
