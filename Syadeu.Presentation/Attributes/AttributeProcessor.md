@@ -6,9 +6,9 @@ public abstract class AttributeProcessor : ProcessorBase, IAttributeProcessor
 
 간단한 설명
 
-**Inheritance**: ProcessorBase -> AttributeProcessor  
+**Inheritance**: [ProcessorBase](https://github.com/Syadeu/CoreSystem/wiki/ProcessorBase) -> AttributeProcessor  
 **Derived**: asdasd  
-**Implements**: IAttributeProcessor  
+**Implements**: [IAttributeProcessor](https://github.com/Syadeu/CoreSystem/wiki/IAttributeProcessor)  
 
 ## Overview
 
