@@ -3,7 +3,7 @@ _Namespace: Syadeu.Presentation.Entities_
 public interface IEntity : IEntityData
 ```
 
-간단한 설명
+EntitySystem 을 통해 생성하는(혹은 생성된) [ITransform](https://github.com/Syadeu/CoreSystem/wiki/ITransform) 이 있는 엔티티입니다.
 
 **Inheritance**: System.Object -> IEntity  
 **Derived**: [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase)  
@@ -11,7 +11,7 @@ public interface IEntity : IEntityData
 
 ## Overview
 
-* 1
+* 사용자가 [ITransform](https://github.com/Syadeu/CoreSystem/wiki/ITransform) 를 가진 가장 하위 구조를 참조할 수 있도록 합니다.
 
 ## Remarks
 

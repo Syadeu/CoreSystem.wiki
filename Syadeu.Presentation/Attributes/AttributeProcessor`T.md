@@ -12,7 +12,8 @@ public abstract class AttributeProcessor<T> : ProcessorBase, IAttributeProcessor
 
 ## Overview
 
-* 1
+* [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 의 각 행동별 동작에 대해 구현할 수 있습니다.
+* 동작이 없는 [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 의 메소드 호출을 피하기 위해 구현과 동작이 분리되었습니다. C++ header 와 cpp 와 유사한 구조를 가집니다.
 
 ## Remarks
 
