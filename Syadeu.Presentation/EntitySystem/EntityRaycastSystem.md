@@ -9,7 +9,7 @@ Raycast를 통해 [TriggerBoundAttribute](https://github.com/Syadeu/CoreSystem/w
 
 ## Overview
 
-* UnityEngine.Physics 를 통해 Raycasting 하지않습니다. [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 의 AABB를 참조하여 캐스팅합니다.
+* UnityEngine.Physics 를 통해 Raycasting 하지않습니다. [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 의 [AABB](https://github.com/Syadeu/CoreSystem/wiki/AABB) 를 참조하여 캐스팅합니다.
 
 ## Remarks
 

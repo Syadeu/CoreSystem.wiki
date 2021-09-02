@@ -3,7 +3,7 @@ _Namespace: Syadeu_
 public readonly struct RaycastInfo
 ```
 
-EntityRaycastSystem 에서 Raycast, RaycastAll 메소드를 통해 반환받는 데이터입니다.
+[EntityRaycastSystem](https://github.com/Syadeu/CoreSystem/wiki/EntityRaycastSystem) 에서 Raycast, RaycastAll 메소드를 통해 반환받는 데이터입니다.
 
 **Inheritance**: System.Object -> RaycastInfo  
 
