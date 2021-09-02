@@ -17,7 +17,7 @@ public readonly struct Entity<T> : IValidation, IEquatable<Entity<T>>, IEquatabl
 
 ## Remarks
 
-[IEntity](https://github.com/Syadeu/CoreSystem/wiki/IEntity), [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 를 상속받는 타입이라면 얼마든지 해당 타입으로 형변환이 가능합니다. [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 는 [EntityData\<T>](https://github.com/Syadeu/CoreSystem/wiki/EntityData) 를 참조하세요.
+[IEntity](https://github.com/Syadeu/CoreSystem/wiki/IEntity), [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 를 상속받는 타입이라면 얼마든지 해당 타입으로 형변환이 가능합니다. [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 는 [EntityData\<T>](https://github.com/Syadeu/CoreSystem/wiki/EntityData) 를 참조하세요. 형변환은 [EntityExtensionMethods](https://github.com/Syadeu/CoreSystem/wiki/EntityExtensionMethods) 를 참조하세요.
 
 ## Description
 
