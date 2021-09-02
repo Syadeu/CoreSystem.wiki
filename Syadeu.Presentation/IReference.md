@@ -12,8 +12,7 @@ Inspector, 혹은 스크립트 상에서 인스턴스 객체를 참조하지 않
 
 ## Overview
 
-* Entity Window의 Inspector view에서 타겟 ObjectBase 를 할당 할 수 있습니다.
-* 참조된 ObjectBase 는 Json serialize 될때에는 Hash 값으로 저장됩니다.
+* 참조된 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 는 Json serialize 될때에는 [Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash) 값으로 저장됩니다.
 
 ## Remarks
 
@@ -40,8 +39,7 @@ Inspector, 혹은 스크립트 상에서 인스턴스 객체를 참조하지 않
 
 ## Overview
 
-* Entity Window의 Inspector view에서 타겟 ObjectBase 를 할당 할 수 있습니다.
-* 참조된 ObjectBase 는 Json serialize 될때에는 Hash 값으로 저장됩니다.
+* 참조된 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 는 Json serialize 될때에는 [Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash) 값으로 저장됩니다.
 
 ## Remarks
 
