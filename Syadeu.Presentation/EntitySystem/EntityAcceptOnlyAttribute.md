@@ -34,7 +34,7 @@ public sealed class EntityAcceptOnlyAttribute : Attribute
 
 ## Constructor
 
-| Name                                                    | Description |
-| ------------------------------------------------------- | ----------- |
-| EntityAcceptOnlyAttribute(params Type[] attributeTypes) |             |
+| Name                                     | Description |
+| ---------------------------------------- | ----------- |
+| EntityAcceptOnlyAttribute(params Type[]) |             |
 

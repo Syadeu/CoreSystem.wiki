@@ -34,7 +34,7 @@ public sealed class AttributeAcceptOnlyAttribute : Attribute
 
 ## Constructor
 
-| Name                                              | Description |
-| ------------------------------------------------- | ----------- |
-| AttributeAcceptOnlyAttribute(params Type[] types) |             |
+| Name                                        | Description |
+| ------------------------------------------- | ----------- |
+| AttributeAcceptOnlyAttribute(params Type[]) |             |
 

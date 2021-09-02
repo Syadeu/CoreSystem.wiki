@@ -12,6 +12,7 @@ public abstract class SynchronizedEvent<TEvent> : SynchronizedEventBase where TE
 
 * 사용자가 직접 Event 타입을 선언할 수 있습니다.
 * 선언된 이벤트는 [EventSystem](https://github.com/Syadeu/CoreSystem/wiki/EventSystem) 을 통해 Post 될 수 있습니다.
+* 스레드 상관없이 어디서 이벤트를 Post 하던, 이벤트 실행은 무조건 이 시스템이 속한 [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 내 OnPresentation() 에서 실행됩니다.
 
 ## Remarks
 
