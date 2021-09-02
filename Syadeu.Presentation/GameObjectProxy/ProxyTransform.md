@@ -11,7 +11,7 @@ public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransfo
 
 ## Overview
 
-* [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 에서 관리되는 프록시의 Translation을 수정할 수 있습니다.
+* [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 에서 관리되는 프록시의 Transformation 을 수정할 수 있습니다.
 
 ## Remarks
 
