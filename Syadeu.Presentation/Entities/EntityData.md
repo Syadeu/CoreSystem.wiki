@@ -19,6 +19,8 @@ public readonly struct EntityData<T> : IValidation, IEquatable<EntityData<T>>, I
 
 [IEntityData](https://github.com/Syadeu/CoreSystem/wiki/IEntityData), [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 를 상속받는 타입이라면 얼마든지 해당 타입으로 형변환이 가능합니다. [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 는 [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 를 참조하세요.
 
+만약 목표 Entity 가 상위 EntityBase 를 상속받고 있으면 해당 타입으로 캐스팅 할 수 있습니다. [EntityExtensionMethods](https://github.com/Syadeu/CoreSystem/wiki/EntityExtensionMethods) 를 참조하세요.
+
 ## Description
 
 ## Examples

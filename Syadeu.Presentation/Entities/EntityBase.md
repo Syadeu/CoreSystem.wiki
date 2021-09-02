@@ -21,11 +21,7 @@ public abstract class EntityBase : EntityDataBase, IEntity
 
 ## Description
 
-만약 목표 Entity 가 상위 EntityBase 를 상속받고 있으면 해당 타입으로 캐스팅 할 수 있습니다. [EntityExtensionMethods](https://github.com/Syadeu/CoreSystem/wiki/EntityExtensionMethods) 를 참조하세요.
-
 ## Examples
-
-
 
 ------
 
