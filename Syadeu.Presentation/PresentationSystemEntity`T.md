@@ -36,14 +36,14 @@ public sealed class TestSystem : PresentationSystemEntity<TestSystem>
     // 또한, 불필요한 메소드 호출을 피하기위해 그룹내 해당 위치에
     // 매 프레임마다 호출할 여부를 결정하여야 합니다.
     public override bool EnableBeforePresentation => true;
-    public override bool EnableOnPresentation => true;
+    public override bool EnableOnPresentation => false;
     public override bool EnableAfterPresentation => true;
     
     // OnInitialize 메소드는 이 시스템이 속한 그룹에서
     // 시작 명령이 내려졌을때 가장 먼저 호출되는 초기화 메소드입니다.
     // 여기서 초기화에 필요한 모든 메소드들을 실행할 수 있으며, 비용별로 분산하여
     // 비용이 큰 메소드는 OnInitializeAsync() 에 할당할 수 있습니다.
-    public override PresentationResult OnInitialize()
+    protected override PresentationResult OnInitialize()
     {
         // 이 시스템이 필요한 다른 시스템을 등록합니다.
         // 요청한 시스템은 OnStartPresentation() 메소드부터 반환되어
@@ -55,14 +55,14 @@ public sealed class TestSystem : PresentationSystemEntity<TestSystem>
         
         return base.OnInitialize();
     }
-    public override PresentationResult OnInitializeAsync()
+    protected override PresentationResult OnInitializeAsync()
     {
         RequestSystem<RenderSystem>(Bind);
         
         return base.OnInitializeAsync();
     }
     
-    public override PresentationResult OnStartPresentation()
+    protected override PresentationResult OnStartPresentation()
     {
         // 이 메소드 부터 요청한 시스템을 사용할 수 있습니다.
         m_EntitySystem.CreateEntity(~);
@@ -80,6 +80,52 @@ public sealed class TestSystem : PresentationSystemEntity<TestSystem>
     {
         m_RenderSystem = other;
     }
+    
+    protected override PresentationResult BeforePresentation()
+    {
+        // 시스템은 EnableBeforePresentation 가 true 이므로,
+        // 이 단계를 사용합니다.
+    }
+    protected override PresentationResult OnPresentation()
+    {
+        // 시스템은 EnableOnPresentation 가 false 이므로,
+        // 이 단계를 사용하지않습니다.
+        UnityEngine.Debug.Log("This will never run");
+    }
+}
+```
+
+
+
+아래는 시스템 내에서 Unity.Jobs 를 할당하는 방법에 대해 설명합니다.
+
+```csharp
+// 아래는 GameObjectProxySystem 의 AfterPresentation() 중 일부입니다.
+
+protected override PresentationResult AfterPresentation()
+{
+    /*
+    	Some data works..
+    */
+    if (m_ClusterUpdates.Count > 0)
+    {
+        NativeArray<ClusterUpdateRequest> requests = m_ClusterUpdates.ToArray(Allocator.TempJob);
+        ClusterUpdateJob clusterUpdateJob = new ClusterUpdateJob
+        {
+            m_ClusterData = m_ClusterData.AsParallelWriter(),
+            m_Requests = requests
+        };
+        // 생성한 Unity.Jobs 를 OnPresentation() 단계에 오기전
+        // 무조건 완료하도록 등록합니다.
+        // 이 잡은 이후 아래와 같은 순서를 따릅니다.
+        // AfterPresentation -> BeforePresentation 
+        // -> (Complete clusterUpdateJob)
+        // -> OnPresentation -> AfterPresentation -> ...
+        ScheduleAt(JobPosition.On, clusterUpdateJob, requests.Length);
+    }
+	/*
+    	Some data works..
+    */
 }
 ```
 
