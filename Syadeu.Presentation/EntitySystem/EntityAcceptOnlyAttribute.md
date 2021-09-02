@@ -6,7 +6,7 @@ public sealed class EntityAcceptOnlyAttribute : Attribute
 
 [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 가 상속받을 수 있는 [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 를 제한 할 수 있는 System.Attribute 입니다.
 
-**Inheritance**: Attribute -> EntityAcceptOnlyAttribute
+**Inheritance**: System.Attribute -> EntityAcceptOnlyAttribute
 
 ## Overview
 

@@ -13,7 +13,7 @@ public interface ITransform : IEquatable<ITransform>
 
 ## Overview
 
-* 1
+* 모든 Transformation 타입을 수용하도록 설계되었습니다.
 
 ## Remarks
 

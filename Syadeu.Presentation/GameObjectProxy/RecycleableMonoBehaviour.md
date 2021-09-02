@@ -5,7 +5,7 @@ _Namespace: Syadeu.Presentation.Proxy_
 public abstract class RecycleableMonobehaviour : MonoBehaviour, IRecycleable, ITerminate
 ```
 
-**Inheritance**: MonoBehaviour -> RecycleableMonobehaviour  
+**Inheritance**: UnityEngine.MonoBehaviour -> RecycleableMonobehaviour  
 **Derived**: [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)  
 **Implements**: [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable), [ITerminate](https://github.com/Syadeu/CoreSystem/wiki/ITerminate)  
 
