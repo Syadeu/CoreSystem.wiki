@@ -48,8 +48,8 @@ Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data
 
 ## Internal Methods
 
-| Name                    | Description             |
-| ----------------------- | ----------------------- |
-| StartPresentation(Hash) | 해당 그룹을 실행합니다. |
-| StopPresentation(Hash)  | 해당 그룹을 정지합니다. |
+| Name                                                         | Description             |
+| ------------------------------------------------------------ | ----------------------- |
+| StartPresentation([Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash)) | 해당 그룹을 실행합니다. |
+| StopPresentation([Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash)) | 해당 그룹을 정지합니다. |
 
