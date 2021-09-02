@@ -68,10 +68,10 @@ public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransfo
 | isDestroyed        | 이 데이터가 할당 해제되었는지 반환합니다.                    |
 | isDestroyQueued    | 이 데이터가 할당 해제 요청되었는지 반환합니다.               |
 | prefab             | 이 데이터의 Prefab (PrefabReference) 를 반환합니다.          |
-| position           | 이 데이터의 위치입니다. 데이터를 설정할 경우 OnTransformChangedEvent 를 호출합니다. |
-| rotation           | 이 데이터의 회전값입니다. 데이터를 설정할 경우 OnTransformChangedEvent 를 호출합니다. |
-| eulerAngles        | 이 데이터의 회전 값을 Degree 로 연산한 값입니다. 데이터를 설정할 경우 OnTransformChangedEvent 를 호출합니다. |
-| scale              | 이 데이터의 크기값입니다. 데이터를 설정할 경우 OnTransformChangedEvent 를 호출합니다. |
+| position           | 이 데이터의 위치입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
+| rotation           | 이 데이터의 회전값입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
+| eulerAngles        | 이 데이터의 회전 값을 Degree 로 연산한 값입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
+| scale              | 이 데이터의 크기값입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
 | right              | 이 Transformation 의 오른쪽 방향 백터입니다.                 |
 | up                 | 이 Transformation 의 위쪽 방향 백터입니다.                   |
 | forward            | 이 Transformation 의 앞쪽 방향 백터입니다.                   |
