@@ -14,6 +14,8 @@ public struct PresentationSystem<T> : IValidation, IDisposable, IEquatable<Prese
 
 ## Remarks
 
+이 구조체로 시스템을 받아오려면 먼저 시스템을 선언하고, 그룹에 등록하여야 합니다. 시스템을 선언하는 방법은 [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) 를 참조하세요.
+
 ## Description
 
 ## Examples

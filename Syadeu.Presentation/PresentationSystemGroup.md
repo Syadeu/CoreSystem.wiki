@@ -17,6 +17,8 @@ public struct PresentationSystemGroup<T> : IPresentationSystemGroup where T : Pr
 
 ## Remarks
 
+이 `struct` 로 시스템 그룹을 불러오려면 먼저 시스템 그룹을 정의하여야 합니다. 그룹을 정의하는 방법에 대해서는 [PresentationGroupEntity](https://github.com/Syadeu/CoreSystem/wiki/PresentationGroupEntity) 를 참조하세요.
+
 ## Description
 
 ## Examples

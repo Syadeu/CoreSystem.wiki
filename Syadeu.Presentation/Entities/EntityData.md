@@ -4,7 +4,9 @@ _Namespace: Syadeu.Presentation.Entities_
 public readonly struct EntityData<T> : IValidation, IEquatable<EntityData<T>>, IEquatable<Hash> where T : class, IEntityData
 ```
 
-간단한 설명
+사용자가 [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 를 좀 더 안전하게 접근할 수 있도록 랩핑하는 `struct `입니다. 
+
+이 `struct` 는 이미 생성된 엔티티만 담습니다. Raw 데이터 접근은 허용하지 않습니다.
 
 **Inheritance**: System.Object -> EntityData\<T>  
 **Implements**: IValidation, IEquatable\<EntityData\<T>>, IEquatable\<Hash>  
@@ -14,6 +16,8 @@ public readonly struct EntityData<T> : IValidation, IEquatable<EntityData<T>>, I
 * 1
 
 ## Remarks
+
+[IEntityData](https://github.com/Syadeu/CoreSystem/wiki/IEntityData), [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 를 상속받는 타입이라면 얼마든지 해당 타입으로 형변환이 가능합니다. [EntityBase](https://github.com/Syadeu/CoreSystem/wiki/EntityBase) 는 [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 를 참조하세요.
 
 ## Description
 
