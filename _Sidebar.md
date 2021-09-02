@@ -236,13 +236,13 @@
 <details>
   <summary>- Syadeu.Presentation.Events</summary>
 
-  - EventSystem
-  - SynchronizedEventBase
-  - SynchronizedEvent
-  - EntityTriggerBoundEvent
-  - OnEntityInvisibleEvent
-  - OnEntityVisibleEvent
-  - OnMoveStateChangedEvent
-  - OnTransformChangedEvent
+  - [EventSystem](https://github.com/Syadeu/CoreSystem/wiki/EventSystem)
+  - [SynchronizedEventBase](https://github.com/Syadeu/CoreSystem/wiki/SynchronizedEventBase)
+  - SynchronizedEvent\<TEvent>
+  - [EntityTriggerBoundEvent](https://github.com/Syadeu/CoreSystem/wiki/EntityTriggerBoundEvent)
+  - [OnEntityInvisibleEvent](https://github.com/Syadeu/CoreSystem/wiki/OnEntityInvisibleEvent)
+  - [OnEntityVisibleEvent](https://github.com/Syadeu/CoreSystem/wiki/OnEntityVisibleEvent)
+  - [OnMoveStateChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnMoveStateChangedEvent)
+  - [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent)
 </details>
 
