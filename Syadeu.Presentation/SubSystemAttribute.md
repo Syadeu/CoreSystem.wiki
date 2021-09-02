@@ -9,7 +9,7 @@ public sealed class SubSystemAttribute : Attribute
 
 해당 시스템이 시작될 때 까지 이 시스템 그룹([PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup)) 전체가 기다립니다.
 
-**Inheritance**: Attribute -> SubSystemAttribute  
+**Inheritance**: System.Attribute -> SubSystemAttribute  
 
 ## Overview
 

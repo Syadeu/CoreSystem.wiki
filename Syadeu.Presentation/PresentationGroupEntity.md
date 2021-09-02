@@ -18,7 +18,7 @@ public abstract class PresentationGroupEntity : IPresentationRegister
 
 ## Remarks
 
-PresentationGroupEntity 를 상속받은 Presentation 시스템 그룹은 별다른 등록을 하지 않아도 자동으로 PresentationManager 에게 수집되어 등록됩니다. 이 시스템 그룹을 자동으로 시작하게 하려면 StartOnInitialize 를 `true` 로 설정하거나 DependenceScene 을 설정합니다.
+PresentationGroupEntity 를 상속받은 Presentation 시스템 그룹은 별다른 등록을 하지 않아도 자동으로 [PresentationManager](https://github.com/Syadeu/CoreSystem/wiki/PresentationManager) 에게 수집되어 등록됩니다. 이 시스템 그룹을 자동으로 시작하게 하려면 StartOnInitialize 를 `true` 로 설정하거나 DependenceScene 을 설정합니다.
 
 사용자가 수동으로 시스템 그룹을 시작하려면 [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup).Start() 를 참조하세요.
 

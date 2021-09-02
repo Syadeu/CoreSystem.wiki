@@ -4,7 +4,7 @@ _Namespace: Syadeu.Presentation.Attributes_
 public abstract class AttributeProcessor<T> : ProcessorBase, IAttributeProcessor where T : AttributeBase
 ```
 
-간단한 설명
+[AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 의 동작부를 선언할 수 있습니다.
 
 **Inheritance**: [ProcessorBase](https://github.com/Syadeu/CoreSystem/wiki/ProcessorBase) -> AttributeProcessor\<T>  
 **Derived**: asdasd  
@@ -15,6 +15,8 @@ public abstract class AttributeProcessor<T> : ProcessorBase, IAttributeProcessor
 * 1
 
 ## Remarks
+
+이 `abstract` 를 상속받는 객체는 추가 동작을 구현할 수 있습니다.  [IAttributeOnProxy](https://github.com/Syadeu/CoreSystem/wiki/IAttributeOnProxy), [IAttributeOnProxyCreated](https://github.com/Syadeu/CoreSystem/wiki/IAttributeOnProxyCreated), [IAttributeOnProxyRemoved](https://github.com/Syadeu/CoreSystem/wiki/IAttributeOnProxyRemoved) 를 참조하세요.
 
 ## Description
 
