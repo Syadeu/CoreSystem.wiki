@@ -7,14 +7,17 @@ public interface IReference : IValidation, IEquatable<IReference>
 
 Inspector, 혹은 스크립트 상에서 인스턴스 객체를 참조하지 않고, 해당 객체 타입을 레퍼런스 할 수 있게 wrapping 합니다.
 
-**Derived**: IReference\<T>, Reference, Reference\<T>  
+**Derived**: IReference\<T>, [Reference](https://github.com/Syadeu/CoreSystem/wiki/Reference), Reference\<T>  
 **Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation), IEquatable\<IReference>
 
 ## Overview
 
-* .
+* Entity Window의 Inspector view에서 타겟 ObjectBase 를 할당 할 수 있습니다.
+* 참조된 ObjectBase 는 Json serialize 될때에는 Hash 값으로 저장됩니다.
 
 ## Remarks
+
+직접 상속은 허용하지 않습니다. [Reference](https://github.com/Syadeu/CoreSystem/wiki/Reference) 를 참조하세요.
 
 ## Description
 
@@ -37,9 +40,12 @@ Inspector, 혹은 스크립트 상에서 인스턴스 객체를 참조하지 않
 
 ## Overview
 
-* .
+* Entity Window의 Inspector view에서 타겟 ObjectBase 를 할당 할 수 있습니다.
+* 참조된 ObjectBase 는 Json serialize 될때에는 Hash 값으로 저장됩니다.
 
 ## Remarks
+
+직접 상속은 허용하지 않습니다. [Reference](https://github.com/Syadeu/CoreSystem/wiki/Reference) 를 참조하세요.
 
 ## Description
 
