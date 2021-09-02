@@ -31,7 +31,7 @@ Presentation 시스템은 새로운 방법을 제시합니다. OOP 와 DOP (Data
 
 [[/Syadeu.Presentation/resources/presentationsystem-flow.png]]
 
-PresentationManager 는 각 [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 에 대해 [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 의 Background 스레드로 연속적인 동기 작업을 수행합니다. 각 스레드의 현재 단계에 맞춰서 가장 느리게 완료되는 스레드에 맞춰 기다렸다가 다음 단계를 실행합니다. 예를 들어, OnPresentation() 과 OnPresentationAsync() 작업은 동시에 시작하고, 두 작업이 모두 끝날때까지 기다린 후 다음 단계인 AfterPresentation(), AfterPresentationAsync() 을 동시에 시작합니다.
+PresentationManager 는 각 [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 에 대해 [CoreSystem](https://github.com/Syadeu/CoreSystem/wiki/CoreSystem) 의 Background 스레드로 연속적인 동기 작업을 수행합니다. 각 스레드의 현재 단계에 맞춰서 가장 느리게 완료되는 스레드에 맞춰 기다렸다가 다음 단계를 실행합니다. 예를 들어, OnPresentation() 과 OnPresentationAsync() 작업은 동시에 시작하고, 두 작업이 모두 끝날때까지 기다린 후 다음 단계인 AfterPresentation(), AfterPresentationAsync() 을 동시에 시작합니다. Presentation 시스템은 얼마나 효율적으로 작업을 3단계에 걸쳐 분산한 작업을 하느냐에 초점이 맞춰져있습니다. Unity.Jobs 와 같이 비동기 연산을 실행하고, 다음 사이클의 같은 지점전에 완료할 수 있도록 작업을 분산하여야 할 것 입니다. PresentationManager 는 지정한 위치에 도달할때까지 해당 작업을 완료하지 못하면 Unity 스레드의 자원으로 작업을 완료합니다(Unity.Jobs.[JobHandle](https://docs.unity3d.com/ScriptReference/Unity.Jobs.JobHandle.html).[Complete()](https://docs.unity3d.com/ScriptReference/Unity.Jobs.JobHandle.Complete.html) 를 참조하세요). 
 
 ## Examples
 
@@ -44,7 +44,7 @@ PresentationManager 는 각 [PresentationSystemGroup\<T>](https://github.com/Sya
 | Name                                               | Description                                                  |
 | -------------------------------------------------- | ------------------------------------------------------------ |
 | RegisterSystem(Type, SceneReference, param Type[]) | 시스템을 등록합니다.                                         |
-| RegisterRequestSystem\<T, TA>(Action\<TA>)         | [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) 에서 요청한 RequestSystem\<TA>(Action\<TA>) 의 작업을 수행합니다. |
+| RegisterRequestSystem\<T, TA>(Action\<TA>)         | [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) 에서 요청한 RequestSystem\<TA>(System.Action\<TA>) 의 작업을 수행합니다. |
 
 
 
