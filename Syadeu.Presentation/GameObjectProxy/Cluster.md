@@ -29,6 +29,8 @@ Translation 값을 추가하면, 클러스터는 [ClusterID](https://github.com/
 
 [[/Syadeu.Presentation/GameObjectProxy/resources/cluster_structure.png]]
 
+클러스터는 Cluster analysis 중, Partitioning 으로 데이터 배열을 정렬합니다. 그룹의 해시 값이 충돌할 경우, Linear-hashing (선형 해싱) 알고리듬을 사용합니다.
+
 ## Examples
 
 
