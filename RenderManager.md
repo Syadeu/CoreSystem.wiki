@@ -14,7 +14,6 @@ public sealed class RenderManager : StaticManager<RenderManager>
 ## Overview
 
 * CoreSystem Framework 내 모든 매니저 객체들이 렌더링 관련 작업을 수행할때 사용하는 매니저 객체입니다.
-* 설정한 카메라의 Projection 을 Matrix4x4 로 변환하여 입력한 월드좌표가 카메라 뷰 내 위치하는 지 알 수 있습니다.
 
 ## Remarks
 
