@@ -33,7 +33,7 @@ CoreSystem 으로 개발을 시작하려면 먼저 게임을 시스템에 맞게
 
 [[/uploads/SetupWizard_2.PNG]]
 
-CoreSystem 은 Addressable 을 통해 리소스를 관리합니다. 이후 EntitySystem 에서 Entity 가 사용할 Prefab 를 추가하고나서 Rebase 를 하여야지 EntitySystem 에 반영됩니다.
+CoreSystem 은 Addressable 을 통해 리소스를 관리합니다. 이후 [EntitySystem](https://github.com/Syadeu/CoreSystem/wiki/EntitySystem) 에서 Entity 가 사용할 Prefab 를 추가하고나서 Rebase 를 하여야지 EntitySystem 에 반영됩니다.
 
 [[/uploads/SetupWizard_3.PNG]]
 
