@@ -11,11 +11,11 @@ public interface IFixedReference<T> : IFixedReference where T : class, IObject
 
 ## Overview
 
-* 참조된 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 는 Json serialize 될때에는 [Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash) 값으로 저장됩니다.
+* Runtime 중에 사용되는 [Reference](https://github.com/Syadeu/CoreSystem/wiki/Reference) 입니다.
 
 ## Remarks
 
-직접 상속은 허용하지 않습니다. Reference 를 참조하세요.
+직접 상속은 허용하지 않습니다. [FixedReference\<T>](https://github.com/Syadeu/CoreSystem/wiki/FixedReference%60T) 를 참조하세요.
 
 ## Description
 
