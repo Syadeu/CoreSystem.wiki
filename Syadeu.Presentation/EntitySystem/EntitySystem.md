@@ -22,7 +22,7 @@ EntitySystem 객체 지향 설계 (OOP) 방식을 따릅니다. 이는 사용자
 
 EntitySystem 은 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 를 상속받는 모든 인스턴스 객체에 대해 관리합니다. [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 들은 기본적으로 전부 재사용을 염두하고 개발되어, Destroy call 요청되어도 실제로는 메모리상에서 유후 상태로 존재합니다. 이로 인해 각 객체들은 [Reference type](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/reference-types) 을 포함할 시, 객체 레벨에서 파괴되었을 때 이를 초기화하여 다음 객체가 정상적으로 활용할 수 있도록 하여야 할 것 입니다. [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 를 상속받는 모든 객체들은 메모리 풀로 돌아갈 시 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase).OnReserve 를 수행하며, 실제 메모리에서 제거될 시에는 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase).OnDestroy 를 수행합니다.
 
-[EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 를 상속받는 모든 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 들에 대해, 만약 데이터 컴포넌트(IEntityComponent 를 참조하세요)를 가지고 있다면, 파괴하기전에 이를 수동으로 제거하거나 INotifyComponent 를 통해 해당 Entity 가 컴포넌트를 가지고 있음을 선언하여야합니다. 모든 컴포넌트들이 제거되지 않고 Destroy call 요청을 할시에는 에러를 반환합니다.
+[EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 를 상속받는 모든 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) 들에 대해, 만약 데이터 컴포넌트(IEntityComponent 를 참조하세요)를 가지고 있다면, 파괴하기전에 이를 수동으로 제거하거나 [INotifyComponent\<T>](https://github.com/Syadeu/CoreSystem/wiki/INotifyComponent) 를 통해 해당 Entity 가 컴포넌트를 가지고 있음을 선언하여야합니다. 모든 컴포넌트들이 제거되지 않고 Destroy call 요청을 할시에는 에러를 반환합니다.
 
 ## Examples
 
