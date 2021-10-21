@@ -1,4 +1,5 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Presentation_  
+_File: [PresentationSystemGroup.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/PresentationSystemGroup.cs)_
 
 ```csharp
 public struct PresentationSystemGroup<T> : IPresentationSystemGroup where T : PresentationGroupEntity

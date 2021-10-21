@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Collections_
+_Namespace: Syadeu.Collections_  
+_File: [CLRContainer.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Collections/CLRContainer.cs)_
+
 ```csharp
 public sealed class CLRContainer<T>
 ```

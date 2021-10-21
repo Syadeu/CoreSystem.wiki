@@ -1,4 +1,5 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Presentation_  
+_File: [PresentationGroupEntity.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/PresentationGroupEntity.cs)_
 
 ```csharp
 public abstract class PresentationGroupEntity : IPresentationRegister

@@ -1,4 +1,6 @@
-_Namespace: Syadeu_
+_Namespace: Syadeu.Collections_  
+_File: asdasd.cs_
+
 ```csharp
 public abstract class StaticManager<T> : StaticManagerEntity, IStaticMonoManager where T : Component, IStaticMonoManager
 ```

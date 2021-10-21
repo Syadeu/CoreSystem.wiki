@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Collections_
+_Namespace: Syadeu.Collections_  
+_File: [EntityID.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Collections/EntityID.cs)_
+
 ```csharp
 public readonly struct EntityID : IValidation, IEmpty, IEquatable<EntityID>, IEquatable<InstanceID>, IEquatable<Hash>
 ```

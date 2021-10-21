@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Collections_
+_Namespace: Syadeu.Collections_  
+_File: [AABB.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Collections/AABB.cs)_
+
 ```csharp
 [BurstCompile(CompileSynchronously = true, DisableSafetyChecks = true)]
 [StructLayout(LayoutKind.Sequential)]

@@ -1,4 +1,5 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Presentation_  
+_File: [PresentationManager.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/PresentationManager.cs)_
 
 ```csharp
 [StaticManagerIntializeOnLoad]

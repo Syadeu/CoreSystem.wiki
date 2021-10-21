@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Collections_
+_Namespace: Syadeu.Collections_  
+_File: [EntityShortID.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Collections/EntityShortID.cs)_
+
 ```csharp
 public readonly struct EntityShortID : IEmpty, IEquatable<EntityShortID>, IEquatable<EntityID>
 ```

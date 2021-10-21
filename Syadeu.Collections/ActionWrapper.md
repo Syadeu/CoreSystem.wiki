@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Collections_
+_Namespace: Syadeu.Collections_  
+_File: [ActionWrapper.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Collections/ActionWrapper.cs)_
+
 ```csharp
 public sealed class ActionWrapper
 ```

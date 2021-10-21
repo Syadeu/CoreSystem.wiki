@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Collections_
+_Namespace: Syadeu.Collections_  
+_File: [CLRSingleTone.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Collections/CLRSingleTone.cs)_
+
 ```csharp
 public abstract class CLRSingleTone<T> : IDisposable where T : class, new()
 ```
