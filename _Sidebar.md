@@ -147,8 +147,8 @@
   - BinaryGrid
   - [CLRContainer](https://github.com/Syadeu/CoreSystem/wiki/CLRContainer)
   - [CLRSingleTone](https://github.com/Syadeu/CoreSystem/wiki/CLRSingleTone)
-  - [CLSTypedDictionary\<TValue>](https://github.com/Syadeu/CoreSystem/wiki/CLSTypedDictionary)
-  - CLSTypedDictionary\<TKey, TValue>
+  - [CLSTypedDictionary\<TValue>](https://github.com/Syadeu/CoreSystem/wiki/CLSTypedDictionary%60TValue)
+  - [CLSTypedDictionary\<TKey, TValue>](https://github.com/Syadeu/CoreSystem/wiki/CLSTypedDictionary%60TKey%60TValue)
   - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
   - [EntityID](https://github.com/Syadeu/CoreSystem/wiki/EntityID)
   - [EntityShortID](https://github.com/Syadeu/CoreSystem/wiki/EntityShortID)
