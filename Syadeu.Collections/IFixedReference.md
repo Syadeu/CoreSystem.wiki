@@ -6,8 +6,8 @@ public interface IFixedReference : IValidation, IEmpty, IEquatable<IFixedReferen
 
 스크립트 상에서 인스턴스 객체를 참조하지 않고, 해당 객체 타입을 레퍼런스 할 수 있게 wrapping 합니다.
 
-**Derived**: IFixedReference\<T>, FixedReference  
-**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation), IEmpty, IEquatable\<IFixedReference>
+**Derived**: [IFixedReference\<T>](https://github.com/Syadeu/CoreSystem/wiki/IFixedReference%60T), [FixedReference](https://github.com/Syadeu/CoreSystem/wiki/FixedReference)  
+**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation), [IEmpty](https://github.com/Syadeu/CoreSystem/wiki/IEmpty), IEquatable\<IFixedReference>
 
 ## Overview
 

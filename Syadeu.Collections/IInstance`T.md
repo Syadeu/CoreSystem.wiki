@@ -5,9 +5,9 @@ public interface IInstance<T> : IInstance where T : class, IObject
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> IInstance\<T>  
+**Derived**: [Instance\<T>](https://github.com/Syadeu/CoreSystem/wiki/Instance%60T)  
+**Implements**: [IInstance](https://github.com/Syadeu/CoreSystem/wiki/IInstance)  
 
 ## Overview
 

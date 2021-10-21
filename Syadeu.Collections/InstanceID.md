@@ -5,9 +5,8 @@ public readonly struct InstanceID : IValidation, IEquatable<InstanceID>, IEquata
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> InstanceID  
+**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation), IEquatable\<T>  
 
 ## Overview
 

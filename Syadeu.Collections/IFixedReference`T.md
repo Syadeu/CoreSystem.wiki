@@ -6,8 +6,8 @@ public interface IFixedReference<T> : IFixedReference where T : class, IObject
 
 스크립트 상에서 인스턴스 객체를 참조하지 않고, 해당 객체 타입을 레퍼런스 할 수 있게 wrapping 합니다.
 
-**Derived**: FixedReference\<T>  
-**Implements**: IFixedReference
+**Derived**: [FixedReference\<T>](https://github.com/Syadeu/CoreSystem/wiki/FixedReference%60T)  
+**Implements**: [IFixedReference](https://github.com/Syadeu/CoreSystem/wiki/IFixedReference)
 
 ## Overview
 

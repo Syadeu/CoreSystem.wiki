@@ -5,9 +5,9 @@ public interface IPrefabReference : IEquatable<IPrefabReference>, IValidation
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
+**Inheritance**: System.Object -> IPrefabReference  
 **Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation), IEquatable\<T>  
 
 ## Overview
 

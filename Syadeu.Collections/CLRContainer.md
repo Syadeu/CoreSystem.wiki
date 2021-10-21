@@ -3,7 +3,7 @@ _Namespace: Syadeu.Collections_
 public sealed class CLRContainer<T>
 ```
 
-간단한 설명
+간단한 Pool Container 입니다.
 
 **Inheritance**: System.Object -> CLRContainer\<T>
 

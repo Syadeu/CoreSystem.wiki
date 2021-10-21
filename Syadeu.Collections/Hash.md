@@ -4,7 +4,7 @@ _Namespace: Syadeu.Collections_
 public struct Hash : IEquatable<Hash>
 ```
 
-간단한 설명
+다양한 알고리듬으로 연산한 ulong 8 bytes 값을 담는 구조체입니다.
 
 **Inheritance**: System.Object -> TestClass  
 **Derived**: asdasd  

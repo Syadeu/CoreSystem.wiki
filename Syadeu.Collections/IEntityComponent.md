@@ -3,7 +3,7 @@ _Namespace: Syadeu.Collections_
 public interface IEntityComponent
 ```
 
-<see cref="EntityData{T}{T}"/>, <see cref="Entity{T}"/> 에 달릴 수 있는 컴포넌트를 만듭니다.
+[EntityData\<T>](https://github.com/Syadeu/CoreSystem/wiki/EntityData), [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 에 추가될 수 있는 컴포넌트를 만듭니다.
 
 **Inheritance**: System.Object -> IEntityComponent  
 **Derived**: asdasd  

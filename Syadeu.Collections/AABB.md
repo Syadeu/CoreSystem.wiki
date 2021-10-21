@@ -6,7 +6,7 @@ _Namespace: Syadeu.Collections_
 public struct AABB : IEquatable<AABB>
 ```
 
-6개의 꼭지점으로 해당 vertex 들의 최대 boundary 를 연산하는 객체입니다.
+6개의 꼭지점으로 해당 vertex 들의 최대 boundary 를 연산하는 구조체입니다.
 
 **Inheritance**: System.Object -> AABB  
 **Implements**: IEquatable\<T>  

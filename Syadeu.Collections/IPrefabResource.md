@@ -5,9 +5,8 @@ public interface IPrefabResource
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> IPrefabResource  
+**Derived**: asdasd
 
 ## Overview
 

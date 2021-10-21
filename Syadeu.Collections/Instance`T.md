@@ -5,9 +5,8 @@ public struct Instance<T> : IInstance<T>, IEquatable<Instance<T>> where T : clas
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> Instance\<T>  
+**Implements**: [IInstance\<T>](https://github.com/Syadeu/CoreSystem/wiki/IInstance%60T), IEquatable\<T>  
 
 ## Overview
 

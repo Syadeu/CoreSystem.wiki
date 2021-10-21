@@ -5,9 +5,8 @@ public interface IFixedReferenceList<T> where T : class, IObject
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> IFixedReferenceList\<T>  
+**Derived**: [FixedReferenceList16\<T>](https://github.com/Syadeu/CoreSystem/wiki/FixedReferenceList16%60T), [FixedReferenceList64\<T>](https://github.com/Syadeu/CoreSystem/wiki/FixedReferenceList64%60T)  
 
 ## Overview
 

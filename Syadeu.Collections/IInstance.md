@@ -5,9 +5,9 @@ public interface IInstance : IEmpty, IEquatable<IInstance>
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> IInstance  
+**Derived**: [Instance](https://github.com/Syadeu/CoreSystem/wiki/Instance)  
+**Implements**: [IEmpty](https://github.com/Syadeu/CoreSystem/wiki/IEmpty), IEquatable\<T>  
 
 ## Overview
 
