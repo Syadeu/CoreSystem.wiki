@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Presentation_  
+_File: [AttributeAcceptOnlyAttribute.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/EntitySystem/AttributeAcceptOnlyAttribute.cs)_
+
 ```csharp
 [AttributeUsage(AttributeTargets.Class, AllowMultiple = false, Inherited = true)]
 public sealed class AttributeAcceptOnlyAttribute : Attribute

@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Presentation_  
+_File: [EntityBoundSystem.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/EntitySystem/EntityBoundSystem.cs)_
+
 ```csharp
 internal sealed class EntityBoundSystem : PresentationSystemEntity<EntityBoundSystem>
 ```

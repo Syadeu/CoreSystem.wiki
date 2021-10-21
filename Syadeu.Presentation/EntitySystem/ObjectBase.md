@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Presentation_  
+_File: [ObjectBase.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/EntitySystem/ObjectBase.cs)_
+
 ```csharp
 [RequireDerived]
 public abstract class ObjectBase : ICloneable, IDisposable

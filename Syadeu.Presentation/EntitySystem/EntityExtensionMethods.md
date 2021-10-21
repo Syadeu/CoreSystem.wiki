@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Presentation_  
+_File: [EntityExtensionMethods.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/EntitySystem/EntityExtensionMethods.cs)_
+
 ```csharp
 public static class EntityExtensionMethods
 ```
