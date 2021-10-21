@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Database_
+_Namespace: Syadeu.Collections_
 ```csharp
 public enum Direction
 ```

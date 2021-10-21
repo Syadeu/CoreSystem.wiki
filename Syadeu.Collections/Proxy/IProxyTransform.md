@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Collections.Proxy_
 ```csharp
 public interface IProxyTransform : ITransform
 ```

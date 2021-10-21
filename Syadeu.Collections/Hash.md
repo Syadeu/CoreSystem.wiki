@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Database_
+_Namespace: Syadeu.Collections_
 ```csharp
 [Serializable] [JsonConverter(typeof(Converters.HashJsonConverter))]
 public struct Hash : IEquatable<Hash>

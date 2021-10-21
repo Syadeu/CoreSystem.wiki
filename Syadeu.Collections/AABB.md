@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Database_
+_Namespace: Syadeu.Collections_
 ```csharp
 [BurstCompile(CompileSynchronously = true, DisableSafetyChecks = true)]
 [StructLayout(LayoutKind.Sequential)]
@@ -8,9 +8,8 @@ public struct AABB
 
 간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+**Inheritance**: System.Object -> AABB  
+**Implements**: IEquatable\<T>  
 
 ## Overview
 

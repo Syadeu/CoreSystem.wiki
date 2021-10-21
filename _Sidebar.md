@@ -6,7 +6,6 @@
   - [IStaticDataManager](https://github.com/Syadeu/CoreSystem/wiki/IStaticDataManager)  
   - [IJob](https://github.com/Syadeu/CoreSystem/wiki/IJob)  
   - [ISQLiteReadOnlyTable](https://github.com/Syadeu/CoreSystem/wiki/ISQLiteReadOnlyTable)  
-  - [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)  
   - [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable)  
   - [ITag](https://github.com/Syadeu/CoreSystem/wiki/ITag)  
   - [ITerminate](https://github.com/Syadeu/CoreSystem/wiki/ITerminate)  
@@ -14,7 +13,6 @@
 <details>
   <summary>- Enums</summary>
 
-  - [Direction](https://github.com/Syadeu/CoreSystem/wiki/Direction)
   - [SystemFlag](https://github.com/Syadeu/CoreSystem/wiki/SystemFlag)
   - [CoreSystemExceptionFlag](https://github.com/Syadeu/CoreSystem/wiki/CoreSystemExceptionFlag)
   - UserTagFlag
@@ -95,8 +93,6 @@
   - [SQLiteVersionInfoTableData](https://github.com/Syadeu/CoreSystem/wiki/SQLiteVersionInfoTableData)
   - Bound
   - Pole
-  - [AABB](https://github.com/Syadeu/CoreSystem/wiki/AABB)
-  - [Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash)
   - Vector2
   - Vector3
 </details>
@@ -140,6 +136,63 @@
   - [IEntityData](https://github.com/Syadeu/CoreSystem/wiki/IEntityData)
   - [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase)
   - [ProcessorBase](https://github.com/Syadeu/CoreSystem/wiki/ProcessorBase)
+</details>
+<details>
+  <summary>- Syadeu.Collections</summary>
+
+  - AABB
+  - Plane
+  - PropertyBlockBase
+  - ActionWrapper
+  - BinaryGrid
+  - CLRContainer
+  - CLRSingleTone
+  - CLSTypedDictionary
+  - Direction
+  - EntityID
+  - EntityShortID
+  - IEntityDataID
+  - IInstance
+  - IInstance\<T>
+  - Instance
+  - Instance\<T>
+  - InstanceID
+  - FixedInstanceList16\<T>
+  - FixedInstanceList64\<T>
+  - IFixedReference
+  - IFixedReference\<T>
+  - FixedReference
+  - FixedReference\<T>
+  - FixedReferenceList16\<T>
+  - FixedReferenceList64\<T>
+  - IFixedReferenceList\<T>
+  - FixedListExtensionMethods
+  - IEntity
+  - IEntityData
+  - IAttribute
+  - IObject
+  - IEntityComponent
+  - IPrefabReference
+  - IPrefabResource
+  - IEmpty
+  - IValidation
+  - FNV1a32
+  - FNV1a64
+  - Hash
+</details>
+<details>
+  <summary>- Syadeu.Collections.Converters</summary>
+
+  - AABBJsonConverter
+  - HashJsonConverter
+  - PrefabReferenceJsonConverter
+</details>
+<details>
+  <summary>- Syadeu.Collections.Proxy</summary>
+
+  - IProxyMonobehaviour
+  - IProxyTransform
+  - ITransform
 </details>
 <details>
   <summary>- Syadeu.Presentation.Proxy</summary>

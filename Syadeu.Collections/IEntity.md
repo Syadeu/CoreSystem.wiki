@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Presentation.Entities_
+_Namespace: Syadeu.Collections_
 ```csharp
 public interface IEntity : IEntityData
 ```

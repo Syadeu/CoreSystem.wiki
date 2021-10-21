@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Collections_
 ```csharp
 public interface IEntityData : IValidation
 ```
