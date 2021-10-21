@@ -3,7 +3,7 @@ _Namespace: Syadeu.Collections_
 public abstract class CLRSingleTone<T> : IDisposable where T : class, new()
 ```
 
-간단한 설명
+싱글톤을 빠르게 만들어주는 abstract class 입니다.
 
 **Inheritance**: System.Object -> CLRSingleTone\<T>  
 **Derived**: asdasd  

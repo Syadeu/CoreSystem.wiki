@@ -3,10 +3,10 @@ _Namespace: Syadeu.Collections_
 [BurstCompile(CompileSynchronously = true, DisableSafetyChecks = true)]
 [StructLayout(LayoutKind.Sequential)]
 [JsonConverter(typeof(AABBJsonConverter))]
-public struct AABB
+public struct AABB : IEquatable<AABB>
 ```
 
-간단한 설명
+6개의 꼭지점으로 해당 vertex 들의 최대 boundary 를 연산하는 객체입니다.
 
 **Inheritance**: System.Object -> AABB  
 **Implements**: IEquatable\<T>  
