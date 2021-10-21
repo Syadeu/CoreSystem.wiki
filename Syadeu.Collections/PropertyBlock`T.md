@@ -3,14 +3,14 @@ _Namespace: Syadeu.Collections_
 public abstract class PropertyBlock<T> : PropertyBlockBase where T : PropertyBlockBase, new()
 ```
 
-간단한 설명
+EntityWindow 에서 사용되는 Property block 입니다.
 
 **Inheritance**: PropertyBlockBase -> PropertyBlock\<T>  
 **Derived**: asdasd  
 
 ## Overview
 
-* 1
+* 데이터를 그룹 단위로 묶을 수 있습니다.
 
 ## Remarks
 
