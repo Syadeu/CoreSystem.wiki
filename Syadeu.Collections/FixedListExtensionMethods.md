@@ -3,7 +3,7 @@ _Namespace: Syadeu.Collections_
 public static class FixedListExtensionMethods
 ```
 
-간단한 설명
+FixedList 들에 대해 다양한 추가 확장 메소드를 지원합니다.
 
 **Inheritance**: System.Object -> FixedListExtensionMethods  
 
