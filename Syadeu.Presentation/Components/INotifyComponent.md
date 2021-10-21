@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Components_
+_Namespace: Syadeu.Presentation.Components_  
+_File: [INotifyComponent.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/Components/INotifyComponent.cs)_
+
 ```csharp
 public interface INotifyComponent<TComponent> : INotifyComponent where TComponent : unmanaged, IEntityComponent
 ```

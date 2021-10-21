@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Components_
+_Namespace: Syadeu.Presentation.Components_  
+_File: asdasd.cs_
+
 ```csharp
 internal sealed class EntityNotifiedComponentModule : PresentationSystemModule<EntityComponentSystem>
 ```

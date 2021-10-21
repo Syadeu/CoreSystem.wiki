@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [ClusterGroup.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/ClusterGroup.cs)_
+
 ```csharp
 [BurstCompile(CompileSynchronously = true)]
 internal unsafe struct ClusterGroup<T> : IDisposable

@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [ProxyTransformData.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/ProxyTransformData.cs)_
+
 ```csharp
 internal struct ProxyTransformData : IEquatable<ProxyTransformData>
 ```

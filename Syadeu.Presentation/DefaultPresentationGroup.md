@@ -1,4 +1,5 @@
-_Namespace: Syadeu.Presentation_
+_Namespace: Syadeu.Collections_  
+_File: [DefaultPresentationGroup.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/DefaultPresentationGroup.cs)_
 
 ```csharp
 internal sealed class DefaultPresentationGroup : PresentationGroupEntity

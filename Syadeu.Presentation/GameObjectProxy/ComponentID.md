@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [ComponentID.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/ComponentID.cs)_
+
 ```csharp
 public readonly struct ComponentID : IComponentID
 ```

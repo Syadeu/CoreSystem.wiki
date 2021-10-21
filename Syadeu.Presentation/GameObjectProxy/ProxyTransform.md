@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [ProxyTransform.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/ProxyTransform.cs)_
+
 ```csharp
 [StructLayout(LayoutKind.Sequential)]
 public readonly struct ProxyTransform : IProxyTransform, IEquatable<ProxyTransform>

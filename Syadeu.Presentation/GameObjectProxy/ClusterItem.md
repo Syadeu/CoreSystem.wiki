@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [ClusterItem.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/ClusterItem.cs)_
+
 ```csharp
 [BurstCompile]
 internal struct ClusterItem<T>

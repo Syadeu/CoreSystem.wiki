@@ -1,4 +1,5 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [GameObjectProxySystem.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/GameObjectProxySystem.cs)_
 
 ```csharp
 internal sealed class GameObjectProxySystem : PresentationSystemEntity<GameObjectProxySystem>

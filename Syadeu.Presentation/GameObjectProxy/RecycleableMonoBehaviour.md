@@ -1,5 +1,6 @@
 *# Moved to Syadeu.Presentation.Proxy from Syadeu.Mono at 2.0.2*  
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [RecycleableMonobehaviour.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/RecycleableMonobehaviour.cs)_
 
 ```csharp
 public abstract class RecycleableMonobehaviour : MonoBehaviour, IRecycleable, ITerminate

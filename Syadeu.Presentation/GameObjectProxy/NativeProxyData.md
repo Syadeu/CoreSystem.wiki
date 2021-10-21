@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [NativeProxyData.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/NativeProxyData.cs)_
+
 ```csharp
 [NativeContainer, StructLayout(LayoutKind.Sequential)]
 unsafe internal struct NativeProxyData : IDisposable

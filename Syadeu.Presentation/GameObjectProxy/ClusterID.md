@@ -1,4 +1,6 @@
-_Namespace: Syadeu.Presentation.Proxy_
+_Namespace: Syadeu.Presentation.Proxy_  
+_File: [ClusterID.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/ClusterID.cs)_
+
 ```csharp
 [BurstCompile(CompileSynchronously = true)]
 public readonly struct ClusterID : IEquatable<ClusterID>
