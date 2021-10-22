@@ -3,7 +3,7 @@ _Namespace: Syadeu.Presentation.Attributes_
 public interface IAttributeOnProxyCreated
 ```
 
-이 어트리뷰트의 부모 [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 의 프록시 오브젝트가 할당되었을 때의 반응을 설정할 수 있는 구현부입니다.
+이 어트리뷰트의 부모 [Entity\<T>](https://github.com/Syadeu/CoreSystem/wiki/Entity) 의 프록시 오브젝트가 할당되었을 때의 구현부입니다.
 
 **Inheritance**: System.Object -> IAttributeOnProxyCreated  
 **Derived**: [IAttributeOnProxy](https://github.com/Syadeu/CoreSystem/wiki/IAttributeOnProxy)  
