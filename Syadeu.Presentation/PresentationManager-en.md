@@ -16,7 +16,7 @@ Presentation system\'s initializer.
 
 ## Remarks
 
-Presentation system has not an altered simulations. Presentation system is designated to "present" that already simulated by Unity more efficiently not simulating. It is not intended to design calculate higher mathematics like physics.
+Presentation system doesn\'t have an altered simulations. Presentation system is designated to "present" that already simulated by Unity more efficiently not simulating. It is not intended to design calculate higher mathematics like physics.
 
 ## Description
 
