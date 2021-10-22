@@ -20,7 +20,7 @@ Presentation system doesn\'t have an altered simulations. Presentation system is
 
 ## Description
 
-UnityEngine is OOP (Object Oriented Programing), that each GameObject has their own personality. Event if there is same function that sharing all crossing GameObject, they execute each function to each GameObject and that cause using unnecessary system\'s resources increased by number of GameObject.
+UnityEngine is OOP (Object Oriented Programing), that each GameObject has their own personality. Even if there is same function that sharing all crossing GameObject, they execute each function to each GameObject and that cause using unnecessary system\'s resources increased by number of GameObject.
 
 Presentation system gives you alternative way. Combines OOP and DOP (Data Oriented Programing) in a half, using UnityEngine\'s core but the recycling all the UnityEngine.Object, and process same functions in the same time.
 
