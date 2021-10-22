@@ -21,6 +21,8 @@ public abstract class AttributeProcessor<T> : ProcessorBase, IAttributeProcessor
 
 ## Description
 
+프로세서를 통해 각 [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 인스턴스들의 데이터를 수정 및 가공할 수 있지만, 데이터를 저장하여 다른 객체가 접근하게 하는 것은 권장되지 않습니다. [IEntityComponent](https://github.com/Syadeu/CoreSystem/wiki/IEntityComponent) 를 통한 데이터 컴포넌트 선언을 하여 해당 컴포넌트에 데이터를 저장하도록 권장합니다. 이는 [AttributeBase](https://github.com/Syadeu/CoreSystem/wiki/AttributeBase) 또한 부모 [EntityDataBase](https://github.com/Syadeu/CoreSystem/wiki/EntityDataBase) 에 종속되어 같이 재사용되기 때문인데 ([ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase).OnReserve 를 참조하세요), 사용자에 의해 선언된 reference type 은 데이터 복사가 이루어지지 않아, 객체 재사용으로 인해 추후 알 수 없는 문제를 야기할 수 있습니다. 사용자는 이를 방지하기 위해 수동으로 해당 맴버를 초기화하거나, 새로운 인스턴스를 생성시 선언된 맴버도 인스턴스된 객체를 사용하도록 추가적인 조치를 취해야할 것 입니다 ([ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase).OnCreated 를 참조하세요. 객체 초기화는 [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase).OnInitialize 를 참조하세요).
+
 ## Examples
 
 
