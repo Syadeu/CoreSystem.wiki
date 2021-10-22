@@ -82,9 +82,13 @@ public void TestMethod()
 | isDestroyQueued    | 이 데이터가 할당 해제 요청되었는지 반환합니다.               |
 | prefab             | 이 데이터의 Prefab (PrefabReference) 를 반환합니다.          |
 | position           | 이 데이터의 위치입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
+| localPosition      |                                                              |
 | rotation           | 이 데이터의 회전값입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
-| eulerAngles        | 이 데이터의 회전 값을 Degree 로 연산한 값입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
+| localRotation      |                                                              |
+| eulerAngles        | 이 데이터의 Radian 값을 Degree 로 연산한 값입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
+| localEulerAngles   |                                                              |
 | scale              | 이 데이터의 크기값입니다. 데이터를 설정할 경우 [OnTransformChangedEvent](https://github.com/Syadeu/CoreSystem/wiki/OnTransformChangedEvent) 를 호출합니다. |
+| localScale         |                                                              |
 | right              | 이 Transformation 의 오른쪽 방향 백터입니다.                 |
 | up                 | 이 Transformation 의 위쪽 방향 백터입니다.                   |
 | forward            | 이 Transformation 의 앞쪽 방향 백터입니다.                   |
@@ -101,6 +105,8 @@ public void TestMethod()
 | Name                                          | Description                                                  |
 | --------------------------------------------- | ------------------------------------------------------------ |
 | Synchronize(ProxyTransform.SynchronizeOption) | 현재 데이터를 할당받은 프록시 데이터의 Translation 값과 일치시킵니다. 이 메소드는 Unity 스레드에서만 실행되야되며, 프록시가 없는 경우 NullReferenceException 을 `throw` 합니다 |
+| SetParent(in ProxyTransform)                  | 부모를 설정합니다.                                           |
+| RemoveParent()                                | 현재 부모를 제거합니다.                                      |
 | Destroy()                                     | 이 데이터를 파괴 요청합니다.                                 |
 | Equals(ProxyTransform)                        |                                                              |
 | Equals(ITransform)                            |                                                              |
