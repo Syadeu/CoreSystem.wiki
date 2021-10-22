@@ -5,11 +5,9 @@ _File: [EntityComponentConstrains.cs](https://github.com/Syadeu/CoreSystem/blob/
 internal struct EntityComponentConstrains
 ```
 
-간단한 설명
 
-**Inheritance**: ManagerEntity -> TestClass  
-**Derived**: asdasd  
-**Implements**: IStaticMonoManager  
+
+**Inheritance**: System.Object -> EntityComponentConstrains  
 
 ## Overview
 
