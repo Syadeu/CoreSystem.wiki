@@ -191,7 +191,7 @@
 <details>
   <summary>- Syadeu.Collections.Proxy</summary>
 
-  - IProxyMonobehaviour
+  - [IProxyMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/IProxyMonobehaviour)
   - [IProxyTransform](https://github.com/Syadeu/CoreSystem/wiki/IProxyTransform)
   - [ITransform](https://github.com/Syadeu/CoreSystem/wiki/ITransform)
 </details>
