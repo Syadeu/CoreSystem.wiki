@@ -36,7 +36,7 @@ PresentationManager 는 각 [PresentationSystemGroup\<T>](https://github.com/Sya
 
 ## Examples
 
-사용자가 PresentationManager 로 직접 시스템에 간섭하는 방법은 없습니다. [PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem), [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup) 을 참조하세요.
+There is no way to interact to system directly through PresentationManager. See [PresentationSystem\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystem), [PresentationSystemGroup\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemGroup).
 
 ------
 
@@ -44,15 +44,15 @@ PresentationManager 는 각 [PresentationSystemGroup\<T>](https://github.com/Sya
 
 | Name                                               | Description                                                  |
 | -------------------------------------------------- | ------------------------------------------------------------ |
-| RegisterSystem(Type, SceneReference, param Type[]) | 시스템을 등록합니다.                                         |
-| RegisterRequestSystem\<T, TA>(Action\<TA>)         | [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) 에서 요청한 RequestSystem\<TA>(System.Action\<TA>) 의 작업을 수행합니다. |
+| RegisterSystem(Type, SceneReference, param Type[]) | Registering system.                                          |
+| RegisterRequestSystem\<T, TA>(Action\<TA>)         | Execute RequestSystem\<TA>(System.Action\<TA>) that called from [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) |
 
 
 
 ## Internal Methods
 
-| Name                                                         | Description             |
-| ------------------------------------------------------------ | ----------------------- |
-| StartPresentation([Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash)) | 해당 그룹을 실행합니다. |
-| StopPresentation([Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash)) | 해당 그룹을 정지합니다. |
+| Name                                                         | Description               |
+| ------------------------------------------------------------ | ------------------------- |
+| StartPresentation([Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash)) | Start presentation group. |
+| StopPresentation([Hash](https://github.com/Syadeu/CoreSystem/wiki/Hash)) | Stop presentation group.  |
 
