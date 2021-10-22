@@ -3,16 +3,17 @@ _Namespace: Syadeu.Presentation.Proxy_
 _File: [RecycleableMonobehaviour.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Presentation/GameObjectProxy/RecycleableMonobehaviour.cs)_
 
 ```csharp
+[DisallowMultipleComponent]
 public abstract class RecycleableMonobehaviour : MonoBehaviour, IRecycleable, ITerminate
 ```
 
 **Inheritance**: UnityEngine.MonoBehaviour -> RecycleableMonobehaviour  
 **Derived**: [ManagedRecycleObject](https://github.com/Syadeu/CoreSystem/wiki/ManagedRecycleObject)  
-**Implements**: [IRecycleable](https://github.com/Syadeu/CoreSystem/wiki/IRecycleable), [ITerminate](https://github.com/Syadeu/CoreSystem/wiki/ITerminate)  
+**Implements**: IProxyMonobehaviour, [INotificationReceiver](https://docs.unity3d.com/ScriptReference/Playables.INotificationReceiver.html)
 
 ## Overview
 
-* GameObjectProxySystem 에서 사용하는 abstract 객체입니다.
+* [GameObjectProxySystem](https://github.com/Syadeu/CoreSystem/wiki/GameObjectProxySystem) 에서 사용하는 `abstract` 객체입니다.
 * 간단하게 프록시 시스템에 편입 할 수 있는 Mono 객체를 작성 할 수 있습니다.
 
 ## Remarks
