@@ -1,0 +1,26 @@
+_Namespace: Syadeu.Collections.Actions_  
+_File: ActionSystem.cs_
+
+```csharp
+public sealed class ActionSystem : PresentationSystemEntity<ActionSystem>, ISystemEventScheduler
+```
+
+간단한 설명
+
+**Inheritance**: PresentationSystemEntity\<T> -> ActionSystem  
+**Implements**: ISystemEventScheduler  
+
+## Overview
+
+* 1
+
+## Remarks
+
+## Description
+
+## Examples
+
+
+
+------
+

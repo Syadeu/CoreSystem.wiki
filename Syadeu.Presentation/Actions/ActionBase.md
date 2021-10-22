@@ -1,0 +1,26 @@
+_Namespace: Syadeu.Collections.Actions_  
+_File: ActionBase.cs_
+
+```csharp
+public abstract class ActionBase : ObjectBase
+```
+
+간단한 설명
+
+**Inheritance**: [ObjectBase](https://github.com/Syadeu/CoreSystem/wiki/ObjectBase) -> ActionBase  
+**Derived**: InstanceAction, TriggerAction, TriggerPredicateAction  
+
+## Overview
+
+* 1
+
+## Remarks
+
+## Description
+
+## Examples
+
+
+
+------
+
