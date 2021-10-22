@@ -7,7 +7,7 @@ public abstract class TriggerAction : ActionBase
 
 간단한 설명
 
-**Inheritance**: ActionBase -> TriggerAction  
+**Inheritance**: [ActionBase](https://github.com/Syadeu/CoreSystem/wiki/ActionBase) -> TriggerAction  
 **Derived**: asdasd  
 
 ## Overview

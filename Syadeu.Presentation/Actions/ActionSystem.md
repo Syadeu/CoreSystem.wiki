@@ -7,7 +7,7 @@ public sealed class ActionSystem : PresentationSystemEntity<ActionSystem>, ISyst
 
 간단한 설명
 
-**Inheritance**: PresentationSystemEntity\<T> -> ActionSystem  
+**Inheritance**: [PresentationSystemEntity\<T>](https://github.com/Syadeu/CoreSystem/wiki/PresentationSystemEntity%60T) -> ActionSystem  
 **Implements**: ISystemEventScheduler  
 
 ## Overview

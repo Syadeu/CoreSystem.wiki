@@ -7,7 +7,7 @@ public abstract class InstanceAction : ActionBase
 
 간단한 설명
 
-**Inheritance**: ActionBase -> InstanceAction  
+**Inheritance**: [ActionBase](https://github.com/Syadeu/CoreSystem/wiki/ActionBase) -> InstanceAction  
 **Derived**: asdasd  
 
 ## Overview

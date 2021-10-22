@@ -267,15 +267,15 @@
 <details>
   <summary>- Syadeu.Presentation.Actions</summary>
 
-  - ActionBase
-  - InstanceActionBase
-  - InstanceAction
-  - ParamActionBase
-  - ParamAction
-  - StatefulActionBase
-  - StateBase
-  - TriggerActionBase
-  - TriggerAction
+  - [ActionSystem](https://github.com/Syadeu/CoreSystem/wiki/ActionSystem)
+  - [ActionBase](https://github.com/Syadeu/CoreSystem/wiki/ActionBase)
+  - [InstanceAction](https://github.com/Syadeu/CoreSystem/wiki/InstanceAction)
+  - [TriggerAction](https://github.com/Syadeu/CoreSystem/wiki/TriggerAction)
+  - [TriggerPredicateAction](https://github.com/Syadeu/CoreSystem/wiki/TriggerPredicateAction)
+  - [ActionExtensionMethods](https://github.com/Syadeu/CoreSystem/wiki/ActionExtensionMethods)
+  - [FixedLogicTriggerAction](https://github.com/Syadeu/CoreSystem/wiki/FixedLogicTriggerAction)
+  - [FixedLogicTriggerAction8](https://github.com/Syadeu/CoreSystem/wiki/FixedLogicTriggerAction8)
+  - [LogicTriggerAction](https://github.com/Syadeu/CoreSystem/wiki/LogicTriggerAction)
 </details>
 <details>
   <summary>- Syadeu.Presentation.Render</summary>
