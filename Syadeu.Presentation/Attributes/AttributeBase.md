@@ -25,6 +25,34 @@ public abstract class AttributeBase : ObjectBase, IAttribute
 
 ## Examples
 
+아래는 새로운 Attribute 를 작성하는 방법에 대해 설명합니다.
+
+```csharp
+using Newtonsoft.Json;
+
+// 간단히 AttributeBase 를 상속받는 것만으로,
+// EntityWindow 에서 작성한 Attribute 를 추가하여 여러 EntityDataBase 를 상속받는
+// 오브젝트들에게 추가할 수 있습니다.
+
+// DisplayName Attribute 를 추가하여 EntityWindow 에 표시될
+// 이름을 설정할 수 있습니다.
+[System.ComponentModel.DisplayName("Attribute: TestAttribute")]
+// 이 Attribute 에 설명을 추가합니다.
+[ReflectionDescription(
+	"This is TestAttribute Description!")]
+public class TestAttribute : AttributeBase
+{
+    // JsonProperty 를 사용하여 맴버를 선언합니다.
+    [JsonProperty(Order = 0, PropertyName = "TestInt")]
+    private int m_TestInt = 0;
+    
+    // JsonSerializing 은 public 으로 marking 된 모든 맴버들을
+    // serialize 하므로, 저장할 필요가 없는 데이터는
+    // JsonIgnore 를 통해 무시될 수 있습니다.
+    [JsonIgnore] public int TestInt => m_TestInt;
+}
+```
+
 
 
 ------
