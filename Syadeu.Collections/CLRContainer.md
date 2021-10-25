@@ -11,9 +11,11 @@ public sealed class CLRContainer<T>
 
 ## Overview
 
-* 1
+* CLS 타입 System.Object 들을 재사용할 수 있도록 합니다.
 
 ## Remarks
+
+전역 Pool은 PoolContainer 를 참조하세요.
 
 ## Description
 
