@@ -1,4 +1,4 @@
-_Namespace: Syadeu.Collections.Actions_  
+_Namespace: Syadeu.Presentation.Actions_  
 _File: FixedLogicTriggerAction.cs_
 
 ```csharp
