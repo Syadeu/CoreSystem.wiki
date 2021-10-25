@@ -24,3 +24,28 @@ public struct FixedReference : IFixedReference, IEquatable<FixedReference>
 
 ------
 
+## Private Fields
+
+| Name   | Description |
+| ------ | ----------- |
+| m_Hash |             |
+
+
+
+## Public Properties
+
+| Name | Description |
+| ---- | ----------- |
+| Hash |             |
+
+
+
+## Public Methods
+
+| Name                       | Description |
+| -------------------------- | ----------- |
+| IsEmpty()                  |             |
+| IsValid()                  |             |
+| Equals(IFixedReference)    |             |
+| Equals(FixedReference\<T>) |             |
+

@@ -5,7 +5,7 @@ public abstract class PropertyBlock<T> : PropertyBlockBase where T : PropertyBlo
 
 EntityWindow 에서 사용되는 Property block 입니다.
 
-**Inheritance**: PropertyBlockBase -> PropertyBlock\<T>  
+**Inheritance**: [PropertyBlockBase](https://github.com/Syadeu/CoreSystem/wiki/PropertyBlockBase) -> PropertyBlock\<T>  
 **Derived**: asdasd  
 
 ## Overview

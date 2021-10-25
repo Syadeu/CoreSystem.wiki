@@ -1,14 +1,14 @@
 _Namespace: Syadeu.Collections.Converters_  
-_File: PrefabReferenceJsonConvereter.cs_
+_File: PrefabReferenceJsonConverter.cs_
 
 ```csharp
 [Preserve]
-internal sealed class PrefabReferenceJsonConvereter : JsonConverter<IPrefabReference>
+internal sealed class PrefabReferenceJsonConverter : JsonConverter<IPrefabReference>
 ```
 
 
 
-**Inheritance**: [JsonConverter\<T>](https://www.newtonsoft.com/json/help/html/T_Newtonsoft_Json_JsonConverter_1.htm) -> PrefabReferenceJsonConvereter  
+**Inheritance**: [JsonConverter\<T>](https://www.newtonsoft.com/json/help/html/T_Newtonsoft_Json_JsonConverter_1.htm) -> PrefabReferenceJsonConverter  
 
 ## Overview
 

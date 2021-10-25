@@ -6,8 +6,8 @@ public interface IProxyMonobehaviour : IValidation
 
 
 **Inheritance**: System.Object -> IProxyMonobehaviour  
-**Derived**: RecycleableMonobehaviour  
-**Implements**: IValidation  
+**Derived**: [RecycleableMonobehaviour](https://github.com/Syadeu/CoreSystem/wiki/RecycleableMonoBehaviour)  
+**Implements**: [IValidation](https://github.com/Syadeu/CoreSystem/wiki/IValidation)  
 
 ## Overview
 

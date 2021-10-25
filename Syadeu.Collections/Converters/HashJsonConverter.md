@@ -1,5 +1,5 @@
 _Namespace: Syadeu.Collections.Converters_  
-_File: HashJsonConverter.cs_
+_File: [HashJsonConverter.cs](https://github.com/Syadeu/CoreSystem/blob/develop/Runtime/Collections/Converters/HashJsonConverter.cs)_
 
 ```csharp
 [Preserve]
