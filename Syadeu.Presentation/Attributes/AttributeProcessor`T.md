@@ -25,6 +25,43 @@ public abstract class AttributeProcessor<T> : ProcessorBase, IAttributeProcessor
 
 ## Examples
 
+아래는 간단한 프로세서를 작성하는 방법에 대해 설명합니다.
+
+```csharp
+// 먼저 Attribute 를 선언합니다.
+public class TestAttribute : AttributeBase
+{
+    
+}
+internal sealed class TestAttributeProcessor : AttributeProcessor<TestAttribute>
+{
+    protected override void OnInitialize()
+    {
+        // 이 Processor 가 처음 생성되어 초기화 될 때 실행됩니다.
+        // Processor 는 인스턴스가 하나만 생성되어
+        // 모든 target Attribute 들이 같이 사용합니다.
+    }
+    protected override void OnCreated(TestAttribute attribute, EntityData<IEntityData> entity)
+    {
+        // 해당 entity 가 생성되었을때 실행되는 메소드입니다.
+        // entity 가 이 Attribute 를 상속받았을 때만 실행됩니다.
+    }
+    protected override void OnDestroy(TestAttribute attribute, EntityData<IEntityData> entity)
+    {
+        // 해당 entity 가 파괴되었을때 실행되는 메소드입니다.
+        // 모든 entity 들은 파괴된 후, Attribute 를 포함하여
+        // 전부 재사용하므로 OnDestroy 에서는 사용했던 모든
+        // Reference type 을 초기화 할 수 있습니다.
+    }
+    protected override void OnDispose()
+    {
+        // 이 Processor 가 파괴될 때 실행되는 메소드입니다.
+        // 일반적인 flow 에서는 이 메소드는 게임이 완전히 종료될 때
+        // 실행됩니다.
+    }
+}
+```
+
 
 
 ------
