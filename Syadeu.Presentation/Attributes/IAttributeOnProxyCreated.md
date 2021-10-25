@@ -18,7 +18,7 @@ public interface IAttributeOnProxyCreated
 
 ## Examples
 
-아래는 AttributeProcessor\<T> 에 이 구현부를 사용하여 proxy 에 대한 컨트롤을 하는 방법에 대해 설명합니다.
+아래는 [AttributeProcessor\<T>](https://github.com/Syadeu/CoreSystem/wiki/AttributeProcessor%60T) 에 이 구현부를 사용하여 proxy 에 대한 컨트롤을 하는 방법에 대해 설명합니다.
 
 ```csharp
 // proxy 는 ProxyTransform 이 있는 Entity 에게만 영향을 주므로,
